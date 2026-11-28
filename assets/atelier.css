@@ -1,0 +1,437 @@
+/* GAGGLE / Precision workshop. Presentation only; diagram geometry is untouched. */
+:root {
+  --ui-ink:#202b28; --ui-muted:#63716a; --ui-pine:#203e35;
+  --ui-copper:#a17b50; --ui-paper:#fffefa; --ui-ground:#f5f3ee;
+  --ui-line:#dedfd6; --ui-soft:#eeeee7;
+  --bg:var(--ui-ground); --text:var(--ui-ink); --paper:var(--ui-paper);
+  --muted:var(--ui-muted); --line:var(--ui-line); --olive-d:var(--ui-pine);
+  --garage-ink:var(--ui-ink); --garage-muted:var(--ui-muted);
+  --garage-paper:var(--ui-paper); --garage-line:var(--ui-line);
+}
+body { background:var(--ui-ground); color:var(--ui-ink); font-family:"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif; letter-spacing:0; }
+button,input,select,textarea { font-family:inherit; }
+button,a,input,select,textarea,summary { -webkit-tap-highlight-color:transparent; }
+:is(button,a,input,select,textarea,summary):focus-visible { outline:2px solid #a17b50; outline-offset:4px; }
+input,select,textarea { accent-color:var(--ui-pine); }
+.garage-app { background:var(--ui-ground); }
+.garage-container { width:min(1280px,100%); padding-inline:48px; }
+.garage-header { background:#20362f; color:#faf7ee; border-bottom:1px solid #4e5b4e; position:relative; }
+.garage-header::after { content:""; position:absolute; inset:auto 0 -1px; height:1px; background:linear-gradient(90deg,transparent,#bfa17a 50%,transparent); pointer-events:none; }
+.garage-bar { height:108px; gap:24px; }
+.garage-brand { gap:18px; color:#faf7ee; flex-shrink:0; }
+.garage-cat { width:58px; height:58px; border-radius:0; filter:none; }
+.garage-brand-copy { display:flex; flex-direction:column; align-items:flex-start; gap:0; }
+.garage-brand-copy>strong { font-family:"Segoe UI",Arial,sans-serif; font-weight:600; font-size:33px; line-height:1; letter-spacing:.18em; color:#faf7ee; }
+.garage-brand-copy>small { font-weight:500; font-size:13px; line-height:1.5; letter-spacing:.23em; color:#d6dbcf; margin-top:10px; }
+.garage-brand-copy .garage-brand-edition { display:none; }
+.garage-top-nav { gap:10px; }
+.garage-top-nav button,.garage-top-nav .garage-manage { background:transparent; color:#f4efe4; border:1px solid #7a887780; border-radius:7px; padding:10px 18px; font-size:13px; font-weight:500; min-height:44px; }
+.garage-top-nav button:hover { background:#ffffff0b; border-color:#bfa17a; }
+.garage-brand:focus-visible,.garage-top-nav button:focus-visible { outline-color:#d5bb90; }
+.garage-main { padding-block:32px 56px; }
+.honda-collection-signature { margin:0 0 25px; padding-bottom:22px; gap:14px; border-bottom:1px solid var(--ui-line); }
+.honda-collection-signature img { width:42px; height:34px; }
+.honda-collection-signature>span { font-size:10px; letter-spacing:.18em; font-weight:650; color:#4c5b53; }
+.honda-collection-signature small { font-size:8px; letter-spacing:.14em; color:#6a756c; margin-top:5px; }
+.garage-heading h1 { font-family:inherit; font-size:clamp(32px,3.2vw,46px); letter-spacing:-.03em; font-weight:650; line-height:1.3; margin:14px 0 12px; color:var(--ui-ink); }
+.garage-heading p { font-size:14px; line-height:1.8; color:var(--ui-muted); }
+.garage-kicker,.eyebrow { font-size:10px; font-weight:650; letter-spacing:.16em; color:#8a6942; }
+.garage-kicker::before { width:22px; background:#a17b50; }
+.garage-trail { margin-bottom:23px; }
+.garage-trail button { min-height:36px; }
+.collection-card { background:transparent; border:0; border-radius:0; box-shadow:none; overflow:visible; min-height:0; gap:24px; }
+.collection-showroom { padding:0; background:transparent; border:0; }
+.collection-caption { gap:16px; margin-bottom:20px; font-size:9px; letter-spacing:.18em; color:var(--ui-muted); }
+.collection-caption i { background:var(--ui-line); }
+.collection-lineup { grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
+.collection-bike { position:relative; background:var(--ui-paper); border:1px solid #e0e1d9; border-radius:13px; padding:16px 12px 12px; overflow:visible; box-shadow:0 2px 3px #25342c02; transition:border-color .18s,box-shadow .18s,transform .18s; }
+.collection-bike:hover,.collection-bike:focus-within { border-color:#a49e86; background:var(--ui-paper); box-shadow:0 12px 25px -15px #20362f32; transform:translateY(-2px); }
+.collection-bike-image,button.collection-bike-image { aspect-ratio:1.55; border-radius:8px; }
+.collection-bike img { filter:none; }
+.collection-bike:hover img,button.collection-bike-image:hover img { transform:none; }
+.collection-bike figcaption { margin-top:10px; padding-top:10px; border-top:1px solid #edede5; }
+.collection-bike figcaption button { width:100%; display:flex; align-items:center; justify-content:space-between; gap:8px; min-height:38px; padding:4px; font-size:14px; font-weight:650; letter-spacing:-.01em; color:var(--ui-ink); }
+.collection-bike figcaption button span { display:grid; place-items:center; flex:none; width:26px; height:26px; border-radius:50%; background:#f1f0e9; color:#7f6947; font-size:15px; }
+.collection-select-panel { grid-template-columns:minmax(0,1fr) minmax(0,1.35fr); gap:24px; border:1px solid var(--ui-line); border-radius:13px; padding:22px 26px; background:#eeeee7; }
+.collection-title .vehicle-maker { color:#6a756c; font-size:9px; letter-spacing:.14em; }
+.collection-title h2 { font-size:26px; letter-spacing:-.03em; font-weight:600; margin:6px 0; color:var(--ui-ink); }
+.collection-title p,.vehicle-select-form label { color:var(--ui-muted); font-size:12px; }
+.vehicle-select-form { gap:8px 12px; }
+.vehicle-select-form label { font-weight:600; }
+.collection-select-panel .vehicle-select-wrap select { height:46px; background:var(--ui-paper); border-color:#d0d5cb; border-radius:7px; color:var(--ui-ink); font-size:14px; font-weight:500; }
+.collection-select-panel .garage-primary,.garage-primary,.small-btn.primary { background:var(--ui-pine); color:#fffdf5; border-color:var(--ui-pine); box-shadow:none; border-radius:7px; font-weight:600; }
+.collection-select-panel .garage-primary:hover,.garage-primary:hover,.small-btn.primary:hover { background:#315548; border-color:#315548; }
+.garage-secondary,.small-btn { border-radius:7px; border-color:#d2d8ce; background:var(--ui-paper); color:#355045; box-shadow:none; min-height:42px; }
+.garage-secondary:hover,.small-btn:hover { background:#ebefe7; border-color:#aebcac; }
+.garage-resume { background:#fffefa; border:1px solid var(--ui-line); border-left:3px solid #a17b50; border-radius:9px; margin-top:24px; padding:17px 22px; }
+.garage-resume button { min-height:42px; border-radius:7px; }
+.garage-footer { padding-block:22px; border-top:1px solid var(--ui-line); color:#657167; font-size:10px; letter-spacing:.07em; }
+.generation-layout { gap:24px; }
+.generation-portrait { border:1px solid var(--ui-line); background:#eeeee7; border-radius:14px; box-shadow:none; }
+.generation-portrait h2 { font-size:42px; font-weight:600; letter-spacing:-.04em; }
+.generation-card { border:1px solid var(--ui-line); border-radius:13px; box-shadow:0 2px 4px #20362f03; background:var(--ui-paper); padding:27px; }
+.generation-card h2 { font-weight:600; font-size:34px; letter-spacing:-.03em; }
+.generation-card-actions { margin-top:22px; }
+.generation-card-actions .garage-primary { min-height:44px; }
+.coverage-badge { border-radius:5px; font-weight:550; }
+.generation-comparison,.dossier-provenance,.fitment-notes,.library-source-card { background:var(--ui-paper); border-color:var(--ui-line); border-radius:12px; box-shadow:none; }
+.dossier-toolbar,.coverage-strip,.document-filters { background:var(--ui-soft); border-color:var(--ui-line); }
+.document-filters button.active { background:var(--ui-paper); color:var(--ui-pine); border-color:#d0d7ca; }
+/* Shared manual identity and controls. No diagram/pin sizing or coordinate changes. */
+.topbar { background:#20362ff5; border-bottom-color:#4e5b4e; box-shadow:0 2px 12px #14241e0d; }
+.topbar-inner { min-height:88px; height:auto; padding-block:15px; gap:20px; }
+.brand { min-width:260px; gap:12px; color:#f4efe4; }
+.manual-cat { width:44px; height:44px; border-radius:0; }
+#manual-app .brand-title.gaggle-manual-brand { font-size:22px; letter-spacing:.15em; font-weight:600; line-height:1.1; }
+.brand-title.gaggle-manual-brand em { display:block; margin:7px 0 0; padding:0; border:0; color:#d6dbcf; font-size:10px; font-weight:500; letter-spacing:.17em; }
+#manual-app .brand-sub { font-size:10px; color:#d0bc99; letter-spacing:.07em; margin-top:7px; }
+.topbar .small-btn { background:#ffffff08; color:#f4efe4; border-color:#7a887780; box-shadow:none; font-size:12px; }
+.topbar .small-btn:hover { background:#ffffff12; border-color:#bfa17a; }
+.topbar .small-btn.primary { background:#e6dcc8; color:#20362f; border-color:#e6dcc8; }
+.topbar .cart-count { background:#20362f; color:#fffefa; }
+.search-box { background:#fffefa; border-color:#fffefa; border-radius:7px; }
+.search-box:focus-within { background:#fffefa; border-color:#d8be91; box-shadow:0 0 0 3px #d8be9133; }
+.search-box input { color:#202b28; }
+.search-box input::placeholder { color:#69746a; }
+.search-results { background:var(--ui-paper); color:var(--ui-ink); border-color:#d2d8ce; border-radius:9px; }
+.vehicle-breadcrumb strong { background:#e8ece3; border-color:#d8ded1; color:#355044; }
+.vehicle-switches { background:var(--ui-paper); border-color:var(--ui-line); border-radius:9px; box-shadow:none; }
+.vehicle-switches button { min-height:40px; border-radius:6px; }
+.hero-frame { background:var(--ui-paper); border:1px solid var(--ui-line); border-radius:14px; box-shadow:none; }
+.hero-copy { background:var(--ui-paper); }
+.hero-copy h1 { font-family:inherit; font-weight:600; letter-spacing:-.02em; color:var(--ui-ink); }
+.hero-copy h1 em { color:#4d6a59; }
+.hero-copy p { letter-spacing:0; color:var(--ui-muted); }
+.hero-visual { background:#eeeee7; border-color:var(--ui-line); }
+.hero-visual::before { border-color:#fffefa; }
+.location-links { border-color:var(--ui-line); background:#fffefa; border-radius:9px; box-shadow:none; }
+.location-links button { border-color:var(--ui-line); font-weight:550; }
+.location-links button.active { background:#e8ede4; box-shadow:inset 0 -2px var(--ui-pine); }
+.zone-btn { background:var(--ui-paper); border-color:var(--ui-line); border-radius:9px; box-shadow:none; }
+.zone-btn strong { font-weight:600; letter-spacing:0; }
+.zone-num { background:#f0ede4; color:#816947; border-radius:5px; }
+.zone-btn.active { background:var(--ui-pine); border-color:var(--ui-pine); }
+.section-label h2 { font-size:24px; font-weight:600; letter-spacing:0; }
+#workspace-anchor { scroll-margin-top:112px; }
+.pane { border-radius:11px; border-color:var(--ui-line); box-shadow:none; }
+.side-pane,.side-head { background:#20362f; border-color:#20362f; }
+.side-head h3 { font-weight:600; letter-spacing:0; }
+.side-head select { background:#2e473c; border-color:#73857260; color:#faf7ee; }
+.module-button { border-radius:6px; }
+.module-button.active { background:#f2f1e8; box-shadow:inset 3px 0 #b9996c; }
+.doc-head,.parts-header,.part-filter { background:#fafaf5; border-color:var(--ui-line); }
+.doc-title-row h3,.parts-header h3 { font-weight:600; letter-spacing:0; }
+.view-tabs { background:#eeeee7; border-color:var(--ui-line); border-radius:8px; }
+.view-tabs button.active { background:var(--ui-pine); box-shadow:none; }
+.number-nav,.viewer-footer { background:#f5f5ef; border-color:var(--ui-line); }
+.number-chip { background:#fffefa; border-color:#d7dcd1; border-radius:5px; }
+.number-chip.active { background:var(--ui-pine); border-color:var(--ui-pine); }
+.part-filter input { background:#fffefa; border-color:#d7dcd1; }
+.part-entry { border-bottom-color:#e6e8df; border-radius:6px; }
+.part-entry.selected { background:#edf1e7; box-shadow:inset 3px 0 #6b8368; }
+.part-meta strong { font-weight:600; }
+.row-add,.row-tools { border-radius:6px; background:#f4f5ef; border-color:#d5ddcd; }
+.service-note { background:#f4f1e7; border-radius:0 5px 5px 0; }
+.manual-model-specs { background:#f5f4ed; border:1px solid #a69a7d; border-radius:11px; box-shadow:none; animation:none; }
+.manual-model-specs>summary { background:#203e35; min-height:74px; padding:19px 23px; }
+.manual-model-specs>summary:focus-visible { outline:3px solid #d9be91; outline-offset:-5px; }
+.model-info-title { font-weight:600; font-size:19px; letter-spacing:0; }
+.model-info-title::before { width:3px; background:#bfa17a; }
+.model-info-toggle { border-radius:6px; border-color:#8b9a8059; }
+.model-info-body { padding:18px; }
+.model-info-card { border:1px solid var(--ui-line); border-radius:9px; padding:20px; box-shadow:none; }
+.model-info-card h3 { font-size:16px; font-weight:600; letter-spacing:0; }
+.model-info-card h3>span { font:600 12px/1.5 "Segoe UI",sans-serif; color:#8a6942; }
+.info-facts .info-fact { border-top-color:#e9ebe2; }
+.manual-model-specs .info-fact dt { color:#617064; }
+.riding-advice { background:#f4f1e7; border-color:#e0d8c7; border-radius:8px; }
+.maintenance-table-wrap { background:#fafaf5; border-color:var(--ui-line); border-radius:7px; overflow-x:auto; }
+.maintenance-table th,.maintenance-table td { border-bottom-color:#e4e7dc; }
+.modal,.garage-dialog { background:var(--ui-paper); border-color:#d7dccf; border-radius:13px; box-shadow:0 26px 90px #14241e3d; }
+.modal-head,.cart-head { background:#f4f4ed; border-color:var(--ui-line); }
+.modal-head h3,.cart-head h2 { font-weight:600; letter-spacing:0; }
+.close-modal,.garage-dialog-close button { background:var(--ui-paper); border-color:#d1d8ca; border-radius:7px; }
+.doc-option,.index-item { background:#fafbf5; border-color:#dce2d5; border-radius:7px; }
+.cart-drawer { background:var(--ui-paper); border-color:var(--ui-line); }
+.cart-item-info h3 { font-size:16px; font-weight:600; }
+.cart-item { border-color:var(--ui-line); }
+.cart-foot { background:#f4f4ed; border-color:var(--ui-line); }
+.cart-totals strong { font-family:inherit; font-size:24px; font-weight:600; }
+.document-reader .reader-bar { background:#20362f; border-color:#52634e; }
+.document-reader .reader-identity strong { color:#fffaf0; }
+.document-reader .reader-identity span { color:#d6dccc; }
+.reader-toolbar { background:#f4f4ed; border-color:var(--ui-line); }
+.reader-canvas { background:#e6e8de; }
+.reader-canvas:focus-visible { outline:3px solid #a17b50; outline-offset:-4px; }
+.reader-bottom { background:#f4f4ed; }
+.toast { background:#203e35; border-color:#6a8067; border-radius:8px; }
+@media (max-width:1100px) {
+  .garage-container { padding-inline:30px; }
+  .brand { min-width:215px; }
+  #manual-app .brand-title.gaggle-manual-brand { font-size:19px; }
+  .collection-lineup { gap:12px; }
+  .collection-bike { padding:12px 9px 9px; }
+  .collection-bike figcaption button { font-size:12px; }
+  .collection-select-panel { grid-template-columns:1fr 1.5fr; }
+}
+@media (max-width:850px) {
+  #workspace-anchor { scroll-margin-top:170px; }
+  .topbar-inner { flex-wrap:wrap; gap:14px; }
+  .bar-actions { flex:1; flex-wrap:wrap; }
+  .bar-actions .search-box { flex:1; min-width:170px; }
+  .garage-bar { height:96px; }
+  .garage-cat { width:50px; height:50px; }
+  .garage-brand-copy>strong { font-size:29px; }
+  .garage-brand-copy>small { font-size:12px; letter-spacing:.15em; }
+  /* Supersedes the legacy library's important four-column tablet rule. */
+  .collection-lineup { grid-template-columns:repeat(2,minmax(0,1fr))!important; gap:16px; }
+  .collection-bike figcaption button { font-size:14px; }
+}
+@media (max-width:700px) {
+  #workspace-anchor { scroll-margin-top:150px; }
+  .garage-container { padding-inline:20px; }
+  .garage-bar { height:88px; }
+  .garage-brand { gap:12px; }
+  .garage-cat { width:43px; height:43px; }
+  .garage-brand-copy>strong { font-size:25px; letter-spacing:.14em; }
+  .garage-brand-copy>small { font-size:11px; letter-spacing:.13em; margin-top:8px; }
+  .garage-main { padding-block:23px 36px; }
+  .honda-collection-signature { padding-bottom:17px; margin-bottom:22px; }
+  .honda-collection-signature img { width:33px; height:29px; }
+  .honda-collection-signature>span { font-size:9px; letter-spacing:.13em; }
+  .honda-collection-signature small { font-size:7px; letter-spacing:.12em; }
+  .garage-heading h1 { font-size:32px; margin:11px 0 9px; }
+  .garage-heading p { font-size:13px; }
+  .collection-caption { margin-bottom:15px; font-size:8px; letter-spacing:.12em; }
+  .collection-lineup { gap:12px; }
+  .collection-bike { padding:12px 8px 8px; border-radius:10px; }
+  .collection-bike figcaption { margin-top:7px; padding-top:7px; }
+  .collection-bike figcaption button { font-size:12px; padding:3px 1px; gap:4px; min-height:40px; }
+  .collection-bike figcaption button span { width:23px; height:23px; font-size:13px; }
+  .collection-select-panel { display:block; padding:18px; border-radius:10px; }
+  .vehicle-select-form { grid-template-columns:minmax(0,1fr) auto; gap:8px; }
+  .vehicle-select-next { width:auto; padding:10px 12px; gap:9px; min-height:46px; }
+  .vehicle-select-wrap select { padding-left:10px; font-size:13px!important; }
+  .garage-resume { padding:15px; }
+  .generation-card { padding:22px; }
+  .generation-card h2 { font-size:30px; }
+  .topbar-inner { min-height:120px; padding-block:12px; gap:10px; }
+  .brand { min-width:0; gap:10px; }
+  .manual-cat { width:36px; height:36px; }
+  #manual-app .brand-title.gaggle-manual-brand { font-size:19px; letter-spacing:.12em; }
+  .brand-title.gaggle-manual-brand em { font-size:9px; margin-top:6px; }
+  #manual-app .brand-sub { font-size:9px; margin-top:5px; }
+  .bar-actions { display:contents; }
+  .bar-actions .search-box { min-width:0; flex:auto; width:100%; height:38px; }
+  .bar-actions .cart-trigger { min-height:42px; }
+  .search-results { width:100%; }
+  .hero-copy h1 { font-size:29px; }
+  .hero-frame { border-radius:11px; }
+  .manual-model-specs>summary { padding:17px 15px; }
+  .model-info-title { font-size:17px; }
+  .model-info-preview { font-size:11px; line-height:1.5; }
+  .model-info-body { padding:10px; }
+  .model-info-card { padding:17px; }
+  .vehicle-switches:has(.manual-source-edition) { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .manual-source-edition { grid-column:1/-1; min-width:0; }
+  .manual-source-edition select { max-width:none; flex:1; min-width:0; }
+  .modal,.garage-dialog { border-radius:11px; }
+  .garage-footer { gap:8px; font-size:9px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; }
+  .collection-bike:hover,.collection-bike:focus-within { transform:none; }
+}
+
+/* Mobile atlas: original diagrams, one assembly switcher, native scroll chaining.
+   Keep internal scrollbars and desktop layouts. No callout/catalog edits. */
+@media (max-width:700px) {
+  #manual-app .assembly-heading,
+  #manual-app .assembly-cards { display:none!important; }
+
+  /* A clipped pane is not an extra scroll container between list and page. */
+  #manual-app .side-pane,
+  #manual-app .parts-pane { overflow:clip; }
+  #manual-app #module-list,
+  #manual-app #part-list {
+    overscroll-behavior:auto;
+    /* JS handles vertical touch travel; native pinch and scrollbar remain. */
+    touch-action:auto;
+  }
+}
+
+/* Original printed callouts remain visible on every screen size. */
+#manual-app .diagram-point,
+#manual-app #edit-pins { display:none!important; }
+
+/* Compact mobile assembly menu and always-visible, draggable scrollbars. */
+.mobile-list-scrollbar { display:none; }
+@media (max-width:700px) {
+  #manual-app .side-pane, #manual-app .parts-pane { position:relative; }
+  #manual-app .side-head { padding:10px 13px; gap:3px 9px; }
+  #manual-app .side-head .sub { font-size:9px; }
+  #manual-app .side-head h3 { font-size:16px; margin:0; line-height:1.4; }
+  #manual-app .side-head p, #manual-app .side-pane .pane-footer { display:none; }
+  #manual-app .side-head #assembly-select { grid-row:1/3; max-width:150px!important; min-height:38px; margin:0; }
+  #manual-app #module-list { height:154px; max-height:154px; flex:none; padding:4px 24px 4px 8px; }
+  #manual-app .module-section-label { padding:5px 6px 3px; margin-top:4px; font-size:9px; }
+  #manual-app .module-section-label:first-child { margin-top:0; padding-top:3px; }
+  #manual-app .module-button { min-height:36px; margin:1px 0; padding:5px 6px; gap:7px; }
+  #manual-app .module-code { min-width:43px; }
+  #manual-app .module-name { font-size:12px; line-height:1.35; }
+  #manual-app #module-list, #manual-app #part-list { scrollbar-width:none; scrollbar-gutter:auto; }
+  #manual-app #module-list::-webkit-scrollbar, #manual-app #part-list::-webkit-scrollbar { display:none; }
+  #manual-app #part-list { padding-right:25px; }
+  #manual-app .mobile-list-scrollbar {
+    display:block; position:absolute; right:3px; width:18px; z-index:4;
+    background:#e0e5d5; border:1px solid #9aab8c; border-radius:10px;
+    touch-action:none; user-select:none; cursor:pointer;
+  }
+  #manual-app .mobile-list-scrollthumb {
+    position:absolute; top:0; left:2px; right:2px; min-height:38px;
+    border-radius:8px; background:#315a40; border:1px solid #fffdf4;
+    box-shadow:0 1px 3px #182c2433;
+  }
+  #manual-app .side-pane .mobile-list-scrollbar { background:#142b23; border-color:#6e8777; }
+  #manual-app .side-pane .mobile-list-scrollthumb { background:#e1bf79; border-color:#fff0ca; }
+  #manual-app .number-nav-label { flex-wrap:wrap; gap:5px 10px; }
+}
+
+/* Model selection: keep model/year, remove redundant readiness badges. */
+.generation-card .coverage-badge { display:none; }
+@media (max-width:700px) {
+  #garage-content:has(.generation-layout) { padding-top:14px; }
+  #garage-content:has(.generation-layout) .garage-trail { margin-bottom:10px; }
+  #garage-content:has(.generation-layout) .garage-heading { margin-bottom:12px; }
+  #garage-content:has(.generation-layout) .garage-heading h1 { font-size:24px; margin:5px 0; line-height:1.3; }
+  #garage-content:has(.generation-layout) .garage-heading p,
+  #garage-content:has(.generation-layout) .garage-steps { display:none; }
+  .generation-portrait { padding:10px 14px; margin-bottom:10px; grid-template-columns:1fr 120px; align-items:center; min-height:78px; max-height:none; }
+  .generation-portrait>.garage-kicker, .generation-portrait-foot { display:none; }
+  .generation-portrait h2 { grid-row:1; margin:0; font-size:25px; line-height:1.2; }
+  .generation-portrait .family-photo { grid-row:1; min-height:60px; max-height:64px; }
+  .generation-portrait .family-photo img { max-height:64px; }
+  .generation-list { gap:8px; }
+  .generation-card { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:8px; padding:12px 14px; border-radius:10px; }
+  .generation-card h2 { font-size:23px; margin:3px 0 0; line-height:1.2; }
+  .generation-year { font-size:11px; letter-spacing:.3px; }
+  .generation-year small { font-size:10px; margin-left:5px; letter-spacing:0; }
+  .generation-card-actions { margin:0; }
+  .generation-card-actions .garage-primary,
+  .generation-card-actions .garage-secondary { padding:9px 10px; font-size:11px; min-height:44px; gap:6px; }
+  .generation-card-actions .garage-primary span { margin-left:3px; }
+  .generation-list:has(.generation-card:nth-child(4)) { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .generation-list:has(.generation-card:nth-child(4)) .generation-card { display:block; padding:12px; }
+  .generation-list:has(.generation-card:nth-child(4)) .generation-card-actions { margin-top:9px; }
+  .generation-list:has(.generation-card:nth-child(4)) .generation-card-actions button { width:100%; white-space:normal; line-height:1.4; }
+}
+
+/* On shorter phones prioritize model choices over the repeated family portrait. */
+@media (max-width:700px) and (max-height:700px), (max-width:360px) {
+  .generation-portrait { display:none; }
+}
+
+/* All-model mobile parts index: tighter rows, readable text and unchanged controls. */
+@media (max-width:700px) {
+  #manual-app .part-entry {
+    grid-template-columns:minmax(0,1fr) 40px; column-gap:4px; row-gap:0;
+    margin:1px 0; padding:4px 4px 5px 0;
+  }
+  #manual-app .part-entry>.part-button { padding:2px 4px 1px; gap:7px; }
+  #manual-app .part-num { width:26px; min-width:26px; height:26px; }
+  #manual-app .part-row-sku { padding-left:37px; gap:0 3px; }
+  #manual-app .part-row-facts {
+    padding:0 1px 0 37px; flex-direction:row; flex-wrap:wrap;
+    align-items:center; gap:2px 6px;
+  }
+  #manual-app .part-row-facts>.part-torque { margin:0; line-height:1.45; }
+  #manual-app .part-row-facts>.torque-badge { margin:0; padding:1px 5px; font-size:9px; line-height:1.4; }
+  #manual-app .part-row-facts>.part-service-notes { flex-basis:100%; }
+  #manual-app .part-row-actions { gap:4px; }
+}
+
+/* All-model mobile hero: a short instruction before the bike navigation. */
+@media (max-width:700px) {
+  #manual-app .hero-copy { padding:14px 16px; }
+  #manual-app .hero-copy>.eyebrow { display:none; }
+  #manual-app .hero-copy h1 { font-size:23px; line-height:1.3; margin:0 0 6px; letter-spacing:0; }
+  #manual-app .hero-copy p { font-size:12px; line-height:1.5; margin:0; }
+  #manual-app .hero-actions { margin-top:10px; gap:16px; }
+  #manual-app .hero-actions .small-btn { min-height:36px; padding:7px 11px; font-size:11px; }
+  #manual-app .hero-actions .small-btn span { margin-left:7px; }
+  #manual-app .hero-text-link { min-height:36px; padding:6px 0; font-size:11px; }
+}
+
+/* All models: retain the approved instruction explicitly on compact mobile. */
+@media (max-width:700px) {
+  #manual-app .hero-copy { padding:10px 14px; }
+  #manual-app .hero-copy h1 { font-size:21px; line-height:1.25; margin:0 0 4px; }
+  #manual-app .hero-copy p {
+    display:block; visibility:visible; font-size:13px; line-height:1.45;
+    color:#526459; margin:0; white-space:normal;
+  }
+  #manual-app .hero-actions { margin-top:6px; gap:12px; }
+}
+
+/* A visible enlargement entry, plus actions for the current full-view selection. */
+#manual-app .viewer-tools #zoom-full {
+  display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  width:auto; min-width:110px; min-height:44px; padding:0 12px;
+  background:#d4b075; color:#20362f; border:1px solid #b68d4b;
+  border-radius:8px; font-size:13px; font-weight:700;
+  box-shadow:0 2px 5px #20362f26;
+}
+#manual-app .viewer-tools #zoom-full:hover { background:#e4c68e; border-color:#987333; }
+#manual-app .viewer-tools #zoom-full span { min-width:0; font:inherit; color:inherit; white-space:nowrap; }
+#manual-app .viewer-tools #zoom-full span:first-child { font-size:22px; line-height:1; }
+#manual-app .full-selected { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:8px 12px; padding:10px; }
+#manual-app .full-selected-info { min-width:0; overflow-wrap:anywhere; }
+#manual-app .full-selected-info>span { margin-top:4px; }
+#manual-app .full-selected-actions { display:flex; gap:7px; }
+#manual-app .full-selected-actions button { min-height:44px; white-space:nowrap; padding:8px 12px; }
+#manual-app .full-selected-actions .icon { width:17px; height:17px; }
+#manual-app .full-cart-status { grid-column:1/-1; color:#536b57; font-size:11px; line-height:1.4; }
+@media (max-width:700px) {
+  #manual-app .viewer-tools { gap:3px; padding:4px 5px; right:8px; bottom:8px; }
+  #manual-app .full-selected { grid-template-columns:1fr; gap:7px; }
+  #manual-app .full-selected-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; }
+  #manual-app .full-selected-actions button { font-size:12px; padding:8px; }
+}
+
+/* Quiet red framing distinguishes the parts explanations from the diagram. */
+#manual-app .parts-pane { border:1.5px solid #bf948c; box-shadow:0 0 0 2px #bf948c12; }
+#manual-app .parts-header { background:#f8eeeb; border-bottom-color:#dfbfb6; }
+#manual-app .parts-header h3 { color:#723f36; }
+#manual-app .parts-header .eyebrow { color:#986453; }
+#manual-app .part-filter { background:#fcf8f5; border-bottom-color:#e9d6ce; }
+
+/* Homepage attribution stays visible before the vehicle collection. */
+.home-credits { display:flex; flex-wrap:wrap; gap:4px 20px; padding-block:10px; color:#526459; font-size:12px; line-height:1.5; border-bottom:1px solid var(--ui-line); }
+.home-credits>span { white-space:nowrap; }
+@media (max-width:700px) { .home-credits { gap:2px 14px; padding-block:8px; font-size:11px; } }
+
+/* Clear workshop identity: larger type and a crossed-tool mark. */
+.garage-bar { height:110px; }
+.garage-brand { gap:16px; }
+.garage-cat { width:64px; height:64px; flex:none; }
+.garage-brand-copy>strong { color:#fffaf0; font-size:38px; font-weight:750; line-height:1.08; letter-spacing:.14em; }
+.garage-brand-copy>small { color:#f0e7d5; font-size:16px; font-weight:650; line-height:1.4; letter-spacing:.12em; margin-top:7px; }
+@media (max-width:700px) {
+  .garage-bar { height:94px; }
+  .garage-brand { gap:12px; }
+  .garage-cat { width:50px; height:50px; }
+  .garage-brand-copy>strong { font-size:30px; letter-spacing:.12em; }
+  .garage-brand-copy>small { font-size:14px; letter-spacing:.1em; margin-top:6px; }
+}
+
+/* Body-navigation labels keep separate hit areas; leaders retain photo anchors. */
+#manual-app .bike-point { width:36px; height:36px; min-width:36px; padding:0; font-size:12px; border-width:2px; scale:1; transition:background .15s; }
+#manual-app .bike-point:hover { scale:1; }
+#manual-app .bike-point.active { box-shadow:0 0 0 2px #fffefa,0 3px 8px #24372e55; }
+#manual-app .bike-point b { bottom:40px; }
+#manual-app .bike-leaders { position:absolute; inset:0; width:100%; height:100%; overflow:visible; pointer-events:none; z-index:2; }
+#manual-app .bike-leaders line { stroke:#365b48; stroke-width:1.6px; stroke-linecap:round; }
+#manual-app .bike-leaders line.bike-leader-halo { stroke:#fffdf5; stroke-width:4px; }
+#manual-app .bike-leaders circle { fill:#365b48; stroke:#fffdf5; stroke-width:1.5px; }
+@media (max-width:700px) { #manual-app .bike-point { width:34px; min-width:34px; height:34px; font-size:11px; } }
+@media (max-width:700px) { #manual-app .bike-scene { width:100%; } }

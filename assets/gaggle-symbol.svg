@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <title>交叉扳手與螺絲起子</title>
+  <g transform="rotate(-45 40 40)">
+    <path d="M31 8v15l9 6 9-6V8c8 4 12 13 9 22-2 6-6 10-12 12v23a6 6 0 0 1-12 0V42c-6-2-10-6-12-12-3-9 1-18 9-22Z" fill="#d9b77e" stroke="#e4c894" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="40" cy="64" r="2.5" fill="#20362f"/>
+  </g>
+  <g transform="rotate(45 40 40)">
+    <path d="M40 28v35" stroke="#20362f" stroke-width="9" stroke-linecap="round"/>
+    <path d="M40 28v35" stroke="#faf7ee" stroke-width="4"/>
+    <path d="m37 60-1 8 4 5 4-5-1-8Z" fill="#faf7ee"/>
+    <rect x="32" y="7" width="16" height="27" rx="5" fill="#faf7ee" stroke="#20362f" stroke-width="2"/>
+    <path d="M40 13v14" stroke="#a17b50" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

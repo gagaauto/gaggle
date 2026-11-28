@@ -1,0 +1,383 @@
+/* GAGGLE atelier edition. Presentation only; model data stays independently scoped. */
+:root {
+  --finish-ink: #203c33;
+  --finish-muted: #68746c;
+  --finish-gold: #a58a5d;
+  --finish-rule: #e3e5dc;
+  --finish-paper: #fffefb;
+  --finish-shadow: 0 12px 36px -24px #253e3333, 0 1px 2px #253e3305;
+}
+body { background: radial-gradient(ellipse at 12% 0, #fffcf5 0, transparent 55%), #f0eee8; }
+button, a, select, input { -webkit-tap-highlight-color: transparent; }
+button, select, a { touch-action: manipulation; }
+button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible {
+  outline: 2px solid #947541; outline-offset: 4px;
+}
+.garage-header, .topbar { background: #fcfbf7f5; border-bottom-color: #d9dcd2; }
+.garage-bar { height: 112px; }
+.garage-brand { gap: 18px; }
+.garage-cat { width: 64px; height: 64px; filter: drop-shadow(0 4px 7px #23392c12); }
+.garage-brand-copy>strong { font-size: 32px; letter-spacing: 5px; font-weight: 750; }
+.garage-brand-copy>small { font-size: 17px; letter-spacing: 3px; margin-top: 7px; }
+.garage-main { padding-top: 48px; }
+.garage-heading { margin-bottom: 32px; }
+.garage-heading h1 { font-size: clamp(34px, 3.7vw, 52px); font-weight: 650; letter-spacing: 2px; line-height: 1.3; }
+.garage-heading p { font-size: 15px; color: #717b71; line-height: 1.8; }
+.garage-kicker, .eyebrow { color: #96784c; }
+.garage-steps { opacity: .8; }
+.collection-card { border: 1px solid #d9dcd0; border-radius: 24px; box-shadow: var(--finish-shadow); }
+.collection-showroom { padding: 32px; background: linear-gradient(135deg, #f9f8f2, #eceee5); }
+.collection-caption { margin-bottom: 26px; letter-spacing: 3px; }
+.collection-lineup { gap: 16px; }
+.collection-bike { padding: 12px 10px 10px; border: 1px solid #ffffffb3; border-radius: 16px; background: #fffefb6b; transition: background .2s, border-color .2s, box-shadow .2s; }
+.collection-bike:hover, .collection-bike:focus-within { background: #fffefbd9; border-color: #c3b18f; box-shadow: 0 9px 20px -18px #28413280; }
+.collection-bike-image { aspect-ratio: 1.65; }
+.collection-bike figcaption { padding-top: 9px; }
+.collection-bike figcaption button { color: #2b473b; letter-spacing: .3px; font-size: 13px; }
+.collection-bike figcaption button span { margin-left: 5px; }
+.collection-select-panel { padding: 28px 34px; background: #263f35; border-top: 1px solid #41594b; }
+.collection-title .vehicle-maker { color: #c7b48e; }
+.collection-title h2 { color: #fffcf3; font-size: 31px; font-weight: 600; letter-spacing: -.7px; }
+.collection-title p, .vehicle-select-form label { color: #d0d9ce; }
+.collection-select-panel .vehicle-select-wrap select { background: #fffdf7; border-color: #fffdf7; border-radius: 9px; }
+.collection-select-panel .garage-primary { background: #d7c39b; border-color: #d7c39b; color: #233d31; box-shadow: inset 0 1px #fff6; }
+.collection-select-panel .garage-primary:hover { background: #e5d4b5; }
+.garage-resume { border-radius: 13px; background: #faf9f3; border-color: #dcded3; margin-top: 22px; }
+.generation-layout { gap: 24px; }
+.generation-portrait { border-radius: 22px; border-color: #d9ddcf; background: linear-gradient(145deg, #faf9f3, #e5e9de); box-shadow: var(--finish-shadow); }
+.generation-portrait h2 { font-size: 43px; letter-spacing: -1px; }
+.generation-list { gap: 18px; }
+.generation-card { border-color: #dedfd5; padding: 30px; border-radius: 20px; box-shadow: var(--finish-shadow); }
+.generation-card h2 { font-size: 36px; letter-spacing: -.8px; }
+.generation-card-actions { margin-top: 27px; }
+.coverage-badge { border-radius: 6px; letter-spacing: .2px; }
+.garage-primary, .garage-secondary, .small-btn { transition: background .18s, border-color .18s, box-shadow .18s; }
+.garage-primary { border-radius: 9px; box-shadow: inset 0 1px #fff2, 0 5px 12px -9px #203a3355; }
+.generation-card-actions .garage-primary { padding: 13px 18px; }
+.library-source-card { border-color: #dedfd5; border-radius: 16px; box-shadow: var(--finish-shadow); }
+.vehicle-context { padding-top: 18px; padding-bottom: 12px; }
+.vehicle-breadcrumb strong { background: #e7ebdf; border: 1px solid #d9dfcf; border-radius: 5px; }
+.vehicle-switches button { padding-bottom: 5px; border-bottom: 1px solid transparent; }
+.vehicle-switches button:hover { border-bottom-color: #ad9468; }
+.hero-frame { border-radius: 20px; border-color: #d6dbce; box-shadow: var(--finish-shadow); }
+.hero-copy { border-left: 0; padding-left: 38px; background: #fdfcf7; }
+.hero-copy h1 { font-weight: 650; letter-spacing: .3px; }
+.hero-visual { background: radial-gradient(ellipse at 50% 45%, #f6f6ee, #e4e7dd); }
+.location-links { border-radius: 11px; box-shadow: 0 2px 4px #253e3303; }
+.zone-btn { border-radius: 11px; border-color: #d8ddcf; background: #fffefb; }
+.zone-btn.active { background: #294738; }
+.pane { border-radius: 14px; border-color: #d4dccc; box-shadow: var(--finish-shadow); }
+.side-pane { border-color: #2c4135; }
+.doc-head { padding-top: 23px; }
+.doc-title-row h3 { font-weight: 650; letter-spacing: .3px; }
+.parts-header { background: #f4f6ee; }
+.part-entry { border-radius: 9px; margin: 5px 0; border-bottom-color: #eef0e7; }
+.part-entry.selected { background: #e9efdf; box-shadow: inset 3px 0 #667c4b; }
+.part-meta strong { font-weight: 700; }
+.row-add, .row-tools { border-radius: 7px; }
+.service-note { background: #f5f3eb; border-radius: 0 7px 7px 0; }
+.manual-model-specs {
+  border: 1px solid #b5a17d; border-radius: 18px; background: #f2f3ec;
+  box-shadow: var(--finish-shadow); margin: 22px 0 28px;
+}
+.manual-model-specs>summary {
+  padding: 22px 26px; min-height: 84px; gap: 18px;
+  background: linear-gradient(115deg, #294638, #344f40); color: #fcfbf3;
+}
+.model-info-title { font-size: 21px; font-weight: 700; letter-spacing: 1px; }
+.model-info-title:before { content: ''; display: inline-block; width: 4px; height: 20px; background: #d7bc87; border-radius: 3px; margin-right: 13px; vertical-align: -3px; }
+.model-info-preview { color: #d0d9c8; font-size: 12px; letter-spacing: .5px; }
+.model-info-toggle { color: #f1dfbc; padding: 7px 12px; border: 1px solid #b9c4a74d; border-radius: 8px; font-size: 12px; gap: 13px; background: #fff1; }
+.model-info-toggle:after { font-size: 22px; }
+.manual-model-specs[open]>summary { border-bottom-color: #253e32; }
+.model-info-body { padding: 22px; }
+.model-info-grid { gap: 18px; }
+.model-info-card { border: 1px solid #e0e4d7; border-radius: 15px; padding: 22px; background: var(--finish-paper); box-shadow: 0 4px 12px -9px #203a3326; }
+.model-info-card h3 { gap: 12px; margin-bottom: 16px; font-size: 17px; font-weight: 700; letter-spacing: .5px; }
+.model-info-card h3>span { font: 22px/1 Georgia, serif; color: #a58a5d; background: transparent; border: 0; border-right: 1px solid #e2dac8; border-radius: 0; padding: 0 11px 0 0; letter-spacing: -.5px; }
+.info-facts .info-fact { padding: 11px 0; border-top-color: #eceee6; gap: 14px; grid-template-columns: minmax(90px,.8fr) minmax(0,1.2fr); }
+.manual-model-specs .info-fact dt { font-size: 12px; line-height: 1.75; color: #6f796b; }
+.manual-model-specs .info-fact dd { font-size: 13px; line-height: 1.75; font-weight: 650; color: #253f31; }
+.info-card-wide .info-facts .info-fact { grid-template-columns: minmax(115px,.68fr) minmax(0,1.32fr); }
+.info-card-note { margin: 13px 0; color: #737e6b; font-size: 11px; }
+.info-source-link { font-size: 11px; font-weight: 500; padding: 6px 9px; margin-top: 12px; margin-right: 4px; border: 1px solid #e6e7db; background: #f8f9f1; border-radius: 6px; text-decoration: none; }
+.info-source-link:hover { background: #edf1e4; border-color: #bac7ab; }
+.maintenance-table-wrap { border: 1px solid #e1e6d5; border-radius: 9px; overflow: hidden; background: #f8faf2; margin: 0 0 14px; }
+.maintenance-table caption { padding: 12px 13px 4px; margin: 0; color: #5e7057; font-size: 11px; font-weight: 600; }
+.maintenance-table thead { background: transparent; }
+.maintenance-table thead th { padding-top: 7px; padding-bottom: 8px; font-size: 11px; font-weight: 500; color: #73836a; }
+.maintenance-table th, .maintenance-table td { padding: 12px 13px; border-bottom-color: #e3e8d9; }
+.maintenance-table tbody tr:last-child>* { border-bottom: 0; }
+.maintenance-table tbody th { font-size: 12px; font-weight: 500; }
+.maintenance-table td:first-of-type { font-size: 16px; font-weight: 700; letter-spacing: .2px; }
+.riding-advice { margin-top: 20px; padding: 19px 20px; background: #f6f4ec; border: 1px solid #e5dfcf; border-radius: 11px; }
+.riding-advice>b { display: block; font-size: 14px; font-weight: 700; color: #5c654d; letter-spacing: .4px; padding-bottom: 12px; margin-bottom: 12px; border-bottom: 1px solid #e2dccb; }
+.riding-advice>b:before { content: ''; display: inline-block; width: 15px; height: 2px; background: #ae9060; margin-right: 9px; vertical-align: 4px; }
+.riding-advice p { font-size: 12px; color: #52634f; line-height: 1.95; margin: 11px 0; }
+.riding-advice p strong { font-weight: 650; color: #2d4c37; }
+.riding-advice small { display: block; font-size: 10px; line-height: 1.8; color: #818370; }
+.general-oil-advice { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px 18px; }
+.general-oil-advice>b { grid-column: 1/-1; margin: 0; }
+.general-oil-advice>p { margin: 0; min-width: 0; }
+.general-oil-advice>p:first-of-type { grid-column: 1/-1; margin-top: -6px; }
+.general-oil-advice>p:not(:first-of-type) { padding: 0 0 0 12px; border-left: 1px solid #d7c7a8; }
+.general-oil-advice>p>strong { display: inline-block; margin-bottom: 5px; font-size: 12px; }
+.model-info-sources { margin-top: 20px; padding: 17px 2px 0; border-top-color: #daddcf; }
+.model-info-sources>summary { color: #556a4b; font-size: 12px; }
+.model-info-sources ul { margin-top: 15px; }
+.cart-drawer { background: #fffef9; box-shadow: -12px 0 50px #213d341a; }
+.cart-item { border-bottom-color: #e3e8d9; }
+.cart-item-art { border-radius: 12px; }
+.cart-head { background: #f1f4e9; border-bottom: 1px solid #dce3d1; }
+.cart-sku { letter-spacing: .6px; }
+.cart-foot { background: #f8f9f2; }
+@media(min-width:1500px) { .manual-model-specs .info-fact dd { font-size: 14px; } .riding-advice p { font-size: 13px; } }
+@media(max-width:1100px) {
+  .collection-showroom { padding: 24px; }
+  .model-info-card { padding: 20px; }
+  .info-card-wide .info-facts .info-fact { grid-template-columns: minmax(95px,.8fr) minmax(0,1.2fr); }
+  .general-oil-advice { grid-template-columns: 1fr; }
+}
+@media(max-width:700px) {
+  .garage-bar { height: 96px; }
+  .garage-cat { width: 52px; height: 52px; }
+  .garage-brand { gap: 12px; }
+  .garage-brand-copy>strong { font-size: 24px; letter-spacing: 3px; }
+  .garage-brand-copy>small { font-size: 13px; letter-spacing: 1.2px; }
+  .garage-main { padding-top: 28px; }
+  .garage-heading h1 { font-size: 34px; }
+  .garage-heading p { font-size: 13px; }
+  .collection-card { border-radius: 18px; }
+  .collection-showroom { padding: 20px 14px; }
+  .collection-lineup { gap: 10px; }
+  .collection-bike { padding: 9px 5px 7px; border-radius: 12px; }
+  .collection-bike figcaption { padding-top: 3px; }
+  .collection-bike figcaption button { font-size: 11px; }
+  .collection-select-panel { padding: 21px; }
+  .generation-card { padding: 24px; border-radius: 16px; }
+  .generation-card h2 { font-size: 33px; }
+  .generation-portrait h2 { font-size: 35px; }
+  .generation-portrait { padding: 25px; }
+  .hero-copy { padding: 25px; }
+  .hero-frame { border-radius: 15px; }
+  .vehicle-context { padding-top: 12px; }
+  .manual-model-specs { border-radius: 13px; margin: 18px 0 23px; }
+  .manual-model-specs>summary { padding: 18px 16px; min-height: 90px; gap: 10px; }
+  .model-info-title { font-size: 18px; letter-spacing: .4px; }
+  .model-info-title:before { height: 17px; margin-right: 9px; vertical-align: -2px; }
+  .model-info-preview { font-size: 10px; letter-spacing: 0; }
+  .model-info-toggle { font-size: 10px; padding: 5px 8px; gap: 7px; }
+  .model-info-toggle:after { font-size: 19px; }
+  .model-info-body { padding: 11px; }
+  .model-info-grid { gap: 12px; }
+  .model-info-card { border-radius: 11px; padding: 18px 16px; }
+  .model-info-card h3 { font-size: 16px; margin-bottom: 15px; }
+  .model-info-card h3>span { font-size: 21px; }
+  .info-facts .info-fact, .info-card-wide .info-facts .info-fact { grid-template-columns: 98px minmax(0,1fr); gap: 12px; padding: 10px 0; }
+  .manual-model-specs .info-fact dt { font-size: 11px; }
+  .manual-model-specs .info-fact dd { font-size: 12px; }
+  .riding-advice { padding: 16px; margin-top: 18px; border-radius: 9px; }
+  .riding-advice>b { font-size: 13px; line-height: 1.7; }
+  .riding-advice p { font-size: 12px; line-height: 1.95; }
+  .general-oil-advice { grid-template-columns: 1fr; gap: 15px; }
+  .maintenance-table td:first-of-type { font-size: 14px; }
+  .maintenance-table th, .maintenance-table td { padding: 11px 10px; }
+  .info-source-link { font-size: 10px; padding: 6px 8px; }
+}
+@media(prefers-reduced-motion:reduce) { .collection-bike, .garage-primary, .garage-secondary, .small-btn { transition: none; } }
+
+
+.gear-ratio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 8px}.gear-ratio-grid>span{display:block;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:12px;background:#f2f5eb;padding:3px 6px;border-radius:4px}@media(max-width:700px){.gear-ratio-grid{gap:4px}.gear-ratio-grid>span{font-size:10px;padding:3px 4px}}
+
+/* Shared controls: a consistent hierarchy across navigation, readers and baskets. */
+.topbar { box-shadow: 0 2px 18px #233b2e08; }
+.topbar-inner { height: 82px; }
+.brand-title.gaggle-manual-brand { font-size: 19px; font-weight: 750; letter-spacing: 2.1px; }
+.brand-title.gaggle-manual-brand em { font-style: normal; font-size: 12px; letter-spacing: 1px; color: #65725f; border-left: 1px solid #d9d9ca; margin-left: 10px; padding-left: 12px; }
+.brand-sub { font-size: 9px; letter-spacing: 1.6px; color: #8a806a; }
+.manual-cat { width: 45px; height: 45px; }
+.search-box { background: #f5f5ef; border: 1px solid #dcdfd3; height: 42px; border-radius: 9px; }
+.search-box:focus-within { border-color: #9caa8b; background: #fffefb; box-shadow: 0 0 0 3px #aabd8a1f; }
+.small-btn { min-height: 42px; border-color: #d6ddcd; background: #fffefb; font-weight: 600; letter-spacing: .2px; box-shadow: inset 0 1px #fff; }
+.small-btn.primary { background: #284537; border-color: #284537; }
+.small-btn:active, .garage-primary:active, .garage-secondary:active { transform: translateY(1px); }
+.vehicle-context { gap: 18px; align-items: center; padding-top: 17px; padding-bottom: 6px; }
+.vehicle-breadcrumb { gap: 12px; font-size: 12px; color: #8b9385; }
+.vehicle-breadcrumb button { padding: 7px 0; font-weight: 600; color: #65775c; }
+.vehicle-breadcrumb strong { padding: 6px 10px; font-size: 11px; letter-spacing: .6px; color: #405d37; background: #e7eddf; border: 1px solid #d7e0ca; }
+.vehicle-switches { display: inline-flex; align-items: stretch; gap: 3px; padding: 5px; background: #fffef9; border: 1px solid #d9dfd0; border-radius: 12px; box-shadow: 0 4px 14px -9px #263e3333; }
+.vehicle-switches button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 39px; padding: 9px 14px; border: 1px solid transparent; border-radius: 8px; font-size: 12px; font-weight: 600; color: #53654a; line-height: 1.4; white-space: nowrap; background: transparent; }
+.vehicle-switches button span { color: #9b865e; margin: 0; font-size: 13px; }
+.vehicle-switches button[data-manual-reference] { background: #2d4b3a; color: #fffcf1; border-color: #2d4b3a; box-shadow: inset 0 1px #fff2; }
+.vehicle-switches button[data-manual-reference] span { color: #d7c49c; }
+.vehicle-switches button:hover { background: #f0f3e8; border-color: #e0e6d6; }
+.vehicle-switches button[data-manual-reference]:hover { background: #3b5945; border-color: #3b5945; }
+.vehicle-switches button:focus-visible { outline-offset: 1px; }
+.garage-secondary { background: #fffef9; border-color: #ced8c4; border-radius: 9px; color: #426039; }
+.garage-secondary:hover { background: #eef3e5; border-color: #9eb18b; }
+.garage-top-nav button { border-radius: 8px; padding: 10px 15px; border: 1px solid #d8dece; background: #fdfcf7; font-size: 12px; }
+.garage-trail button { font-size: 12px; color: #64785a; }
+.generation-comparison, .dossier-provenance, .fitment-notes { border-radius: 13px; border-color: #dce2d3; background: #fafbf4; }
+.generation-comparison>summary { padding: 19px 24px; font-size: 13px; color: #506647; }
+.dossier-toolbar { background: #f9faf3; padding: 14px 18px; border: 1px solid #dbe1d2; border-radius: 13px; }
+.dossier-toolbar select { border-radius: 8px; border-color: #d0dac5; min-height: 43px; }
+.coverage-strip { background: #e9eee1; border: 1px solid #d7dfcb; border-radius: 12px; margin-top: 22px; }
+.document-filters { padding: 5px; background: #e8eddf; border: 1px solid #dae2ce; border-radius: 11px; width: fit-content; max-width: 100%; }
+.document-filters button { border-radius: 7px; border-color: transparent; background: transparent; min-height: 36px; font-size: 12px; padding: 8px 15px; }
+.document-filters button.active { background: #fffef9; border-color: #d6deca; color: #2f503a; box-shadow: 0 2px 5px #253e3308; }
+.source-open-link { border-radius: 7px; color: #3e613d; font-weight: 600; }
+.source-state { border-radius: 5px; font-weight: 600; letter-spacing: .3px; }
+.library-source-card { padding: 24px; }
+.library-source-card h3 { font-size: 18px; font-weight: 650; line-height: 1.6; }
+.library-portals { padding: 17px 0; border-top-color: #dbe1d2; }
+.side-head { background: #233e2f; padding: 23px 17px 18px; }
+.side-head h3 { font-weight: 600; letter-spacing: .7px; }
+.side-head select { min-height: 40px; border: 1px solid #788d674d; border-radius: 7px; background: #324e3c; }
+.module-list { padding: 10px; }
+.module-button { padding: 11px 9px; border-radius: 8px; transition: background .15s; }
+.module-code { font-family: ui-monospace, Consolas, monospace; letter-spacing: .2px; color: #c5b38d; }
+.module-button.active { background: #edf1e5; box-shadow: inset 3px 0 #b59c6d; }
+.module-button.active .module-code { color: #8e7548; }
+.module-section-label { font-size: 9px; letter-spacing: 1.2px; color: #afbda1; }
+.pane-footer { padding: 13px 16px; line-height: 1.9; }
+.doc-head { background: #fdfef9; padding: 21px 22px 15px; }
+.view-tabs { padding: 4px; background: #edf1e4; border-color: #dce4cf; border-radius: 9px; }
+.view-tabs button { min-height: 37px; font-size: 12px; letter-spacing: .4px; border-radius: 6px; }
+.view-tabs button.active { background: #324f3a; box-shadow: 0 2px 6px #253e3317; }
+.viewer-tools { border-radius: 10px; background: #fffef9f5; padding: 4px 6px; box-shadow: 0 5px 20px #2e49331a; border-color: #d8e1cd; }
+.viewer-tools button { border-radius: 6px; }
+.viewer-tools button:hover { background: #e9f0df; }
+.number-nav { background: #f5f8ee; padding: 14px 16px; }
+.number-chip { border-radius: 6px; border-color: #d4dfc7; background: #fffefb; min-height: 33px; font-size: 11px; }
+.number-chip:hover { border-color: #92aa7d; background: #e9f0df; }
+.number-chip.active { background: #365336; border-color: #365336; color: #fffdf3; box-shadow: 0 2px 6px #263e331a; }
+.parts-header { padding: 20px 18px 16px; background: #f0f5e8; }
+.parts-header h3 { font-size: 19px; font-weight: 650; }
+.part-filter { padding: 11px 14px; background: #fafcf5; }
+.part-filter input { background: #f0f5e8; min-height: 38px; border-color: #dce6ce; border-radius: 8px; }
+.part-entry { padding-top: 8px; padding-bottom: 12px; }
+.part-row-sku>code { letter-spacing: .25px; color: #6f7e5d; }
+.row-copy-sku { border-radius: 6px; }
+.row-copy-sku:hover { background: #e1ecd4; }
+.row-add { background: #f4f9ed; border-color: #ccddba; min-height: 45px; }
+.row-add:hover, .row-tools:hover { background: #e1ecd4; border-color: #a6bd8b; }
+.part-torque.found { font-size: 12px; color: #355b2e; letter-spacing: .2px; }
+.part-torque.neutral { color: #7a886c; }
+.service-note>b { color: #8b7049; font-weight: 650; letter-spacing: .3px; }
+.overlay, .cart-overlay { background: #14271e85; backdrop-filter: blur(8px); }
+.modal { border: 1px solid #cbd8be; border-radius: 18px; background: #fffef9; box-shadow: 0 30px 110px #0e23194d; }
+.modal-head { background: #f3f6eb; padding: 23px 26px; border-bottom: 1px solid #dce5d0; }
+.modal-head h3 { font-size: 21px; font-weight: 650; letter-spacing: .4px; }
+.modal-body { padding: 25px 26px; }
+.close-modal { background: #fffef9; border-color: #d6e0c9; width: 36px; height: 36px; border-radius: 9px; font-size: 22px; }
+.close-modal:hover { background: #e9f0df; border-color: #adc495; }
+.modal-search { background: #f4f7ed!important; border-color: #d7e2c8!important; border-radius: 9px!important; padding: 12px 14px!important; }
+.torque-row { padding: 15px 12px; border-bottom-color: #e2e9d9; }
+.torque-row strong { font-variant-numeric: tabular-nums; }
+.doc-option { border-radius: 10px; padding: 18px; border-color: #dce5d0; background: #fcfdf7; }
+.doc-option:hover { background: #edf4e3; border-color: #b0c399; }
+.index-item { border-radius: 8px; padding: 12px; border-color: #dce6d0; background: #f8fbf2; }
+.index-item:hover { background: #eaf2df; }
+.torque-panel { border: 1px solid #d6e2c7; border-radius: 11px; background: #eef5e4; padding: 19px; }
+.source-actions .chip { border-radius: 7px; min-height: 37px; background: #f5f8ed; border-color: #d5e2c7; }
+.note-area summary, .original-info summary { padding: 13px 0; font-size: 12px; color: #59734b; }
+.note-area textarea { border-radius: 8px; background: #fafcf5; border-color: #d8e3cb; padding: 13px; }
+.detail-cart-bar { border-top: 1px solid #e2e8d8; padding-top: 17px; }
+.add-current { background: #2e5135; border-radius: 9px; }
+.cart-drawer { width: min(600px,100%); border-left-color: #d5dfc8; }
+.cart-head { padding: 28px 29px 23px; background: #f2f6e9; }
+.cart-head h2 { font-size: 29px; font-weight: 650; letter-spacing: .6px; }
+.cart-head p { color: #78866c; }
+.cart-body { padding: 5px 27px; }
+.cart-item { padding: 24px 0; gap: 18px; }
+.cart-item-info h3 { font-size: 18px; font-weight: 650; line-height: 1.5; }
+.cart-item-overline { font-size: 10px; color: #8b967b; letter-spacing: .4px; }
+.cart-item-art { width: 97px; height: 94px; background: #fff; border-color: #dce6d0; border-radius: 12px; padding: 8px; }
+.cart-item-art span { border-radius: 4px; font: 11px/1.4 ui-monospace, Consolas, monospace; padding: 4px 6px; }
+.cart-sku-line { margin: 8px 0; gap: 5px 9px; }
+.cart-copy-sku { background: #f5f9ef; border: 1px solid #dae5ce; border-radius: 6px; padding: 6px 9px; font-size: 10px; }
+.cart-stepper { border-radius: 8px; border-color: #cbdcbc; background: #fffefb; overflow: hidden; }
+.cart-stepper button:hover { background: #eaf2e0; }
+.cart-foot { border-top: 1px solid #dce6d0; padding: 23px 28px; background: #f5f8ee; }
+.cart-totals { padding-bottom: 14px; margin-bottom: 15px; border-bottom: 1px solid #dce6ce; }
+.cart-totals strong { font: 27px/1 Georgia,serif; color: #385232; }
+.cart-export-actions .small-btn { border-radius: 8px; min-height: 44px; }
+.search-results { border: 1px solid #d8e2cc; border-radius: 12px; box-shadow: 0 14px 35px #203a3329; background: #fffefb; }
+.suggest { padding: 15px 16px; border-bottom: 1px solid #e7ecde; }
+.suggest:hover { background: #eff5e6; }
+.suggest strong { font-size: 13px; font-weight: 650; }
+.suggest span { font-size: 11px; color: #7c8a6f; }
+.garage-dialog { border-color: #d4dfc6; border-radius: 17px; box-shadow: 0 30px 100px #12251d59; }
+.garage-dialog::backdrop { background: #14271e85; backdrop-filter: blur(8px); }
+.document-reader .reader-bar { background: #243e2e; border-bottom: 1px solid #6d805e; }
+.reader-toolbar { background: #f2f6e8; border-bottom: 1px solid #d4e0c6; }
+.reader-toolbar button { border-radius: 7px; }
+.reader-canvas { background: #e6ecdd; }
+.toast { border: 1px solid #6c805d; background: #294532; color: #fffdf4; border-radius: 10px; box-shadow: 0 8px 28px #162a2340; }
+.garage-footer, .footer { color: #8c9581; letter-spacing: .5px; }
+/* Compact body-location introduction: approximately one quarter less vertical space. */
+@media(min-width:701px) {
+  .hero-frame { min-height: 293px; }
+  .hero-visual { min-height: 293px; padding: 22px 16px 10px; }
+  .bike-scene { width: min(75%,510px); }
+  .hero-copy { padding: 24px 30px; }
+  .hero-copy h1 { font-size: clamp(28px,2.6vw,36px); line-height: 1.24; margin: 12px 0 11px; }
+  .hero-copy p { font-size: 13px; line-height: 1.8; }
+  .hero-actions { margin-top: 17px; gap: 17px; }
+  .hero-actions .small-btn { min-height: 37px; padding: 9px 14px; }
+  .hero-caption { margin-top: 18px; font-size: 9px; }
+}
+@media(max-width:1100px) {
+  .brand-title.gaggle-manual-brand { font-size: 16px; }
+  .brand-title.gaggle-manual-brand em { font-size: 10px; margin-left: 6px; padding-left: 8px; }
+  .vehicle-switches button { padding: 8px 10px; gap: 9px; font-size: 11px; }
+}
+@media(max-width:700px) {
+  .topbar-inner { height: auto; min-height: 112px; }
+  .manual-cat { width: 38px; height: 38px; border-radius: 11px; }
+  .brand-title.gaggle-manual-brand { font-size: 15px; letter-spacing: 1.7px; }
+  .brand-title.gaggle-manual-brand em { display: block; border: 0; padding: 0; margin: 4px 0 0; font-size: 9px; letter-spacing: 1px; }
+  .brand-sub { margin-top: 4px; font-size: 8px; }
+  .vehicle-context { display: flex; flex-wrap: wrap; gap: 10px; padding-top: 13px; }
+  .vehicle-breadcrumb { font-size: 11px; gap: 10px; }
+  .vehicle-breadcrumb strong { font-size: 10px; padding: 4px 7px; }
+  .vehicle-switches { width: 100%; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 3px; padding: 4px; border-radius: 10px; }
+  .vehicle-switches button, .vehicle-switches button[data-manual-reference] { font-size: 11px; min-height: 38px; padding: 8px 5px; gap: 7px; border-radius: 7px; }
+  .vehicle-switches button span { font-size: 11px; }
+  .hero-copy { padding: 18px 21px; }
+  .hero-copy h1 { font-size: 28px; line-height: 1.24; margin: 10px 0; }
+  .hero-copy p { font-size: 12px; line-height: 1.7; }
+  .hero-actions { margin-top: 12px; }
+  .hero-visual { min-height: 0; padding: 31px 10px 8px; }
+  .bike-scene { width: 77%; }
+  #manual-app .scene-topline span:last-child { font-size: 10px; padding: 5px 8px; }
+  .dossier-toolbar { padding: 11px 12px; }
+  .document-filters { gap: 3px; flex-wrap: wrap; }
+  .document-filters button { font-size: 11px; padding: 7px 10px; }
+  .library-source-card { padding: 20px; }
+  .doc-head { padding: 17px 15px 12px; }
+  .view-tabs button { font-size: 11px; min-height: 36px; }
+  .module-list { padding: 8px; }
+  .module-button { min-height: 42px; padding: 9px; }
+  .parts-header { padding: 17px 16px 14px; }
+  .modal { border-radius: 14px; }
+  .modal-head { padding: 18px; }
+  .modal-head h3 { font-size: 18px; }
+  .modal-body { padding: 18px; }
+  .cart-head { padding: 23px 20px 19px; }
+  .cart-head h2 { font-size: 25px; }
+  .cart-body { padding: 4px 18px; }
+  .cart-item { gap: 13px; padding: 20px 0; }
+  .cart-item-art { width: 70px; height: 76px; border-radius: 9px; }
+  .cart-item-info h3 { font-size: 15px; }
+  .cart-foot { padding: 19px 20px max(19px,env(safe-area-inset-bottom)); }
+  .cart-totals strong { font-size: 24px; }
+}
+
+.vehicle-switches button[data-model-switch]{color:#31513a;background:#eef3e5;border-color:#e2e9d7}.vehicle-switches button[data-model-switch]:hover{background:#e1ebd4;border-color:#c4d4b1}
+
+/* Keep inferred/general references distinct from dedicated specifications. */
+.basis-reference{color:#785a2c!important;background:#f3eadb!important;border:1px solid #d9c5a3;}
+.service-note .text-link{white-space:normal;overflow-wrap:anywhere;font-size:.82rem;}
+
+.model-data-review-notice{margin:12px 4px 20px;padding:10px 16px;border-left:3px solid #a68a59;color:#53665b;font-size:13px;line-height:1.7;background:#f3f1e8;border-radius:0 8px 8px 0}

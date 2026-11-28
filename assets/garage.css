@@ -1,0 +1,190 @@
+/* MOTO ATLAS — vehicle > model > manual. All product imagery stays original. */
+:root{--garage-ink:#203a33;--garage-muted:#65716b;--garage-gold:#9b784e;--garage-paper:#fffdf9;--garage-line:#d3d8ce}
+[hidden]{display:none!important}
+.garage-app{min-height:100dvh;background:radial-gradient(ellipse at 90% 25%,#e6e6da70,transparent 55%),#f0eee7;color:var(--garage-ink);display:flex;flex-direction:column}
+.garage-container{width:min(1184px,100%);padding:0 40px;margin:0 auto;box-sizing:border-box}
+.garage-header{border-bottom:1px solid #d3d7cc;background:#faf9f4e8}
+.garage-bar{height:92px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.garage-brand{display:flex;gap:13px;align-items:center;text-decoration:none;color:var(--garage-ink)}
+.garage-monogram{font-family:Georgia,serif;font-size:32px;line-height:1;width:50px;height:50px;border:1px solid #a5b4a4;display:grid;align-items:center;justify-content:center;position:relative;background:#223d33;color:#fbf6ea;border-radius:8px;box-shadow:inset 0 0 0 4px #304d41}
+.garage-monogram>span{position:absolute;right:5px;bottom:6px;color:#d1b88b;font-size:22px}
+.garage-brand strong{display:block;font-size:15px;letter-spacing:3.3px;font-weight:750}
+.garage-brand small{display:block;margin-top:7px;font-size:11px;letter-spacing:2px;color:#69766b}
+.garage-top-nav{display:flex;align-items:center;gap:24px}
+.garage-top-nav button{background:none;border:0;padding:10px 0;font-size:13px;font-weight:650;color:#45574a;cursor:pointer}
+.garage-top-nav .garage-manage{padding:10px 13px;border:1px solid #c4cec1;border-radius:7px;background:#fffdf7;display:flex;gap:16px;align-items:center}
+.garage-top-nav .garage-manage span{font-size:18px;color:#7d6446}
+.garage-main{padding-top:46px;padding-bottom:46px;flex:1}
+.garage-trail{display:flex;align-items:center;flex-wrap:wrap;gap:10px;font-size:12px;color:#69766d;margin-bottom:26px;min-height:24px}
+.garage-trail button{padding:3px 0;border:0;background:none;color:#506454;cursor:pointer}
+.garage-trail strong{font-weight:650;color:var(--garage-ink)}
+.garage-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:22px;margin-bottom:30px}
+.garage-kicker{font-size:10px;letter-spacing:2.6px;font-weight:700;color:#8c6d45;display:flex;gap:10px;align-items:center;text-transform:uppercase}
+.garage-kicker:before{content:'';width:25px;height:1px;background:#a18359}
+.garage-heading h1{font-family:"Songti TC","Noto Serif TC","PMingLiU",Georgia,serif;font-size:43px;letter-spacing:2px;line-height:1.35;font-weight:650;margin:13px 0 10px}
+.garage-heading p{font-size:14px;line-height:1.8;color:#5c6c62;margin:0}
+.garage-steps{display:flex;align-items:center;gap:15px;white-space:nowrap;padding-bottom:6px;color:#889186;font-size:11px}
+.garage-steps span{display:flex;gap:7px;align-items:center}
+.garage-steps b{font-family:Georgia,serif;font-size:16px;font-weight:400}
+.garage-steps i{height:1px;width:25px;background:#c7cec0}
+.garage-steps .current{color:#273f32;font-weight:750}
+.vehicle-grid{display:grid;grid-template-columns:1fr;gap:22px}
+.vehicle-card{padding:0;display:grid;grid-template-columns:1.35fr 1fr;text-align:left;width:100%;border:1px solid #bdc6b7;background:#fffefb;border-radius:16px;overflow:hidden;cursor:pointer;color:var(--garage-ink);box-shadow:0 18px 48px -35px #26413170;transition:box-shadow .2s,border-color .2s,transform .2s}
+.vehicle-card:hover{border-color:#829982;box-shadow:0 24px 48px -32px #26413175;transform:translateY(-3px)}
+.vehicle-card:focus-visible,.garage-app button:focus-visible,.vehicle-context button:focus-visible,.garage-dialog button:focus-visible{outline:3px solid #987347;outline-offset:4px}
+.vehicle-card-art{padding:26px 18px;min-height:330px;background:linear-gradient(128deg,#e6e7df,#f8f7f0);display:flex;align-items:center;justify-content:center;position:relative;border-right:1px solid #c6cfc0}
+.vehicle-card-art:after{content:'';position:absolute;inset:17px;border:1px solid #ccd1c34d;border-radius:8px;pointer-events:none}
+.vehicle-card-art img{display:block;width:100%;max-width:540px;mix-blend-mode:multiply;height:auto;object-fit:contain}
+.vehicle-art-placeholder{font-family:Georgia,serif;font-size:46px;letter-spacing:3px;opacity:.28;padding:32px}
+.vehicle-card-info{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:36px 44px;position:relative}
+.vehicle-card-info:before{content:'';position:absolute;left:44px;top:30px;width:26px;height:2px;background:#aa8c60}
+.vehicle-maker{font-size:11px;letter-spacing:3.1px;font-weight:700;color:#71806e}
+.vehicle-card-info h2{font-size:58px;line-height:1.1;letter-spacing:-1.8px;font-weight:800;margin:12px 0 17px}
+.vehicle-card-info p{font-size:13px;line-height:1.8;color:#61705f;margin:0 0 33px}
+.vehicle-card-action{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:18px;border-top:1px solid #d3dacb;width:100%;font-size:14px;font-weight:700}
+.vehicle-card-action span{font-size:24px;color:#947247;line-height:1}
+.garage-resume{margin-top:22px;border:1px solid #cad2c4;border-radius:9px;padding:15px 19px;background:#f8f9f2;display:flex;gap:18px;align-items:center;justify-content:space-between}
+.garage-resume small{display:block;color:#6c796b;font-size:10px;letter-spacing:1px;margin-bottom:5px}
+.garage-resume strong{font-size:14px;letter-spacing:.4px}
+.garage-resume button{border:0;background:#263f33;color:#fff8ec;padding:11px 17px;border-radius:6px;font-weight:650;font-size:12px;cursor:pointer}
+.garage-footer{padding-top:23px;padding-bottom:27px;border-top:1px solid #d2d7cb;display:flex;justify-content:space-between;gap:20px;font-size:10px;color:#6f7e6c;letter-spacing:1px}
+.garage-footer>span:first-child{font-weight:650}.garage-footer i{display:inline-block;width:18px;height:1px;background:#a59578;vertical-align:middle;margin:0 10px}
+.model-layout{display:grid;grid-template-columns:1.04fr 1fr;gap:24px}
+.model-portrait{border:1px solid #bdc7b5;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#e0e3d8,#f8f6ec);position:relative;min-height:360px;display:flex;align-items:center;padding:45px 16px 20px}
+.model-portrait:before{content:'';position:absolute;inset:16px;border:1px solid #aab8a04d;border-radius:7px;pointer-events:none}
+.model-portrait-label{position:absolute;top:26px;left:29px;right:29px;display:flex;align-items:center;justify-content:space-between;font-size:10px;letter-spacing:2.8px;color:#5f725c;font-weight:700}
+.model-portrait-label b{font-size:15px;letter-spacing:1px;color:#244131}
+.model-portrait img{width:100%;height:auto;display:block;mix-blend-mode:multiply}
+.model-list{display:flex;flex-direction:column;gap:14px}
+.model-card{display:block;width:100%;text-align:left;border:1px solid #b5c3b0;border-radius:11px;background:#fffdf8;padding:25px 27px;cursor:pointer;color:#253f32;position:relative;box-shadow:0 9px 26px -24px #152f22;transition:background .15s,border-color .15s}
+.model-card:hover{background:#f5f7ee;border-color:#6a856b}
+.model-card-top{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.model-card h2{font-size:35px;font-weight:800;letter-spacing:.4px;margin:0}
+.model-card .model-state{font-size:10px;font-weight:650;letter-spacing:.5px;display:flex;align-items:center;gap:6px;color:#3b6041}
+.model-card .model-state:before{content:'';width:5px;height:5px;background:#5c7952;border-radius:50%}
+.model-card p{font-size:12px;line-height:1.7;color:#60735f;margin:11px 0 22px}
+.model-card-bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #d2dcc9;padding-top:13px;font-size:12px;font-weight:750}
+.model-card-bottom span{font-size:22px;color:#8d6f47}
+.model-card.pending{background:#e9e9df;border-color:#c4cabc;box-shadow:none;color:#50624e}
+.model-card.pending:hover{background:#e3e6d9;border-color:#94a48a}
+.model-card.pending .model-state{color:#7c7a65}.model-card.pending .model-state:before{background:#a59a7e}
+.model-card.pending p{color:#7c8474}
+.remember-row{display:flex;align-items:center;gap:9px;font-size:12px;color:#5a6d56;padding:5px 0}
+.remember-row input{accent-color:#2b5036;width:16px;height:16px;flex-shrink:0}
+.model-add{align-self:flex-start;border:0;border-bottom:1px solid #abb7a2;background:none;padding:7px 0;color:#63745d;cursor:pointer;font-size:11px}
+.garage-empty-panel{background:#fffcf6;border:1px solid #c5cdbb;border-radius:15px;overflow:hidden;display:grid;grid-template-columns:.85fr 1.3fr;min-height:330px}
+.garage-empty-code{background:linear-gradient(145deg,#dce2d1,#efefe4);display:flex;align-items:center;justify-content:center;flex-direction:column;position:relative;padding:35px}
+.garage-empty-code span{font-size:10px;letter-spacing:3px;color:#697d60;margin-bottom:18px}
+.garage-empty-code strong{font-size:62px;font-weight:800;letter-spacing:-1px;color:#445d3e}
+.garage-empty-copy{padding:40px 43px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.garage-empty-copy h2{font-size:25px;font-weight:700;letter-spacing:1px;margin:14px 0}
+.garage-empty-copy p{font-size:13px;line-height:1.95;color:#6a7761;margin:0 0 25px;max-width:380px}
+.garage-primary,.garage-secondary{display:inline-flex;justify-content:center;align-items:center;gap:14px;padding:12px 19px;min-height:43px;cursor:pointer;border-radius:7px;font-size:12px;font-weight:700;text-decoration:none}
+.garage-primary{color:#fffaf0;background:#263f33;border:1px solid #263f33}.garage-primary:hover{background:#3d5b41}
+.garage-secondary{color:#385233;background:#fafbf3;border:1px solid #b1c2a7}
+.garage-actions{display:flex;gap:10px;flex-wrap:wrap}
+.garage-error{padding:24px;border:1px solid #cfa789;border-radius:10px;background:#fffaf0;color:#654e37;font-size:14px;line-height:1.8}
+.garage-loading{padding:80px 0;text-align:center;color:#59724f;font-size:14px}.garage-loading:before{content:'';display:block;margin:0 auto 22px;width:30px;height:30px;border:2px solid #cfdbc6;border-top-color:#556e44;border-radius:50%;animation:garage-spin .9s linear infinite}@keyframes garage-spin{to{transform:rotate(360deg)}}
+.vehicle-context{display:flex;align-items:center;justify-content:space-between;gap:15px;padding-top:17px;padding-bottom:4px;font-size:11px}
+.vehicle-breadcrumb{display:flex;align-items:center;gap:12px;color:#6c7c65}.vehicle-breadcrumb strong{color:#2e4d35;background:#e2e9d8;padding:5px 9px;border:1px solid #c3d0b8;border-radius:4px;font-size:11px}
+.vehicle-context button{border:0;background:none;color:#405c3a;padding:7px 0;cursor:pointer;font-size:11px}
+.vehicle-switches{display:flex;gap:18px}.vehicle-switches button span{margin-left:5px;color:#91774f}
+#manual-app .brand-title{font-size:15px}#manual-app .brand-sub{font-size:10px;letter-spacing:1.3px}
+.backup-model{padding:10px 13px;border:1px solid #bacbb0;background:#eef3e6;border-radius:6px;font-size:14px;font-weight:750}
+.garage-dialog{width:min(560px,calc(100% - 30px));max-height:88dvh;padding:30px;border-radius:14px;background:#fffdf7;color:#243f30;border:1px solid #b3c1a8;box-shadow:0 30px 100px #11231850;box-sizing:border-box}
+.garage-dialog::backdrop{background:#1c302759;backdrop-filter:blur(5px)}
+.garage-dialog-close{position:absolute;right:14px;top:14px;margin:0}.garage-dialog-close button{width:32px;height:32px;border:1px solid #c7d0be;background:#f9fbf3;border-radius:50%;font-size:22px;cursor:pointer;color:#4f6347}
+.garage-dialog h2{font-size:25px;margin:14px 0 12px}.garage-dialog p{font-size:13px;line-height:1.8;color:#62745a;margin:0 0 20px}
+.garage-form{display:grid;gap:15px}.garage-form label{display:grid;gap:7px;font-size:12px;color:#415a38;font-weight:600}
+.garage-form input{border:1px solid #becdb2;background:#fafcf5;border-radius:6px;padding:11px 12px;font-size:14px;color:#263e2c;min-width:0}
+.garage-form .garage-primary{margin-top:7px}.garage-form small{font-size:11px;color:#76846e;font-weight:400}
+.garage-manager-row{border:1px solid #cad6bf;background:#f4f8ed;padding:13px;border-radius:6px;margin-bottom:12px;display:flex;gap:15px;align-items:center;justify-content:space-between}.garage-manager-row b{font-size:14px}.garage-manager-row small{display:block;font-size:11px;color:#6d8061;margin-top:5px}
+.garage-manager-row button{background:none;border:0;border-bottom:1px solid #9aaf8e;padding:5px 0;color:#546f46;cursor:pointer;font-size:11px}
+.garage-manager-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.garage-manager-actions>button{font-size:11px}.garage-status{margin-top:15px!important;font-size:12px!important;color:#755c3c!important}
+.garage-noscript{padding:25px;text-align:center}
+@media(min-width:1500px){.garage-main{padding-top:65px}.garage-heading{margin-bottom:38px}.vehicle-card-art{min-height:400px}.vehicle-card-info h2{font-size:65px}}
+@media(max-width:850px){.garage-container{padding-left:24px;padding-right:24px}.garage-bar{height:82px}.garage-main{padding-top:30px}.garage-steps{display:none}.garage-heading h1{font-size:35px}.vehicle-card{grid-template-columns:1.3fr 1fr}.vehicle-card-art{min-height:265px;padding:22px 8px}.vehicle-card-info{padding:28px}.vehicle-card-info:before{left:28px;top:22px}.vehicle-card-info h2{font-size:45px}.vehicle-card-info p{font-size:12px;margin-bottom:23px}.model-layout{grid-template-columns:1fr 1fr;gap:15px}.model-portrait{min-height:300px}.model-card{padding:20px}.model-card h2{font-size:30px}.model-card p{font-size:11px}.garage-empty-copy{padding:28px}.garage-empty-code strong{font-size:48px}.vehicle-context{padding-top:12px}}
+@media(max-width:580px){.garage-container{padding-left:20px;padding-right:20px}.garage-bar{height:77px;gap:10px}.garage-monogram{width:39px;height:43px;font-size:27px}.garage-brand{gap:9px}.garage-brand strong{font-size:12px;letter-spacing:2px}.garage-brand small{font-size:9px;letter-spacing:1px}.garage-top-nav{gap:8px}.garage-top-nav #garage-home-button{display:none}.garage-top-nav .garage-manage{font-size:10px;padding:8px 10px;gap:6px}.garage-main{padding-top:28px;padding-bottom:34px}.garage-trail{margin-bottom:19px;font-size:11px;gap:8px}.garage-heading{margin-bottom:22px}.garage-heading h1{font-size:34px;letter-spacing:1px;margin:12px 0 9px}.garage-heading p{font-size:12px;max-width:285px}.garage-kicker{font-size:9px;letter-spacing:2px}.vehicle-card{display:flex;flex-direction:column;border-radius:12px}.vehicle-card-art{min-height:220px;padding:19px 8px 10px;border-right:0;border-bottom:1px solid #cad2c0}.vehicle-card-art:after{inset:12px}.vehicle-card-info{padding:22px 26px}.vehicle-card-info:before{display:none}.vehicle-maker{font-size:10px;letter-spacing:2.3px}.vehicle-card-info h2{font-size:43px;margin:10px 0 11px}.vehicle-card-info p{font-size:12px;margin-bottom:19px}.vehicle-card-action{padding-top:13px;font-size:12px}.garage-footer{flex-direction:column;gap:10px;font-size:9px;padding-top:18px;padding-bottom:24px}.garage-resume{padding:14px;gap:8px}.garage-resume button{padding:10px 12px;font-size:11px}.garage-resume strong{font-size:12px}.model-layout{display:flex;flex-direction:column;gap:18px}.model-portrait{min-height:0;padding:35px 32px 12px;height:215px}.model-portrait img{max-height:180px;object-fit:contain}.model-portrait-label{top:17px;left:20px;right:20px;font-size:8px}.model-portrait-label b{font-size:12px}.model-list{gap:12px}.model-card{padding:20px 23px}.model-card h2{font-size:32px}.model-card p{font-size:12px;margin-bottom:16px}.model-card .model-state{font-size:9px}.model-card-bottom{font-size:12px;padding-top:12px}.remember-row{font-size:11px;line-height:1.6}.garage-empty-panel{display:flex;flex-direction:column}.garage-empty-code{padding:30px;min-height:140px}.garage-empty-code strong{font-size:46px}.garage-empty-code span{margin-bottom:8px}.garage-empty-copy{padding:26px}.garage-empty-copy h2{font-size:23px}.garage-empty-copy p{font-size:12px}.garage-actions{width:100%}.garage-actions button{font-size:11px;flex:1}.vehicle-context{padding-left:14px;padding-right:14px;gap:6px}.vehicle-breadcrumb{font-size:10px;gap:7px}.vehicle-switches{gap:10px}.vehicle-context button{font-size:10px}.vehicle-breadcrumb strong{font-size:10px;padding:4px 6px}.vehicle-switches button span{margin-left:2px}.garage-dialog{padding:27px 22px}.garage-dialog h2{font-size:23px}.garage-manager-row{padding:12px}.garage-manager-row b{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.vehicle-card{transition:none}.garage-loading:before{animation:none}}
+
+/* GAGGLE collection: display-only imagery, independent from the manual registry. */
+.garage-brand-copy{display:grid;grid-template-columns:auto auto;column-gap:15px;align-items:baseline}
+.garage-brand-copy>strong{font-size:25px;letter-spacing:3px;line-height:1.2}
+.garage-brand-copy .garage-brand-edition{font-size:10px;letter-spacing:2.1px;font-weight:750;color:#796b56;padding-left:15px;border-left:1px solid #c9c8bc;line-height:1.2}
+.garage-brand-copy>small{grid-column:1/-1;margin-top:8px;letter-spacing:2px;font-size:12px}
+.garage-top-nav [hidden],.collection-image-status[hidden],.collection-bike img[hidden]{display:none!important}
+.gaggle-manual-brand{font-size:17px;letter-spacing:1.8px}
+.gaggle-manual-brand em{font-size:9px;letter-spacing:1.3px;font-style:normal;margin-left:9px;color:#d2bf9e}
+.collection-card{display:grid;grid-template-columns:minmax(0,1.52fr) minmax(300px,1fr);overflow:hidden;background:#fffefb;border:1px solid #d0d5c9;border-radius:18px;box-shadow:0 24px 48px -36px #203a333e}
+.collection-showroom{display:flex;flex-direction:column;min-width:0;padding:26px 28px 20px;background:linear-gradient(135deg,#e7e9e0,#f5f4ed 60%,#eeeae0);border-right:1px solid #d0d5c9}
+.collection-caption{display:flex;align-items:center;gap:18px;font-size:9px;letter-spacing:2.5px;color:#6d776b;font-weight:750;margin-bottom:18px}
+.collection-caption i{height:1px;flex:1;background:#c9cbbf}
+.collection-lineup{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px 10px;align-content:center;flex:1}
+.collection-bike{margin:0;grid-column:span 2;min-width:0;text-align:center;display:flex;flex-direction:column;align-items:stretch}
+.collection-bike:nth-child(n+4){grid-column:span 3}
+.collection-bike-image{width:100%;aspect-ratio:1000/683;position:relative;display:flex;align-items:center;justify-content:center}
+.collection-bike:nth-child(n+4) .collection-bike-image{max-width:235px;margin:auto}
+.collection-bike img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;filter:contrast(1.03);transition:transform .25s ease}
+.collection-bike:hover img{transform:translateY(-4px)}
+.collection-bike figcaption{font-size:11px;letter-spacing:.6px;color:#34483e;font-weight:650;line-height:1.5;padding-top:8px}
+.collection-image-status{font-size:11px;color:#677365;line-height:1.8;padding:10px;text-align:center}
+.collection-bike-image.image-unavailable{background:#e3e6dc70;border:1px dashed #b8c2b2;border-radius:12px}
+.collection-select-panel{padding:32px 36px 34px;display:flex;flex-direction:column;align-items:stretch;min-width:0}
+.collection-rule{width:30px;height:2px;background:#b19462;margin-bottom:42px;display:block}
+.collection-title .vehicle-maker{font-size:10px;letter-spacing:4px;display:block;color:#71816c;font-weight:750}
+.collection-title h2{font-size:clamp(36px,3.7vw,54px);font-weight:800;letter-spacing:-2.7px;line-height:1.08;color:#203a33;margin:20px 0 15px;white-space:nowrap}
+.collection-title p{font-size:13px;color:#6b7667;line-height:1.7;margin:0}
+.vehicle-select-form{border-top:1px solid #e1e4db;margin-top:33px;padding-top:23px;display:flex;flex-direction:column;gap:12px}
+.vehicle-select-form label{font-size:12px;font-weight:750;letter-spacing:.6px;color:#364e41}
+.vehicle-select-wrap{position:relative;min-width:0}
+.vehicle-select-wrap select{appearance:none;-webkit-appearance:none;width:100%;height:52px;border:1px solid #aebba8;border-radius:9px;background:#f8f8f2;color:#263f33;padding:0 44px 0 16px;font:700 14px/1.4 Inter,-apple-system,BlinkMacSystemFont,'Microsoft JhengHei',sans-serif;cursor:pointer}
+.vehicle-select-wrap select:focus-visible{outline:3px solid #c9b58f;outline-offset:3px}
+.vehicle-select-wrap svg{position:absolute;width:19px;height:19px;right:16px;top:16px;color:#3e5747;pointer-events:none}
+.vehicle-select-next{width:100%;display:flex;align-items:center;justify-content:space-between;min-height:48px;margin-top:2px;font-size:13px;border-radius:9px;padding:12px 17px}
+.vehicle-select-next:disabled{opacity:.45;cursor:default}
+@media(min-width:1200px){.collection-card{min-height:436px}.collection-lineup{gap:24px 12px}}
+@media(max-width:850px){.collection-card{grid-template-columns:minmax(0,1.25fr) minmax(270px,1fr)}.collection-showroom{padding:23px 18px}.collection-select-panel{padding:28px 25px}.collection-title h2{font-size:40px}.collection-rule{margin-bottom:34px}.collection-bike figcaption{font-size:10px}.collection-lineup{gap:25px 4px}.garage-brand-copy>strong{font-size:22px}.garage-brand-copy .garage-brand-edition{font-size:9px;letter-spacing:1.4px;padding-left:11px}.garage-brand-copy{column-gap:11px}}
+@media(max-width:680px){.collection-card{grid-template-columns:1fr}.collection-showroom{border-right:0;border-bottom:1px solid #d0d5c9;padding:22px 17px 20px}.collection-lineup{gap:18px 5px}.collection-bike:nth-child(n+4) .collection-bike-image{max-width:210px}.collection-select-panel{padding:26px 26px 28px}.collection-rule{margin-bottom:24px}.collection-title h2{font-size:42px;margin:13px 0 11px}.vehicle-select-form{margin-top:25px;padding-top:21px}.collection-caption{margin-bottom:16px;font-size:8px;letter-spacing:2px}.collection-bike figcaption{font-size:10px}.garage-brand-copy>strong{font-size:20px;letter-spacing:2.2px}.garage-brand-copy{column-gap:0;grid-template-columns:1fr}.garage-brand-copy .garage-brand-edition{font-size:8px;letter-spacing:1.8px;border:0;padding:0;margin-top:5px}.garage-brand-copy>small{font-size:10px;letter-spacing:1px;margin-top:5px}.garage-brand{gap:11px}.garage-monogram{width:45px;height:52px;font-size:36px}.garage-bar{gap:12px}.garage-top-nav button{padding:10px 12px}.gaggle-manual-brand em{display:none}}
+@media(prefers-reduced-motion:reduce){.collection-bike img{transition:none}.collection-bike:hover img{transform:none}}
+
+/* 2026-10-23: eight vehicle cards and in-manual specification panel. */
+.collection-lineup{grid-template-columns:repeat(4,minmax(0,1fr))}
+.collection-bike,.collection-bike:nth-child(n+4){grid-column:auto}
+.collection-bike:nth-child(n+4) .collection-bike-image{max-width:none}
+@media(max-width:1050px){.collection-lineup{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.manual-model-specs{margin:18px 0;padding:18px 22px;border:1px solid #ccd3c6;border-radius:14px;background:#fafbf5;color:#243f32}
+.manual-model-specs summary{cursor:pointer;font-weight:700}
+.manual-model-specs dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:20px}
+.manual-model-specs dl>div{min-width:0}.manual-model-specs dt{font-size:12px;color:#607060}.manual-model-specs dd{margin:5px 0;font-weight:650;overflow-wrap:anywhere}
+.manual-model-sources{display:flex;gap:12px;flex-wrap:wrap}.manual-model-sources a{font-size:12px;color:#345943}
+.generation-card-actions button:disabled{opacity:.65;cursor:default}
+@media(max-width:680px){.manual-model-specs dl{grid-template-columns:repeat(2,minmax(0,1fr))}.manual-model-specs{padding:15px}}
+
+/* The complete vehicle image is a keyboard-accessible model-family entry. */
+button.collection-bike-image{appearance:none;border:0;background:transparent;padding:0;width:100%;cursor:pointer;color:inherit;font:inherit;border-radius:14px;}
+button.collection-bike-image:hover img{transform:translateY(-3px);}
+button.collection-bike-image:focus-visible{outline:3px solid #a78651;outline-offset:5px;}
+.manual-model-specs a.stat-card{text-decoration:none;color:inherit;}
+
+/* Clearly discoverable model information with a brief, restrained glow. */
+.manual-model-specs{border:2px solid #b29a67;background:linear-gradient(120deg,#faf9f0,#f0f3e7);box-shadow:0 4px 16px #61533315;padding:0;overflow:hidden;animation:modelInfoGlow 2.3s ease-in-out 2}
+.manual-model-specs>summary{display:flex;align-items:center;gap:15px;list-style:none;padding:21px 24px;min-height:78px;background:linear-gradient(100deg,#e5ebda80,#fffef575);cursor:pointer}
+.manual-model-specs>summary::-webkit-details-marker{display:none}.model-info-title{font-size:20px;font-weight:800;letter-spacing:.5px}.model-info-preview{font-size:12px;font-weight:500;color:#63715c}.model-info-toggle{margin-left:auto;display:flex;align-items:center;gap:10px;font-size:12px;color:#6e5a35;white-space:nowrap}.model-info-toggle:before{content:'點此展開'}.model-info-toggle:after{content:'＋';font-size:24px;font-weight:400}.manual-model-specs[open]>.summary{border-bottom:1px solid #d6d8c8}.manual-model-specs[open] .model-info-toggle:before{content:'收合資訊'}.manual-model-specs[open] .model-info-toggle:after{content:'−'}.manual-model-specs>dl,.manual-model-specs>p,.manual-model-specs>.manual-model-sources{margin-left:24px;margin-right:24px}.manual-model-specs>.manual-model-sources{margin-bottom:20px}.manual-model-specs>summary:focus-visible{outline:3px solid #536d46;outline-offset:-5px}
+@keyframes modelInfoGlow{0%,100%{box-shadow:0 4px 16px #61533315}50%{box-shadow:0 0 0 4px #c9b47535,0 5px 24px #9b824936;border-color:#c1a05b}}
+@media(prefers-reduced-motion:reduce){.manual-model-specs{animation:none}}
+@media(max-width:680px){.manual-model-specs>summary{padding:17px 15px;gap:10px;flex-wrap:wrap}.model-info-title{font-size:18px}.model-info-preview{font-size:10px;order:3;width:100%}.model-info-toggle{font-size:11px}.manual-model-specs>dl,.manual-model-specs>p,.manual-model-specs>.manual-model-sources{margin-left:15px;margin-right:15px}}
+
+.model-info-body{padding:18px}.model-info-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;align-items:start}.model-info-card{grid-column:span 2;background:#fffef9;border:1px solid #dce0d2;border-radius:10px;padding:18px;min-width:0;box-shadow:0 2px 6px #293e2610}.model-info-card.info-card-wide{grid-column:span 3}.model-info-card h3{display:flex;align-items:center;gap:9px;font-size:16px;font-weight:800;letter-spacing:.3px;margin:0 0 12px;color:#244333}.model-info-card h3>span{font-size:10px;letter-spacing:1px;color:#977a45;border:1px solid #d9cfb5;border-radius:4px;padding:3px 5px;background:#f7f3e9}.manual-model-specs .info-facts{display:block;margin:0}.info-facts .info-fact{display:grid;grid-template-columns:minmax(92px,.75fr) minmax(0,1.25fr);gap:10px;padding:9px 0;border-top:1px solid #edf0e7;align-items:baseline}.manual-model-specs .info-fact dt{font-size:12px;color:#687561;line-height:1.6}.manual-model-specs .info-fact dd{font-size:13px;font-weight:650;line-height:1.65;margin:0;overflow-wrap:anywhere;color:#284432;font-variant-numeric:tabular-nums}.info-card-note{font-size:11px;color:#75806c;line-height:1.75;margin:10px 0}.info-source-link{display:inline-block;margin-top:10px;font-size:11px;font-weight:600;color:#687757;line-height:1.6}.maintenance-table-wrap{overflow-x:auto}.maintenance-table{width:100%;border-collapse:collapse;font-size:12px;text-align:left;font-variant-numeric:tabular-nums}.maintenance-table caption{text-align:left;font-size:12px;color:#64745c;margin-bottom:8px}.maintenance-table th,.maintenance-table td{padding:10px 9px;border-bottom:1px solid #e2e7d8}.maintenance-table thead{background:#eef2e5;color:#566b49}.maintenance-table td:first-of-type{font-size:15px;font-weight:800;color:#294b35}.maintenance-table tbody th{font-weight:600;white-space:nowrap}.riding-advice{padding:12px 14px;margin-top:12px;border-left:3px solid #b69b63;background:#f5f1e6;border-radius:0 6px 6px 0}.riding-advice b{font-size:12px;color:#856733}.riding-advice p{font-size:12px;line-height:1.8;margin:5px 0}.riding-advice small{font-size:10px;color:#8b8069}.model-info-sources{margin-top:14px;border-top:1px solid #d8dece;padding:13px 3px 0;color:#5f7056;font-size:12px}.model-info-sources>summary{cursor:pointer;font-weight:700;display:list-item;padding:0;min-height:0;background:none}.model-info-sources>summary span{font-size:10px;font-weight:400;color:#8a927e;margin-left:8px}.model-info-sources p{font-size:11px;line-height:1.8}.model-info-sources ul{padding-left:20px;columns:2;line-height:1.9}.model-info-sources li{break-inside:avoid;margin-bottom:6px}.manual-model-specs>.stat-strip[hidden]{display:none!important}.manual-model-specs[open]>summary{border-bottom:1px solid #d6d8c8}
+@media(max-width:1100px){.model-info-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.model-info-card,.model-info-card.info-card-wide{grid-column:span 1}.model-info-card:last-child{grid-column:1/-1}}
+@media(max-width:680px){.model-info-body{padding:10px}.model-info-grid{grid-template-columns:minmax(0,1fr);gap:10px}.model-info-card,.model-info-card.info-card-wide,.model-info-card:last-child{grid-column:1;padding:15px}.model-info-sources ul{columns:1}.model-info-card h3{font-size:15px}.info-facts .info-fact{grid-template-columns:105px minmax(0,1fr);gap:10px}.maintenance-table th,.maintenance-table td{padding:9px 6px;font-size:11px}}
+
+.info-source-link+.info-source-link{margin-left:12px}
+
+.reference-atlas-callout{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:20px 0;padding:24px 28px;border:1px solid #c6d0bf;border-left:4px solid #a78a55;border-radius:14px;background:#f5f6ef;color:#243e33}.reference-atlas-callout strong{font-size:17px;letter-spacing:.04em}.reference-atlas-callout p{margin:9px 0 5px;line-height:1.8;font-size:14px}.reference-atlas-callout small{color:#6b756a;line-height:1.7}.reference-atlas-callout .garage-primary{flex-shrink:0;text-decoration:none;text-align:center}@media(max-width:760px){.reference-atlas-callout{align-items:stretch;flex-direction:column;gap:16px;padding:20px}.reference-atlas-callout .garage-primary{white-space:normal}}
+
+/* Original-page reader, scoped to the parts-first model pages. */
+.parts-library{margin:22px 0 30px;border:1px solid #d4d9ce;border-radius:18px;overflow:hidden;background:#fffef9;box-shadow:0 14px 38px #203e2f09}.parts-library-head{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px 28px 14px}.parts-library-head h2{margin:5px 0 0;font-size:23px;color:#243f32}.parts-library-head a{text-decoration:none;white-space:nowrap}.parts-library-scope{margin:0;padding:0 28px 20px;color:#6c776b;font-size:12px;line-height:1.8}.parts-library-toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;background:#f0f2e9;border-top:1px solid #dce1d5;border-bottom:1px solid #dce1d5;color:#3c5341;font-size:13px}.parts-library-toolbar button,.parts-library-toolbar select,.parts-library-toolbar input{min-height:38px;border:1px solid #cdd6c4;border-radius:8px;background:#fffef9;color:#2b4835;font:inherit}.parts-library-toolbar button{padding:4px 13px;cursor:pointer}.parts-library-toolbar button:disabled{opacity:.35;cursor:default}.parts-library-group-label{display:flex;align-items:center;gap:8px}.parts-library-toolbar select{padding:4px 10px;max-width:240px}.parts-library-page-nav{display:flex;align-items:center;gap:9px;white-space:nowrap}.parts-library-page-nav input{width:64px;text-align:center}.parts-library-zoom{display:flex;gap:6px}.parts-library-canvas{overflow:auto;max-height:80vh;min-height:240px;background:#e8ebe3;overscroll-behavior:contain;scrollbar-gutter:stable;padding:12px}.parts-library-canvas img{display:block;width:100%;max-width:none;height:auto;background:white;margin:0 auto;box-shadow:0 2px 8px #203e2f12}.parts-library-status{font-size:12px;color:#75826e;padding:13px 24px;margin:0}.parts-library button:focus-visible,.parts-library select:focus-visible,.parts-library input:focus-visible,.parts-library-canvas:focus-visible{outline:3px solid #a78a55;outline-offset:3px}
+@media(max-width:760px){.parts-library-head{padding:18px 16px 10px;gap:10px}.parts-library-head h2{font-size:18px}.parts-library-head a{font-size:12px;padding:9px}.parts-library-scope{padding:0 16px 14px}.parts-library-toolbar{flex-wrap:wrap;gap:10px;padding:12px}.parts-library-group-label{width:100%}.parts-library-toolbar select{flex:1;max-width:none}.parts-library-zoom button{padding:4px 8px;font-size:12px}.parts-library-canvas{padding:5px;max-height:72vh}.parts-library-status{padding:12px 15px}}
+
+/* Own source editions keep chassis-range parts and saved lists separate. */
+.manual-source-edition{display:flex;align-items:center;gap:9px;padding:6px 10px;color:#4e6558;font-size:12px}.manual-source-edition select{font:inherit;font-weight:650;color:#244334;background:#f9faf4;border:1px solid #cdd6c7;border-radius:8px;padding:8px 26px 8px 10px;max-width:160px}.manual-source-edition select:focus-visible{outline:3px solid #b29861;outline-offset:2px}.alt-row small{display:block;font-size:11px;overflow-wrap:anywhere}@media(max-width:680px){.vehicle-switches:has(.manual-source-edition){flex-wrap:wrap}.manual-source-edition{padding:4px 7px}.manual-source-edition select{max-width:145px}}

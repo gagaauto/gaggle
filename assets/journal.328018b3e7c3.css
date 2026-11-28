@@ -1,0 +1,322 @@
+/* Owner journal: a quiet, legible companion to the workshop atlas. */
+html:has(.journal-dialog[open]), body:has(.journal-dialog[open]) { overflow: hidden; overscroll-behavior: none; }
+.journal-entry,
+.journal-dialog {
+  --journal-top-pad: 28px;
+  --journal-ink: #202b28;
+  --journal-muted: #65716a;
+  --journal-green: #203e35;
+  --journal-bronze: #a17b50;
+  --journal-line: #d9ded5;
+  --journal-paper: #f5f3ee;
+  --journal-danger: #9b4236;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.journal-home-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 400px);
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+  margin-bottom: 32px;
+}
+.journal-home-intro .garage-heading { margin-bottom: 0; }
+.journal-home-intro .garage-steps { display: none; }
+.journal-entry {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 25px 27px 21px;
+  border: 1px solid #3b574b;
+  border-radius: 16px;
+  background: linear-gradient(125deg, #26493d, #1b342e);
+  box-shadow: 0 12px 30px #17382c12;
+  color: #faf8f1;
+}
+.journal-entry::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 180px;
+  height: 180px;
+  top: -95px;
+  right: -60px;
+  border: 1px solid #c6b18a24;
+  border-radius: 50%;
+  box-shadow: 0 0 0 22px #c6b18a05, 0 0 0 44px #c6b18a04;
+  pointer-events: none;
+}
+.journal-overline {
+  display: block;
+  color: #886742;
+  font-size: 10px;
+  font-weight: 650;
+  line-height: 1.5;
+  letter-spacing: .16em;
+}
+.journal-entry .journal-overline { color: #d0b990; font-size: 9px; }
+.journal-entry h2 {
+  margin: 12px 0 9px;
+  color: inherit;
+  font-family: inherit;
+  font-size: clamp(21px, 2vw, 25px);
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: .035em;
+}
+.journal-entry p { margin: 0 0 21px; color: #c9d4ca; font-size: 13px; line-height: 1.7; }
+.journal-entry > div { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding-top: 13px; border-top: 1px solid #e4e9d522; }
+.journal-entry small { color: #c0cec2; font-size: 12px; line-height: 1.6; }
+.journal-entry button {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 44px;
+  padding: 6px 0 6px 8px;
+  border: 0;
+  background: transparent;
+  color: #faf8f1;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.journal-entry button span { color: #dfc496; font-size: 20px; line-height: 1; }
+
+/* The dialog owns its scrolling; lists do not create a second scroll area. */
+.journal-dialog {
+  box-sizing: border-box;
+  width: min(900px, calc(100% - 40px));
+  max-width: none;
+  max-height: min(920px, calc(100dvh - 48px));
+  margin: auto;
+  padding: 28px 32px 22px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #b6c0b6 transparent;
+  color: var(--journal-ink);
+  background: #faf9f5;
+  border: 1px solid #e1e3da;
+  border-radius: 20px;
+  box-shadow: 0 28px 90px #142b3040;
+  line-height: 1.6;
+  color-scheme: light;
+}
+.journal-dialog::backdrop { background: #14251fd1; backdrop-filter: blur(5px); }
+.journal-dialog *, .journal-dialog *::before, .journal-dialog *::after { box-sizing: border-box; }
+.journal-dialog [hidden] { display: none !important; }
+.journal-dialog button, .journal-dialog input, .journal-dialog textarea, .journal-dialog select { font: inherit; }
+.journal-dialog button { cursor: pointer; transition: background-color .16s ease, border-color .16s ease, box-shadow .16s ease; }
+.journal-dialog button:disabled { opacity: .45; cursor: not-allowed; }
+.journal-head { position: sticky; top: calc(0px - var(--journal-top-pad)); z-index: 3; display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: calc(0px - var(--journal-top-pad)); margin-bottom: 18px; padding-top: var(--journal-top-pad); padding-bottom: 20px; border-bottom: 1px solid var(--journal-line); background: #faf9f5; }
+.journal-head h2 { margin: 7px 0 0; color: var(--journal-ink); font-family: inherit; font-size: clamp(22px, 3vw, 27px); font-weight: 650; line-height: 1.4; letter-spacing: .025em; }
+.journal-close { display: grid; place-items: center; flex: 0 0 44px; width: 44px; height: 44px; padding: 0; border: 1px solid var(--journal-line); border-radius: 50%; background: #fffefa; color: #526058; font-size: 26px !important; line-height: 1; }
+.journal-backup-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 8px; margin: -4px 0 14px; }
+.journal-backup-actions button { min-height: 40px; padding: 7px 11px; color: #58675c; border: 1px solid transparent; border-radius: 8px; background: transparent; font-size: 12px; }
+.journal-vehicle-picker { margin: 0 0 22px; padding: 18px 20px 15px; border: 1px solid #dce1d7; border-radius: 14px; background: #f0f2ec; }
+.journal-vehicle-picker > label { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 10px; color: #30463b; font-size: 13px; font-weight: 650; }
+.journal-vehicle-picker label small { padding: 1px 8px; border-radius: 20px; background: #e2e8dd; color: #5b6b5b; font-size: 11px; font-weight: 500; }
+.journal-vehicle-picker > div { display: flex; gap: 10px; }
+.journal-vehicle-picker select { flex: 1; min-width: 0; min-height: 46px; padding: 9px 12px; border: 1px solid #cbd5c7; border-radius: 9px; background: #fffefa; color: #233f32; font-size: 15px; }
+.journal-vehicle-picker button { flex-shrink: 0; min-height: 44px; padding: 8px 13px; border: 1px solid #cbd5c7; border-radius: 9px; background: #fffefa; color: #35503e; font-size: 13px; }
+.journal-vehicle-picker .journal-vehicle-actions { flex-wrap: wrap; justify-content: flex-end; gap: 6px; margin-top: 8px; }
+.journal-vehicle-actions button { min-height: 40px; padding: 7px 10px; border-color: transparent; background: transparent; color: #5b6b5d; font-size: 12px; }
+.journal-vehicle-actions [data-journal-delete-car] { color: var(--journal-danger); }
+.journal-vehicle-picker p { margin: 5px 0 0; color: var(--journal-muted); font-size: 12px; line-height: 1.7; }
+.journal-tabs { display: flex; gap: 5px; padding: 5px; border: 1px solid #e0e3da; border-radius: 12px; background: #eeeee7; }
+.journal-tabs button { flex: 1; min-height: 44px; padding: 10px 14px; border: 1px solid transparent; border-radius: 8px; background: transparent; color: #626e63; font-size: 14px; font-weight: 600; }
+.journal-tabs button[aria-pressed="true"] { border-color: #284638; background: var(--journal-green); color: #fffdf3; box-shadow: 0 3px 8px #203e351a; }
+.journal-dialog .journal-primary { min-height: 44px; padding: 10px 18px; border: 1px solid var(--journal-green); border-radius: 9px; background: var(--journal-green); color: #fffdf5; font-size: 14px; font-weight: 600; }
+
+/* Average, action, and records form one continuous reading order. */
+.journal-average { margin-top: 16px; padding: 19px 21px 18px; border: 1px solid #d5dccd; border-radius: 14px; background: linear-gradient(110deg, #edf1e8, #f7f7f0); }
+.journal-average-head { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 9px; }
+.journal-average-head h3 { margin: 0; color: #415844; font-size: 14px; font-weight: 600; letter-spacing: .035em; }
+.journal-average-head button { flex-shrink: 0; white-space: nowrap; }
+.journal-average-car + .journal-average-car { margin-top: 13px; padding-top: 13px; border-top: 1px solid #d7dfd0; }
+.journal-average-car > span { display: block; margin-bottom: 3px; color: #5d6d5c; font-size: 12px; overflow-wrap: anywhere; }
+.journal-average-car > div { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 12px; }
+.journal-average-car strong { color: #284a36; font-size: 38px; font-weight: 650; line-height: 1.2; letter-spacing: -.045em; font-variant-numeric: tabular-nums; }
+.journal-average-car > div > span { color: #4d654d; font-size: 13px; }
+.journal-average-car small { margin-left: 5px; color: #626e63; font-size: 11px; }
+.journal-average-car p { margin: 8px 0 0; color: #62705e; font-size: 12px; line-height: 1.7; }
+.journal-average-note { display: block; margin-top: 12px; color: #626e63; font-size: 12px; line-height: 1.7; }
+.journal-record-count { margin: 18px 2px 10px; color: var(--journal-muted); font-size: 12px; }
+.journal-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 20px 0 12px; color: var(--journal-muted); font-size: 12px; }
+.journal-records { display: grid; gap: 12px; padding: 2px; }
+.journal-record { min-width: 0; padding: 18px 20px; border: 1px solid #dfe3d8; border-radius: 13px; background: #fffefa; }
+.journal-record-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 12px; color: #6b776c; font-size: 12px; }
+.journal-record-top > span { overflow-wrap: anywhere; }
+.journal-record-actions { display: flex; flex-shrink: 0; gap: 5px; }
+.journal-record-top button { min-height: 40px; padding: 7px 12px; border: 1px solid #dce2d5; border-radius: 7px; background: #f4f6ef; color: #3e5742; font-size: 12px; white-space: nowrap; }
+.journal-record-top .journal-delete-button { border-color: #e5d8cf; background: #fff8f3; color: var(--journal-danger); }
+.journal-record h3 { margin: 10px 0 9px; color: #243b30; font-family: inherit; font-size: 17px; font-weight: 650; line-height: 1.6; letter-spacing: 0; overflow-wrap: anywhere; }
+.journal-meta { display: flex; flex-wrap: wrap; gap: 5px 16px; color: #687263; font-size: 12px; line-height: 1.8; }
+.journal-meta span { min-width: 0; overflow-wrap: anywhere; }
+.journal-notes { margin: 12px 0 0; color: #536053; font-size: 13px; line-height: 1.8; white-space: pre-wrap; overflow-wrap: anywhere; }
+.journal-result { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin-top: 13px; padding-top: 12px; border-top: 1px solid #e6e8df; }
+.journal-result strong { color: #36583c; font-size: 23px; font-weight: 650; letter-spacing: -.025em; font-variant-numeric: tabular-nums; }
+.journal-result small { font-size: 12px; font-weight: 400; letter-spacing: 0; }
+.journal-result > span { color: #6a7565; font-size: 12px; line-height: 1.8; }
+.journal-empty { padding: 33px 20px; border: 1px dashed #cdd5c6; border-radius: 13px; background: #f4f5ee; text-align: center; }
+.journal-empty strong { color: #455943; font-size: 16px; font-weight: 600; }
+.journal-empty p { margin: 9px 0 0; color: #626e63; font-size: 13px; line-height: 1.8; }
+.journal-help, .journal-local { margin: 18px 0 0; color: #626e63; font-size: 12px; line-height: 1.85; }
+.journal-local { margin-top: 22px; padding-top: 15px; border-top: 1px solid var(--journal-line); }
+.journal-message { margin: 12px 0; color: #375c3a; font-size: 13px; }
+.journal-message:empty { display: none; }
+.journal-error { margin: 14px 0; padding: 12px 14px; border: 1px solid #ead4ca; border-radius: 9px; background: #fff0e8; color: #993f2e; font-size: 13px; line-height: 1.8; }
+
+/* Generous control sizes, compact groups, explicit selected states. */
+.journal-form-title { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin: 0 0 20px; }
+.journal-form-title h3 { margin: 0; color: #294333; font-family: inherit; font-size: 18px; font-weight: 650; line-height: 1.6; }
+.journal-form-title > span { color: #626e63; font-size: 12px; white-space: nowrap; }
+.journal-fields { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 22px; }
+.journal-fields label { display: flex; flex-direction: column; gap: 8px; min-width: 0; color: #465a48; font-size: 13px; font-weight: 600; line-height: 1.7; }
+.journal-fields input, .journal-fields textarea { width: 100%; max-width: 100%; min-width: 0; min-height: 48px; padding: 11px 13px; border: 1px solid #ccd5c5; border-radius: 9px; background: #fffefa; color: #243e31; font-size: 16px; font-weight: 400; line-height: 1.5; transition: border-color .16s ease, box-shadow .16s ease; }
+.journal-fields input::placeholder, .journal-fields textarea::placeholder { color: #626e63; opacity: 1; }
+.journal-fields textarea { min-height: 112px; resize: vertical; }
+.journal-wide { grid-column: 1 / -1; }
+.journal-fields .journal-check { flex-direction: row; align-items: center; align-self: end; gap: 10px; min-height: 48px; padding: 10px 13px; border: 1px solid #dce2d3; border-radius: 9px; background: #f1f4ea; }
+.journal-check input { flex: 0 0 20px; width: 20px; height: 20px; min-height: 20px; margin: 0; padding: 0; accent-color: var(--journal-green); }
+.journal-fields .journal-check:has(input:checked) { border-color: #9fb18e; background: #e8efdf; }
+.journal-fields .journal-field-help { color: #626e63; font-size: 12px; font-weight: 400; line-height: 1.8; }
+.journal-field-help strong { color: #35543b; font-weight: 650; }
+.journal-choices { min-width: 0; margin: 0; padding: 0; border: 0; }
+.journal-choices legend { margin-bottom: 10px; padding: 0; color: #465a48; font-size: 13px; font-weight: 600; line-height: 1.7; }
+.journal-choices > div, .journal-saved-cars { display: flex; flex-wrap: wrap; gap: 8px; }
+.journal-choices button, .journal-saved-cars button { max-width: 100%; min-height: 44px; padding: 9px 16px; border: 1px solid #cdd6c5; border-radius: 9px; background: #fffefa; color: #53664d; font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; }
+.journal-choices button[aria-pressed="true"] { border-color: var(--journal-green); background: var(--journal-green); color: #fffdf3; box-shadow: inset 0 0 0 1px #adc29430; }
+.journal-choices > small { display: block; margin-top: 9px; color: #626e63; font-size: 12px; line-height: 1.8; overflow-wrap: anywhere; }
+.journal-saved-cars { margin-top: -10px; }
+.journal-saved-cars button { min-height: 40px; padding: 7px 12px; border-color: #dce2d3; border-radius: 22px; background: #eef2e7; color: #47603f; font-size: 12px; }
+.journal-form-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--journal-line); }
+.journal-form-actions button { min-height: 46px; padding: 10px 21px; border: 1px solid #ced7c6; border-radius: 9px; background: #fffefa; color: #4b6344; font-size: 14px; }
+.journal-delete-confirm h3, .journal-car-form h3, .journal-import-preview h3 { margin: 4px 0 16px; color: #294333; font-family: inherit; font-size: 21px; font-weight: 650; line-height: 1.6; }
+.journal-delete-confirm p, .journal-car-form > p, .journal-import-preview p { color: #64705e; font-size: 13px; line-height: 1.9; overflow-wrap: anywhere; }
+.journal-delete-confirm > strong { display: block; padding: 15px 18px; border: 1px solid #e2d6ca; border-radius: 9px; background: #f7f0e8; color: #634b38; font-size: 16px; font-weight: 600; overflow-wrap: anywhere; }
+.journal-dialog .journal-danger { border-color: var(--journal-danger); background: var(--journal-danger); color: #fffaf4; }
+.journal-import-preview > label { display: grid; gap: 9px; margin: 18px 0; color: #465a48; font-size: 13px; font-weight: 600; }
+.journal-import-preview select { width: 100%; min-width: 0; min-height: 48px; padding: 10px 12px; border: 1px solid #ccd5c5; border-radius: 9px; background: #fffefa; color: #294b35; font-size: 15px; }
+.journal-dialog :focus-visible, .journal-entry button:focus-visible { outline: 3px solid #a17b50; outline-offset: 3px; }
+.journal-dialog input:focus-visible, .journal-dialog textarea:focus-visible, .journal-dialog select:focus-visible { border-color: #6b876c; outline: 2px solid #a17b50; outline-offset: 2px; }
+
+@media (hover: hover) {
+  .journal-entry button:hover { color: #e3c99e; }
+  .journal-dialog button:not(:disabled):hover { border-color: #98aa8e; background: #e9eee1; }
+  .journal-dialog .journal-primary:not(:disabled):hover, .journal-tabs button[aria-pressed="true"]:hover, .journal-choices button[aria-pressed="true"]:hover { border-color: #345b46; background: #345b46; }
+  .journal-dialog .journal-danger:not(:disabled):hover { border-color: #80362d; background: #80362d; }
+  .journal-dialog .journal-delete-button:not(:disabled):hover, .journal-vehicle-actions [data-journal-delete-car]:not(:disabled):hover { border-color: #cea698; background: #faeee7; }
+}
+@media (max-width: 900px) {
+  .journal-home-intro { grid-template-columns: minmax(0, 1fr) minmax(280px, 360px); gap: 28px; }
+  .journal-entry { padding: 23px; }
+  .journal-dialog { --journal-top-pad: 25px; padding: 25px; }
+}
+@media (max-width: 700px) {
+  .journal-home-intro { grid-template-columns: 1fr; gap: 22px; margin-bottom: 26px; }
+  .journal-entry { padding: 23px; }
+  .journal-entry h2 { font-size: 23px; }
+  .journal-dialog { --journal-top-pad: 22px; width: calc(100% - 20px); max-height: calc(100dvh - 24px); padding: 22px 18px 18px; border-radius: 17px; }
+  .journal-head { gap: 10px; margin-bottom: 14px; padding-bottom: 17px; }
+  .journal-head h2 { font-size: 23px; }
+  .journal-overline { font-size: 9px; letter-spacing: .12em; }
+  .journal-vehicle-picker { padding: 15px; }
+  .journal-vehicle-picker select, .journal-import-preview select { font-size: 16px; }
+  .journal-tabs button { padding: 9px 8px; font-size: 13px; }
+  .journal-fields { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .journal-wide { grid-column: auto; }
+  .journal-form-title { align-items: flex-start; gap: 10px; }
+  .journal-form-title h3 { font-size: 17px; }
+  .journal-average { padding: 16px; }
+  .journal-average-head { gap: 9px; }
+  .journal-average-head button { padding: 10px 12px; font-size: 13px; }
+  .journal-average-car strong { font-size: 35px; }
+  .journal-record { padding: 15px; }
+  .journal-record-top { gap: 8px; }
+  .journal-choices button { padding: 9px 13px; }
+  .journal-form-actions { gap: 9px; }
+}
+@media (max-width: 390px) {
+  .journal-dialog { --journal-top-pad: 19px; padding: 19px 14px 16px; }
+  .journal-head h2 { font-size: 21px; }
+  .journal-head .journal-overline { font-size: 8px; }
+  .journal-entry { padding: 21px; }
+  .journal-entry h2 { font-size: 22px; }
+  .journal-vehicle-picker { padding: 12px; }
+  .journal-vehicle-picker > div { gap: 7px; }
+  .journal-vehicle-picker button { padding: 8px 10px; font-size: 12px; }
+  .journal-average { padding: 14px; }
+  .journal-average-head h3 { font-size: 13px; }
+  .journal-average-head button { padding: 9px 10px; font-size: 12px; }
+  .journal-record { padding: 13px; }
+  .journal-form-title > span { font-size: 11px; }
+  .journal-form-actions button { flex-grow: 1; padding-inline: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .journal-entry *, .journal-dialog * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+
+/* Compact homepage entry; the journal editor and stored records are unchanged. */
+.journal-entry { padding:12px 16px; border-radius:12px; border-color:#577663; box-shadow:0 6px 18px #17382c18; }
+.journal-entry h2 { margin:4px 0 2px; font-size:22px; line-height:1.3; font-weight:650; }
+.journal-entry p { margin:0 0 6px; font-size:12px; line-height:1.5; }
+.journal-entry>div { padding-top:6px; gap:4px 8px; }
+.journal-entry small { font-size:11px; }
+.journal-entry button { min-height:44px; padding:8px 12px; gap:10px; border:1px solid #e2c58f; border-radius:7px; background:#dfc18b; color:#20362f; font-size:13px; font-weight:700; }
+.journal-entry button span { color:inherit; }
+@media (hover:hover) { .journal-entry button:hover { background:#f0d7a8; color:#20362f; border-color:#f0d7a8; } }
+.journal-entry button:focus-visible { outline-color:#fff8df; }
+
+/* Homepage order follows reading order: journal, model heading, vehicle list. */
+.journal-home-intro { grid-template-columns:minmax(0,1fr); gap:20px; margin-bottom:20px; }
+
+/* 20261029: compact home selection beside the collection heading. */
+.home-collection-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,440px);gap:20px;align-items:center}
+.home-collection-heading .garage-heading{display:block;margin:0}.home-collection-heading .garage-heading h1{margin:8px 0}.home-collection-heading .garage-heading p{margin:0}
+.home-quick-actions{display:grid;gap:8px;min-width:0}.home-quick-actions .vehicle-select-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px;margin:0;padding:10px;border:1px solid #d9dcd2;border-radius:10px;background:#eeeee7}
+.home-quick-actions .vehicle-select-form label{grid-column:1/-1;font-size:11px;line-height:1.3}.home-quick-actions .vehicle-select-wrap select{height:42px;font-size:13px;padding-left:10px;border-radius:7px}.home-quick-actions .vehicle-select-wrap svg{top:12px;right:10px}
+.home-quick-actions .vehicle-select-next{width:auto;min-height:42px;margin:0;padding:8px 11px;font-size:12px;gap:8px;white-space:nowrap}
+.home-quick-actions .garage-resume{margin:0;padding:8px 10px;gap:8px;border-radius:8px}.home-quick-actions .garage-resume small{display:inline;margin:0 7px 0 0;font-size:10px}.home-quick-actions .garage-resume strong{font-size:12px}.home-quick-actions .garage-resume button{min-height:36px;font-size:11px;padding:6px 10px;white-space:nowrap}
+#garage-content:has(.home-collection-heading) .collection-card{display:block;min-height:0}#garage-content:has(.home-collection-heading) .collection-showroom{border:0}
+@media(max-width:680px){.home-collection-heading{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:10px}.home-collection-heading .garage-kicker{font-size:8px;letter-spacing:1px}.home-collection-heading .garage-heading h1{font-size:27px;margin:7px 0}.home-collection-heading .garage-heading p{font-size:11px;line-height:1.6}.home-quick-actions .vehicle-select-form{grid-template-columns:minmax(0,1fr);padding:8px;gap:5px}.home-quick-actions .vehicle-select-wrap select{height:38px;font-size:12px!important;padding-right:30px}.home-quick-actions .vehicle-select-next{min-height:34px;padding:5px 9px;font-size:11px}.home-quick-actions .vehicle-select-wrap svg{width:15px;top:11px;right:9px}.home-quick-actions .garage-resume{display:block;padding:7px 8px}.home-quick-actions .garage-resume small{display:block;margin:0 0 2px}.home-quick-actions .garage-resume strong{font-size:11px}.home-quick-actions .garage-resume button{margin-top:5px;width:100%;min-height:32px;padding:5px;font-size:11px}}
+
+/* Keep the quick selector short: no centered blank column on phones. */
+.home-collection-heading{align-items:start}
+.home-quick-actions .vehicle-select-form label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:680px){
+.home-collection-heading{align-items:start;gap:10px;margin-top:16px}
+.home-collection-heading .garage-heading{padding-top:5px}
+.home-collection-heading .garage-heading h1{font-size:25px}
+.home-collection-heading .garage-heading p{font-size:10px;line-height:1.45}
+.home-quick-actions{gap:5px}
+.home-quick-actions .vehicle-select-form{padding:5px;gap:4px}
+.home-quick-actions .vehicle-select-wrap select{height:34px;font-size:11px!important}
+.home-quick-actions .vehicle-select-next{min-height:30px;padding:4px 8px}
+.home-quick-actions .garage-resume{padding:5px 7px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px}
+.home-quick-actions .garage-resume small{font-size:9px;line-height:1.2}
+.home-quick-actions .garage-resume strong{display:block;font-size:10px;line-height:1.3}
+.home-quick-actions .garage-resume button{width:auto;margin:0;min-height:32px;padding:4px 6px;font-size:10px}
+}
+
+/* One shared action row; preserve the vehicle dropdown size. */
+.home-quick-actions{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:5px;row-gap:5px}
+.home-quick-actions .vehicle-select-form{display:contents}
+.home-quick-actions .vehicle-select-wrap{grid-column:1/-1;min-width:0}
+.home-quick-actions .vehicle-select-next{grid-column:1;grid-row:2;min-height:32px;padding:4px 7px;font-size:11px;justify-content:center}
+.home-quick-actions .garage-resume{grid-column:2;grid-row:2;display:block;border:0;background:none;padding:0;margin:0;min-width:0}
+.home-quick-actions .garage-resume>div{display:none}
+.home-quick-actions .garage-resume button{width:100%;margin:0;min-height:32px;padding:4px 7px;font-size:11px}
+@media(max-width:680px){.home-quick-actions .vehicle-select-next,.home-quick-actions .garage-resume button{min-height:30px;font-size:10px;padding:4px 5px}.home-quick-actions .vehicle-select-next{gap:4px}}
+
+.home-quick-actions .garage-resume button{display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:40px;white-space:normal;line-height:1.25}
+.home-quick-actions .garage-resume button small{display:block;margin:0;font-size:9px;color:inherit;line-height:1.25}
+.home-quick-actions .vehicle-select-next{min-height:40px}
+
+/* Compact action height aligned with the adjacent heading. */
+.home-quick-actions .vehicle-select-next,.home-quick-actions .garage-resume button{min-height:32px;padding-top:3px;padding-bottom:3px;line-height:1.15}
+.home-quick-actions .garage-resume button{gap:1px}
+.home-quick-actions .garage-resume button small{font-size:8px;line-height:1.15}
+@media(max-width:680px){.home-quick-actions{row-gap:4px}.home-collection-heading .garage-heading{padding-top:0}.home-quick-actions .garage-resume button small{font-size:8px;letter-spacing:0}}
