@@ -269,14 +269,14 @@ function renderViewer(){
 }
 function torqueText(p){
  if(p.torqueCases?.length)return p.torqueCases.map(c=>c.torque).join(' / ')+' N·m（依位置）';
- if(p.torque!==null&&p.torque!==undefined)return `${p.torque} N·m${p.torqueContext?'（'+p.torqueContext+'）':p.torqueStatus==='reference'?'（通用參考）':''}`;
+ if(p.torque!==null&&p.torque!==undefined)return `${p.torque} N·m${p.torqueContext?'（'+p.torqueContext.replaceAll('通用參考','通用扭力').replaceAll('／非本位置專用','')+'）':p.torqueStatus==='reference'?'（通用扭力）':''}`;
  return p.torqueDisplay||(p.isFastener?'來源未涵蓋／待確認':'不適用（非鎖付件）');
 }
 function torqueBasis(p){
  if(p.torqueStatus==='reference'&&p.genericTorqueReference===false&&p.originalManualJointReference?.sourceShowsDedicatedValue&&p.originalManualJointReference?.ownCalloutLeaderAndTableReviewed)return '原廠手冊鎖點參考';
  if(p.torqueStatus==='reference'&&['ENDURANCE','KITACO'].includes(p.retainedOemJointReference?.manufacturer))return p.retainedOemJointReference.manufacturer+' 裝配圖參考';
  if(p.torqueStatus==='reference'&&p.torqueContext==='同鎖點參考')return p.torqueContext;
- return ({specified:'專用扭力','specified-multi':'分位置專用',standard:'原廠通用',reference:'通用參考／非本位置專用',related:'配對／內附件',procedure:'依裝配程序',unresolved:'需確認適用', 'not-applicable':'非鎖付件'})[p.torqueStatus]||'待確認';
+ return ({specified:'專用扭力','specified-multi':'分位置專用',standard:'本田原廠通用扭力',reference:'本田原廠通用扭力',related:'配對／內附件',procedure:'依裝配程序',unresolved:'需確認適用', 'not-applicable':'非鎖付件'})[p.torqueStatus]||'待確認';
 }
 function hasTorque(p){return (p.torque!==null&&p.torque!==undefined)||!!p.torqueCases?.length;}
 function torqueSearchText(p){return [p.name,p.original,p.sku,...(p.aliases||[]),...[...(p.serviceNotes||[]),...(p.procedureServiceNotes||[])].map(n=>n.text),torqueText(p),torqueBasis(p),p.torqueName,p.torqueNote,...(p.torqueCases||[]).map(c=>c.label+' '+c.torque)].join(' ');}
@@ -473,7 +473,7 @@ function showStandardTable(selected=''){
 function showTorque(){
  const records=groups.flatMap(g=>g.parts.filter(p=>p.isFastener||hasTorque(p)||p.torqueStatus==='procedure').map(p=>({g,p})));
  const counts=CATALOG.buildInfo.torqueStatusCounts;
- showModal('扭力速查',`<p class="modal-text"><b>${(counts.specified||0)+(counts['specified-multi']||0)} 項專用 · ${counts.standard||0} 項原廠通用 · ${counts.related||0} 項配對／內附件 · ${counts.reference||0} 項通用參考</b><br>通用值依原廠表分類，不覆蓋專用值或裝配程序；每列均可回到對應零件。</p><div class="torque-filter-row"><input class="modal-search" id="torque-filter" placeholder="搜尋部位、零件、數值、料號" aria-label="搜尋扭力"><select id="torque-basis-filter" aria-label="篩選扭力來源"><option value="all">全部</option><option value="specified">專用扭力</option><option value="standard">原廠通用</option><option value="reference">通用參考</option><option value="related">配對／內附件</option><option value="procedure">裝配程序</option><option value="unresolved">需確認適用</option></select><button class="small-btn" id="torque-standards">通用表</button></div><div id="torque-list"></div>`);
+ showModal('扭力速查',`<p class="modal-text"><b>${(counts.specified||0)+(counts['specified-multi']||0)} 項專用 · ${counts.standard||0} 項本田原廠通用扭力 · ${counts.related||0} 項配對／內附件 · ${counts.reference||0} 項通用扭力</b><br>通用值依原廠表分類，不覆蓋專用值或裝配程序；每列均可回到對應零件。</p><div class="torque-filter-row"><input class="modal-search" id="torque-filter" placeholder="搜尋部位、零件、數值、料號" aria-label="搜尋扭力"><select id="torque-basis-filter" aria-label="篩選扭力來源"><option value="all">全部</option><option value="specified">專用扭力</option><option value="standard">本田原廠通用扭力</option><option value="reference">通用扭力</option><option value="related">配對／內附件</option><option value="procedure">裝配程序</option><option value="unresolved">需確認適用</option></select><button class="small-btn" id="torque-standards">通用表</button></div><div id="torque-list"></div>`);
  const render=()=>{const q=$('#torque-filter').value.toLowerCase(),basis=$('#torque-basis-filter').value;const matches=records.filter(({g,p})=>(basis==='all'||p.torqueStatus===basis||(basis==='specified'&&p.torqueStatus==='specified-multi'))&&[g.title,g.id,torqueSearchText(p)].join(' ').toLowerCase().includes(q));
  $('#torque-list').innerHTML=matches.map(({g,p})=>`<button class="torque-row" data-tgroup="${g.id}" data-tpart="${p.n}"><b>${safe(groupTitle(g))}<small>${g.id} · #${p.n}</small></b><span>${safe(p.name)}<small class="torque-badge basis-${safe(p.torqueStatus)}">${safe(torqueBasis(p))}</small></span><strong>${safe(torqueText(p))}<small>${p.torqueExternalSources?.length?'參考文件見零件備註':p.torquePage?'原文 p.'+p.torquePage:'查看配對緊固件'}</small></strong></button>`).join('')||'<p class="modal-text">沒有符合條件的項目。</p>';
  $$('[data-tgroup]').forEach(b=>b.onclick=()=>{closeModal();openGroup(b.dataset.tgroup,+b.dataset.tpart);scrollWorkspace();revealSelected(true)})};
