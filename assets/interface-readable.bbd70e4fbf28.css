@@ -1,0 +1,66 @@
+/* Interface typography only: images, PDF pages and drawing coordinates are unchanged. */
+#manual-app .model-info-title{font-size:24px;line-height:1.35}
+#manual-app .model-info-preview{font-size:15px;line-height:1.6}
+#manual-app .model-info-toggle{font-size:14px;white-space:nowrap}
+.manual-model-specs .info-fact dt{font-size:15px;line-height:1.65}
+.manual-model-specs .info-fact dd{font-size:16px;line-height:1.65;overflow-wrap:anywhere}
+.manual-model-specs .model-info-card h3{font-size:21px;line-height:1.5}
+.manual-model-specs .model-info-card p,.riding-advice p{font-size:15px;line-height:1.8}
+.maintenance-table th,.maintenance-table td{font-size:14px;line-height:1.6}
+.gear-ratio-grid>span{font-size:13px;white-space:normal}
+#manual-app .vehicle-switches button{font-size:14px}
+#manual-app .hero-copy p{font-size:16px;line-height:1.65}
+#manual-app .hero-actions .small-btn,#manual-app .hero-text-link{font-size:15px}
+#manual-app .location-links button{font-size:16px;line-height:1.45;letter-spacing:0}
+#manual-app .location-links button>span{font-size:13px}
+#manual-app .module-name{font-size:16px;line-height:1.45}
+#manual-app .module-code{font-size:13px}
+#manual-app .module-section-label,#manual-app .side-head .sub{font-size:12px;letter-spacing:.04em}
+#manual-app #assembly-select{font-size:16px}
+#manual-app .breadcrumb,#manual-app .module-original{font-size:14px;line-height:1.5}
+#manual-app .view-tabs button{font-size:14px;line-height:1.4;letter-spacing:0}
+#manual-app .part-meta strong{font-size:18px;line-height:1.45;overflow-wrap:anywhere}
+#manual-app .part-row-sku>code{font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+#manual-app .qty-tag{font-size:12px;line-height:1.5;white-space:normal}
+#manual-app .part-row-facts>.part-torque{font-size:15px;line-height:1.5}
+#manual-app .part-service-notes.compact{font-size:15px;line-height:1.75}
+#manual-app .compact .service-note>b{font-size:14px;line-height:1.5}
+#manual-app .service-note>small{font-size:13px;line-height:1.5}
+#manual-app .filter-options{font-size:14px}
+#manual-app .part-filter input,#manual-app #global-search{font-size:16px}
+#manual-app .row-add span{font-size:13px}
+#manual-app .number-chip{font-size:14px}
+#manual-app .viewer-footer,#manual-app .viewer-status{font-size:13px}
+.reader-toolbar select,.reader-toolbar input,.reader-scale-controls button,.reader-download{font-size:16px}
+.reader-bottom{font-size:13px;line-height:1.5}
+.garage-heading p,.generation-card p,.collection-title p{font-size:16px;line-height:1.65}
+.garage-primary,.garage-secondary,.garage-resume,.vehicle-select-form select{font-size:16px}
+.collection-bike figcaption button{font-size:15px}
+@media(max-width:700px){
+ #manual-app .model-info-title{font-size:22px}
+ #manual-app .model-info-preview{font-size:14px}
+ #manual-app .model-info-toggle{font-size:13px;padding-inline:10px}
+ .manual-model-specs .info-facts .info-fact{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+ #manual-app .view-tabs button{font-size:12px;padding-inline:6px;min-width:0}
+ #manual-app .vehicle-switches button{font-size:13px;gap:6px}
+ #manual-app .location-links button{font-size:15px}
+ #manual-app .part-meta strong{font-size:17px}
+ #manual-app .part-row-sku>code{font-size:14px}
+ #manual-app .part-row-facts>.part-torque{font-size:14px}
+ #manual-app .number-nav-label strong{font-size:13px}
+ #manual-app .number-nav-label{gap:6px}
+ .gear-ratio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .maintenance-table th,.maintenance-table td{font-size:13px}
+}
+@media(max-width:360px){
+ #manual-app .model-info-title{font-size:20px}
+ #manual-app .view-tabs button{font-size:11px;padding-inline:3px}
+ #manual-app .location-links button{font-size:14px}
+ .manual-model-specs .info-fact dt{font-size:14px}
+ .manual-model-specs .info-fact dd{font-size:15px}
+}
+
+#manual-app .info-card-note{font-size:14px;line-height:1.7}
+#manual-app .brand-sub{font-size:11px;letter-spacing:.04em}
+#manual-app .brand-title.gaggle-manual-brand em{font-size:11px}
+#manual-app .cart-open{font-size:14px}
