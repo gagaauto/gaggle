@@ -1,0 +1,14 @@
+/* Number jump preference: retain buttons when disabled. */
+.number-nav .number-nav-label{gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.number-nav .number-nav-label>strong{font-size:20px;line-height:1.45;color:#234339;letter-spacing:.02em}
+.number-nav .number-jump-controls{display:flex;align-items:center;gap:12px;margin-left:auto}
+.number-nav #number-count{font-size:14px;white-space:nowrap}
+.number-nav .number-jump-toggle{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:7px 12px;border:1px solid #a8b4a7;border-radius:24px;background:#f4f2e9;color:#45534a;font-family:inherit;font-size:15px;font-weight:700;line-height:1.2;cursor:pointer;white-space:nowrap}
+.number-nav .number-jump-toggle[aria-checked="true"]{background:#203e34;border-color:#203e34;color:#fffaf0;box-shadow:0 3px 10px #203e341a}
+.number-jump-track{display:block;width:36px;height:22px;padding:3px;box-sizing:border-box;border-radius:20px;background:#9ca59d}
+.number-jump-thumb{display:block;width:16px;height:16px;border-radius:50%;background:#fff;transform:translateX(0);transition:transform .16s ease}
+.number-jump-toggle[aria-checked="true"] .number-jump-track{background:#d9ba7b}
+.number-jump-toggle[aria-checked="true"] .number-jump-thumb{transform:translateX(14px);background:#fffdf5}
+.number-jump-toggle:focus-visible{outline:3px solid #ba934b;outline-offset:3px}
+@media(max-width:700px){.number-nav .number-nav-label>strong{font-size:19px}.number-nav .number-jump-controls{gap:9px}.number-nav .number-jump-toggle{min-height:44px;font-size:14px}.number-nav #number-count{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.number-jump-thumb{transition:none}}
