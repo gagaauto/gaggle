@@ -1,0 +1,27 @@
+/* Requested mobile text sizing; retain existing grids and control placement. */
+@media(max-width:700px){
+ #manual-app .model-info-title{font-size:20px;line-height:1.4}
+ #manual-app .model-info-preview{font-size:12px;line-height:1.5}
+ #manual-app .model-info-toggle{font-size:11px}
+ #manual-app .hero-copy h1{font-size:23px;line-height:1.3}
+ #manual-app .hero-copy p{font-size:14px;line-height:1.5;letter-spacing:0}
+ #manual-app .hero-actions .small-btn,#manual-app .hero-text-link{font-size:12px}
+ #manual-app .location-links button{font-size:14px;line-height:1.4;letter-spacing:0}
+ #manual-app .location-links button>span{font-size:11px}
+ #manual-app .side-head h3{font-size:18px;line-height:1.4}
+ #manual-app #assembly-select{font-size:13px}
+ #manual-app .module-name{font-size:14px;line-height:1.4}
+ #manual-app .module-code{font-size:11px}
+ #manual-app .module-section-label,#manual-app .side-head .sub{font-size:10px}
+ #manual-app .part-meta strong{font-size:15px;line-height:1.45;overflow-wrap:anywhere}
+ #manual-app .part-row-sku>code{font-size:12px;line-height:1.5}
+ #manual-app .qty-tag{font-size:10px;line-height:1.5}
+ #manual-app .part-row-facts>.part-torque{font-size:12px;line-height:1.5}
+ #manual-app .part-service-notes.compact{font-size:13px;line-height:1.65}
+ #manual-app .compact .service-note>b{font-size:11px;line-height:1.5}
+ #manual-app .service-note>small{font-size:11px;line-height:1.5}
+ #manual-app .filter-options{font-size:12px}
+ #manual-app .part-filter input{font-size:14px}
+ #manual-app .part-row-facts>.qty-tag{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+ #manual-app .row-add span{font-size:11px}
+}
