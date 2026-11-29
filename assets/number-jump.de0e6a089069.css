@@ -1,0 +1,15 @@
+/* Compact persistent number navigation switch. Buttons stay visible when disabled. */
+.number-nav .number-nav-label{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.number-nav .number-nav-label>strong{font-size:15px;line-height:1.4;color:#234339;letter-spacing:0;white-space:nowrap}
+.number-nav .number-jump-controls{display:flex;align-items:center;gap:6px;margin-left:auto;flex-shrink:0}
+.number-nav #number-count{font-size:11px;white-space:nowrap}
+.number-nav .number-jump-toggle{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:5px 8px;border:1px solid #a8b4a7;border-radius:20px;background:#f4f2e9;color:#45534a;font-family:inherit;font-size:12px;font-weight:700;line-height:1.2;cursor:pointer;white-space:nowrap}
+.number-nav .number-jump-toggle[aria-checked="true"]{background:#203e34;border-color:#203e34;color:#fffaf0;box-shadow:0 2px 6px #203e3414}
+.number-jump-track{display:block;width:28px;height:18px;padding:3px;box-sizing:border-box;border-radius:20px;background:#9ca59d}
+.number-jump-thumb{display:block;width:12px;height:12px;border-radius:50%;background:#fff;transform:translateX(0);transition:transform .16s ease}
+.number-jump-toggle[aria-checked="true"] .number-jump-track{background:#d9ba7b}
+.number-jump-toggle[aria-checked="true"] .number-jump-thumb{transform:translateX(10px);background:#fffdf5}
+.number-jump-toggle:focus-visible{outline:3px solid #ba934b;outline-offset:3px}
+@media(max-width:700px){.number-nav .number-nav-label>strong{font-size:14px}}
+@media(max-width:360px){.number-nav .number-nav-label{gap:5px}.number-nav .number-nav-label>strong{font-size:12px}.number-nav #number-count{font-size:10px}.number-nav .number-jump-controls{gap:4px}.number-nav .number-jump-toggle{font-size:11px;padding-inline:6px;gap:4px}}
+@media(prefers-reduced-motion:reduce){.number-jump-thumb{transition:none}}
