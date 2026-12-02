@@ -1,1 +1,0 @@
-{let f=MOTO_ASSET_URL;MOTO_ASSET_URL=p=>f(p).replace('f4a9a4573883','020e90bf3094')}
