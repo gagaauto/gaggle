@@ -351,7 +351,7 @@ applyRegulatorFastenerNote(c);
     }
     if(token!==routeGeneration)return;
     window.MOTO_CATALOG=catalogCache.get(scope);hydrateManual(v,m,window.MOTO_CATALOG);
-    await loadScript('assets/app.crossref.6d10a885d308.js');
+    await loadScript('assets/app.crossref.5d98a9cc0c1c.js');
     if(!window.MotoWorkshop||window.MotoWorkshop.scope!==scope)throw new Error('手冊未能完成初始化。請重新開啟網頁。');
     readyScope=scope;
     if(token!==routeGeneration){showGarage();return;}
