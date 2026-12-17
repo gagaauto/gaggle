@@ -1,0 +1,28 @@
+/* Service pages follow their image aspect ratio at reading scale. */
+#manual-app #viewer.readable-procedure-view {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  height: auto;
+  min-height: 0;
+}
+#manual-app #viewer-content.readable-procedure {
+  display: block;
+  flex: none;
+  height: auto;
+  overflow: auto;
+  overscroll-behavior: auto;
+}
+#manual-app #viewer-content.readable-procedure .artwork {
+  margin: 12px auto;
+  transform-origin: top center;
+}
+#manual-app #viewer.readable-procedure-view .viewer-tools {
+  position: static;
+  order: -1;
+  align-self: flex-end;
+  margin: 8px 8px 0;
+  max-width: calc(100% - 16px);
+}
