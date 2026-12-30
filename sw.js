@@ -1,8 +1,8 @@
-// GAGGLE offline cache — build ui28-20261231
+// GAGGLE offline cache — build ui29-20261231
 // Bump BUILD every publish so old caches are dropped on activate.
 // index.html: network-first (never stuck on old version; cache only as offline fallback)
 // hashed assets/catalogs/images/PDFs: cache-first + runtime fill (visited content works offline)
-const BUILD = 'ui28-20261231';
+const BUILD = 'ui29-20261231';
 const CACHE = 'gaggle-' + BUILD;
 
 self.addEventListener('install', (e) => {
