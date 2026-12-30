@@ -1,8 +1,8 @@
-// GAGGLE offline cache — build ui30-20261231
+// GAGGLE offline cache — build ui31-20261231
 // Bump BUILD every publish so old caches are dropped on activate.
 // index.html: network-first (never stuck on old version; cache only as offline fallback)
 // hashed assets/catalogs/images/PDFs: cache-first + runtime fill (visited content works offline)
-const BUILD = 'ui30-20261231';
+const BUILD = 'ui31-20261231';
 const CACHE = 'gaggle-' + BUILD;
 
 self.addEventListener('install', (e) => {
@@ -35,10 +35,11 @@ self.addEventListener('fetch', (e) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   const isIndex = req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('/index.html');
+  if (url.searchParams.has('__v')) { e.respondWith(fetch(req.url, { cache: 'no-store' })); return; }
   if (isIndex) {
     e.respondWith((async () => {
       try {
-        const fresh = await fetch(req, { cache: 'no-store' });
+        const fresh = await fetch(req.url, { cache: 'no-store' });
         const cache = await caches.open(CACHE);
         cache.put('index.html', fresh.clone());
         return fresh;
