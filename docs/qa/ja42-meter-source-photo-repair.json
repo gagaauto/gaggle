@@ -171,5 +171,22 @@
   ],
   "browserNamedSave": "UNVERIFIED; full HTTP bytes verified separately",
   "torque": "No changes",
-  "remaining": "Fleet inspection ongoing; no fleet completion claim; toolbox v1-v4 rejected and unpublished"
+  "remaining": "Fleet inspection ongoing; no fleet completion claim; toolbox v1-v4 rejected and unpublished",
+  "production": {
+    "status": "PASS for listed content and entry checks only",
+    "pagesCommit": "93013e2e3f5864ea658c79eda379cf53200c4bb1",
+    "deploymentRun": 53138860269,
+    "deployment": "completed success",
+    "widths": [
+      360,
+      390,
+      1366
+    ],
+    "menuPageCases": 48,
+    "readerCases": 48,
+    "httpAssets": 9,
+    "pdfBytes": "exact match against preview; 8-page actual-photo procedure PDF parsed",
+    "browserNamedSave": "UNVERIFIED",
+    "qaLogSha256": "bacd13a4ccfacc59805960657ad618d193253b2d7dedb22c09ee27a7bc0b9e8d"
+  }
 }
