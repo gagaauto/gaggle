@@ -1,0 +1,98 @@
+{
+  "scope": "CT125 JA65 F-44 body covers",
+  "source": {
+    "path": "manuals/research_20261023/ja65_service.pdf",
+    "repository": "gagaauto/gaggle-assets-02",
+    "sha256": "20cb156bc2e86d51fadc5db647586fc55e9e0f1a3259dee00ae6bd87ff377e07",
+    "type": "Honda service procedure illustrations, not parts catalog",
+    "edition": "CT125A-P 2023 / CT125A-S 2025; S supplement directs P base procedures where unchanged"
+  },
+  "items": [
+    {
+      "n": 2,
+      "sku": "64150-K2E-T00ZA",
+      "name": "下護蓋總成",
+      "page": 93,
+      "crop": [
+        155,
+        360,
+        445,
+        655
+      ],
+      "steps": [
+        "拆卸：托住下護蓋總成，依圖拆下四處固定件，再取下本體。",
+        "回裝：對準本體與管架的接合位置，托住本體，裝回四處固定件。"
+      ]
+    },
+    {
+      "n": 6,
+      "sku": "64300-K2E-J10ZA",
+      "name": "下護蓋管架總成",
+      "page": 92,
+      "crop": [
+        115,
+        110,
+        510,
+        350
+      ],
+      "steps": [
+        "前置：先拆下主車架管下蓋。",
+        "拆卸：托住下護蓋管架總成，依圖拆下上方固定件及下方固定螺栓，再取下本體。",
+        "回裝：使管架對準上、下固定孔，裝回各固定件及主車架管下蓋。"
+      ]
+    },
+    {
+      "n": 7,
+      "sku": "64310-K2E-J10",
+      "name": "主車架管下蓋",
+      "page": 85,
+      "crop": [
+        115,
+        105,
+        475,
+        350
+      ],
+      "steps": [
+        "拆卸：依圖拆下扣件，鬆開接合部後取下主車架管下蓋。",
+        "回裝：對準接合部及扣件孔位，使本體就位，再裝回扣件。"
+      ]
+    },
+    {
+      "n": 9,
+      "sku": "81130-K2E-J10ZC",
+      "name": "右主車架管側蓋組",
+      "page": 90,
+      "crop": [
+        160,
+        395,
+        510,
+        715
+      ],
+      "steps": [
+        "前置：先拆下空氣濾清器飾蓋組、主車架管下蓋及排氣消音器總成。",
+        "拆卸：依圖取下固定螺絲與扣件，鬆開接合位置，取下右主車架管側蓋組。",
+        "回裝：對準原接合位置，裝回固定螺絲與扣件，再依序復原前置拆卸部件。"
+      ]
+    }
+  ],
+  "checks": {
+    "previewWidths": [
+      390,
+      1366
+    ],
+    "actualMenuEntryAndReader": "PASS 8 cases",
+    "zoom": "PASS reader 1.25 and fit restoration",
+    "pdfHttpAndIntegrity": "PASS all 4 PDFs and 4 images",
+    "pdfTextAndEmbeddedCJK": "PASS exact component names; removal and installation text",
+    "browserNamedSave": "UNVERIFIED automation reports download canceled, also reproduced on unchanged production",
+    "indexTorqueFields": "unchanged",
+    "wholeVehicle": "incomplete"
+  },
+  "remaining": [
+    "F44 #3/#4/#5 individual covers",
+    "F44 #10 exact-name procedure title",
+    "F23 seat latch cover",
+    "F48 toolbox lid operation",
+    "remaining fleet body covers"
+  ]
+}
