@@ -1,0 +1,146 @@
+{
+  "scope": "CT125 JA65 left cover and inner battery cover; five incorrect service bindings withheld",
+  "items": [
+    {
+      "g": "F-23-10",
+      "n": 1,
+      "sku": "64370-K2E-J10ZB",
+      "name": "左側蓋",
+      "pages": [
+        {
+          "title": "左側蓋拆裝",
+          "source": "cover-ja65-current/ja65-service-battery-corrected.1123b5b83c9c.pdf",
+          "page": 58,
+          "crop": [
+            20,
+            3340,
+            420,
+            3660
+          ],
+          "height": 310,
+          "bottom": 520,
+          "steps": [
+            "前置：先拆下後中央蓋與空濾盒。",
+            "拆卸：依圖取下固定件，解除座墊鎖拉線與圖示扣件，再取下左側蓋。",
+            "回裝：復原座墊鎖芯、座墊鎖拉線與扣件，對準原位，裝回本體及各固定件。"
+          ],
+          "footer": "CT125 JA65｜F-23-10 #1｜原廠維修手冊 3-12"
+        },
+        {
+          "title": "左側蓋｜座墊鎖芯接點",
+          "source": "cover-ja65-current/ja65-service-battery-corrected.1123b5b83c9c.pdf",
+          "page": 58,
+          "crop": [
+            22,
+            3500,
+            150,
+            3648
+          ],
+          "height": 400,
+          "bottom": 440,
+          "textTop": 416,
+          "steps": [
+            "拆卸接點：依圖解除鎖芯固定扣件及座墊鎖拉線接點。",
+            "回裝接點：按原位復原座墊鎖芯、扣件與座墊鎖拉線，在圖示引線位置塗潤滑脂。",
+            "確認：操作座墊鎖，確認拉線作動及鎖扣復位正常，再關閉座墊。"
+          ],
+          "footer": "CT125 JA65｜左側蓋接點｜原廠維修手冊 3-12"
+        }
+      ]
+    },
+    {
+      "g": "F-37",
+      "n": 4,
+      "sku": "50381-K2E-T00",
+      "name": "電瓶內蓋",
+      "pages": [
+        {
+          "title": "電瓶內蓋拆裝",
+          "source": "cover-ja65-followup/ja65-original.pdf",
+          "page": 190,
+          "crop": [
+            150,
+            465,
+            500,
+            610
+          ],
+          "height": 310,
+          "bottom": 520,
+          "steps": [
+            "前置：關閉電門，先拆下電瓶蓋。",
+            "拆卸：依圖取下兩顆固定螺絲，托住電瓶內蓋，移開本體。",
+            "回裝：對準本體與固定孔，裝回兩顆固定螺絲及電瓶蓋。",
+            "注意：移動本體時留意附屬線束與接頭，不要拉扯線束。"
+          ],
+          "footer": "CT125 JA65｜F-37 #4｜原廠維修手冊 4-70"
+        }
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "g": "F-44",
+      "n": 3,
+      "sku": "64214-K2E-J10"
+    },
+    {
+      "g": "F-44",
+      "n": 4,
+      "sku": "64215-K2E-J10"
+    },
+    {
+      "g": "F-44",
+      "n": 5,
+      "sku": "64216-K2E-J10"
+    },
+    {
+      "g": "F-23",
+      "n": 20,
+      "sku": "77244-K2E-T00"
+    },
+    {
+      "g": "F-48",
+      "n": 3,
+      "sku": "83504-K2E-T00"
+    }
+  ],
+  "sources": [
+    {
+      "path": "cover-ja65-current/ja65-service-battery-corrected.1123b5b83c9c.pdf",
+      "sha256": "1123b5b83c9c36d614b097a85992c3d5ddc15b4a1628d963ee9cc5b8dadc8515"
+    },
+    {
+      "path": "cover-ja65-followup/ja65-original.pdf",
+      "sha256": "20cb156bc2e86d51fadc5db647586fc55e9e0f1a3259dee00ae6bd87ff377e07"
+    },
+    {
+      "path": "cover-ja65-followup/ja65-owner-2023.pdf",
+      "sha256": "5632aaebc63838f60a65f092fa6dfffcbe96694c4e798d098b74bcbc19eb7ecc"
+    }
+  ],
+  "checks": {
+    "widths": [
+      390,
+      1366
+    ],
+    "servicePages": "PASS 6 actual menu, continuation, reader and zoom cases",
+    "pendingScope": "PASS 10 target service cases: page zero, disabled reader, no unrelated page rail",
+    "partsPreserved": "PASS 10 target diagram cases",
+    "previousUnderCover": "PASS 2 cases",
+    "ja55ScopeRegression": "PASS JA55 F44 #3 service page81 remains readable; first navigation-race attempt excluded",
+    "httpAssets": "PASS 5 exact files; 2 PDFs and 3 images; 3 PDF pages parsed",
+    "browserNamedSave": "UNVERIFIED existing automation cancellation",
+    "torqueValues": "unchanged",
+    "wholeVehicle": "incomplete"
+  },
+  "withheldReasons": {
+    "F-44#3/#4/#5": "Generic source page89 opens left main-pipe body panel, not these clamp covers. Individual snap/removal evidence still pending.",
+    "F-23#20": "Former pages83/100 show seat-front hinge and rear carrier, not seat catch cover removal.",
+    "F-48#3": "Former page99 shows complete toolbox removal, not lid disassembly; owner opening guide cannot count as lid removal."
+  },
+  "remaining": [
+    "Five withheld cover procedures still require actual action evidence and correct illustrations",
+    "Consolidated localized full manual page92 duplicate English inset pending cleanup",
+    "Whole-fleet body-cover continuation and final complete-vehicle audit"
+  ]
+}
