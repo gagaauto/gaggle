@@ -142,5 +142,22 @@
     "Five withheld cover procedures still require actual action evidence and correct illustrations",
     "Consolidated localized full manual page92 duplicate English inset pending cleanup",
     "Whole-fleet body-cover continuation and final complete-vehicle audit"
-  ]
+  ],
+  "production": {
+    "status": "PASS for listed content and entry checks only",
+    "pagesCommit": "3bca303eee67ed779537dd87170a135d4d42a1a4",
+    "deploymentRun": 53106120693,
+    "deployment": "completed success",
+    "widths": [
+      390,
+      1366
+    ],
+    "menuReaderCases": 6,
+    "pendingServiceCases": 10,
+    "preservedDiagramCases": 10,
+    "httpAssets": 5,
+    "pdfBytes": "exact match against preview; both PDFs and 3 pages parsed",
+    "browserNamedSave": "UNVERIFIED",
+    "qaLogSha256": "c59d349009c8e65f562845272fca3a935899a11730f9a12b012c75535212afc3"
+  }
 }
