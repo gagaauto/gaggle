@@ -103,5 +103,20 @@
     "F23 #20 latch cover procedure",
     "F48 #3 lid removal/installation, not just operation",
     "Fleet continuation after JA65 closure"
-  ]
+  ],
+  "production": {
+    "status": "PASS for listed content and entry checks only",
+    "pagesCommit": "ff8066fe67cf848b2cfb43c96e81d059dc5714a6",
+    "deploymentRun": 53103744262,
+    "deployment": "completed success",
+    "widths": [
+      390,
+      1366
+    ],
+    "menuReaderCases": 8,
+    "httpAssets": 8,
+    "pdfBytes": "exact match against preview; all 4 PDFs parsed",
+    "browserNamedSave": "UNVERIFIED",
+    "qaLogSha256": "f81348bc1696d138310e20d8bd0b4390511d51aaca35ffc852d03a6bccff5ec3"
+  }
 }
