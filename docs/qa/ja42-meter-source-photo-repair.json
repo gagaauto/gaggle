@@ -1,0 +1,175 @@
+{
+  "status": "PASS listed checks only",
+  "scope": "JA42 J/L F-2 #9",
+  "runtimeCases": 48,
+  "readerCases": 48,
+  "widths": [
+    360,
+    390,
+    1366
+  ],
+  "http": [
+    {
+      "path": "manuals/fleet-shared/ja42-meter-case-source-photos.8e8d6f2b4556.pdf",
+      "bytes": 1391138,
+      "sha256": "8e8d6f2b4556897131fdd47f2f59e25cfc8e6a4c716e545d991bd053450b124d"
+    },
+    {
+      "path": "assets/source-evidence/fleet-shared/ja42-meter-case-source-photos.8e8d6f2b4556/001.webp",
+      "bytes": 269836,
+      "sha256": "deba2f209ce6a4b0fa5bafc8f48d80f108e29582ee55df4aa74eade4dffad0c1"
+    },
+    {
+      "path": "assets/source-evidence/fleet-shared/ja42-meter-case-source-photos.8e8d6f2b4556/002.webp",
+      "bytes": 255014,
+      "sha256": "47398c0db812202833526213f4748c2a714d5d454bcf85172d944f1cbdefd8f4"
+    },
+    {
+      "path": "assets/source-evidence/fleet-shared/ja42-meter-case-source-photos.8e8d6f2b4556/003.webp",
+      "bytes": 246416,
+      "sha256": "d6c348128081c539dc0e295d64f5be1ff80d56f374f23c1fd58e21d48cd1e11e"
+    },
+    {
+      "path": "assets/source-evidence/fleet-shared/ja42-meter-case-source-photos.8e8d6f2b4556/004.webp",
+      "bytes": 159222,
+      "sha256": "7f5daeac7ca095fcf94d98ffda5c7f70b588b8ee349a513f234302a69e9ae7e8"
+    },
+    {
+      "path": "assets/source-evidence/fleet-shared/ja42-meter-case-source-photos.8e8d6f2b4556/005.webp",
+      "bytes": 217408,
+      "sha256": "c31c667fde227287dc3cf723495dfc53dcae58a81db6ee59a1515e8a2db508e5"
+    },
+    {
+      "path": "assets/source-evidence/fleet-shared/ja42-meter-case-source-photos.8e8d6f2b4556/006.webp",
+      "bytes": 243076,
+      "sha256": "d15c6b8bd38b263c9d306dcc66c6e8b5fb5545b4580538318c7df10b6d3ea403"
+    },
+    {
+      "path": "assets/source-evidence/fleet-shared/ja42-meter-case-source-photos.8e8d6f2b4556/007.webp",
+      "bytes": 226066,
+      "sha256": "b58914d335a2b52b701ea71a876f96af0c789538f9008f5ee2c2059145021c2d"
+    },
+    {
+      "path": "assets/source-evidence/fleet-shared/ja42-meter-case-source-photos.8e8d6f2b4556/008.webp",
+      "bytes": 267032,
+      "sha256": "9df6a22da0348e7d7154745b14fb59e59bf569953aa96d05e73f36200854877d"
+    }
+  ],
+  "visual": "All 8 composed pages inspected against source photos; mobile and desktop reader examples inspected. Genuine source e-farm LEFT case only; RIGHT Thai case rejected before publication.",
+  "sources": [
+    {
+      "url": "https://kuuta5656.blog.fc2.com/blog-entry-1706.html",
+      "scope": "Local case joint and actual removal photographs only; own wiring record required"
+    },
+    {
+      "url": "https://e-farm.org/blog-entry-25380.html",
+      "scope": "LEFT original Cross Cub case before modification; RIGHT Thai housing excluded"
+    }
+  ],
+  "photos": [
+    {
+      "page": 1,
+      "photo": "action42/ku5.jpg",
+      "crop": [
+        0,
+        0,
+        1000,
+        640
+      ],
+      "sha256": "9019f594e281aaf69a3501b386dd5bcbfebde89d18dc8bcd2347a3fb5700b8d1",
+      "caption": "燈座退出後的孔口與線束"
+    },
+    {
+      "page": 2,
+      "photo": "action42/ku7.jpg",
+      "crop": [
+        240,
+        0,
+        900,
+        750
+      ],
+      "sha256": "5846cfad7a789bf64653fffa0b604af66339e44e25c307e2a125e16f8c464e32",
+      "caption": "拆卸前：三個端子與線耳位置"
+    },
+    {
+      "page": 3,
+      "photo": "action42/ku8.jpg",
+      "crop": [
+        250,
+        210,
+        485,
+        425
+      ],
+      "sha256": "5ff15401872ad735c7c429ae92400802a1705054ba91796641389ba156717db8",
+      "caption": "儀表玻璃左側固定耳與接縫"
+    },
+    {
+      "page": 4,
+      "photo": "action42/ku6.jpg",
+      "crop": [
+        110,
+        0,
+        535,
+        205
+      ],
+      "sha256": "1fd6d4b72aaef133a8cb81664fa2d491fa94c3dc60dfa098c6d15447818b34e4",
+      "caption": "下部殼體總成邊緣的扣環接合"
+    },
+    {
+      "page": 5,
+      "photo": "action42/ku7.jpg",
+      "crop": [
+        280,
+        15,
+        700,
+        360
+      ],
+      "sha256": "5846cfad7a789bf64653fffa0b604af66339e44e25c307e2a125e16f8c464e32",
+      "caption": "拆卸前：中央接座兩側固定螺絲"
+    },
+    {
+      "page": 6,
+      "photo": "stock75/cub4.jpg",
+      "crop": [
+        0,
+        45,
+        605,
+        505
+      ],
+      "sha256": "356bc80dbc3522aced44a4063160c17e8957c2575c0b70d483de4cad11cc59b4",
+      "caption": "分離後：下部殼體總成內側孔位"
+    },
+    {
+      "page": 7,
+      "photo": "stock75/cub4.jpg",
+      "crop": [
+        0,
+        45,
+        605,
+        505
+      ],
+      "sha256": "356bc80dbc3522aced44a4063160c17e8957c2575c0b70d483de4cad11cc59b4",
+      "caption": "回裝前：中央孔、端子孔與周緣接合"
+    },
+    {
+      "page": 8,
+      "photo": "action42/ku7.jpg",
+      "crop": [
+        240,
+        0,
+        900,
+        750
+      ],
+      "sha256": "5846cfad7a789bf64653fffa0b604af66339e44e25c307e2a125e16f8c464e32",
+      "caption": "依拆前記錄復原端子與各燈座"
+    }
+  ],
+  "rejected": [
+    "Old generated inconsistent round/square opening and invented ribs",
+    "First candidate Thai RIGHT case rejected",
+    "Clipped heading fixed before final acceptance"
+  ],
+  "browserNamedSave": "UNVERIFIED; full HTTP bytes verified separately",
+  "torque": "No changes",
+  "remaining": "Fleet inspection ongoing; no fleet completion claim; toolbox v1-v4 rejected and unpublished"
+}
