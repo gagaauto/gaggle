@@ -97,5 +97,21 @@
   "visual": "Source figure and mobile 390 reader reviewed; original structures retained; no catalog artwork",
   "browserNamedSave": "UNVERIFIED existing cancellation; HTTP full bytes verified",
   "remaining": "five pending cover procedures; entire fleet not complete",
-  "torque": "existing 9 N·m preserved; no torque audit"
+  "torque": "existing 9 N·m preserved; no torque audit",
+  "production": {
+    "status": "PASS for listed content and entry checks only",
+    "pagesCommit": "2b751c07bcdb11e1e79c4a754fe2c6dd0169f063",
+    "deploymentRun": 53134262172,
+    "deployment": "completed success",
+    "widths": [
+      360,
+      390,
+      1366
+    ],
+    "readerWorkspaceCases": 6,
+    "httpAssets": 2,
+    "pdfBytes": "exact match against preview; 100-page compilation parsed; only physical58 changed",
+    "browserNamedSave": "UNVERIFIED",
+    "qaLogSha256": "d98ac54b2f7dd063a9f54fafbe675cfefe209aced288db66a19f38ec2736f66d"
+  }
 }
