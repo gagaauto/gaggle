@@ -1,0 +1,107 @@
+{
+  "scope": "CT125 JA65 side and rear cover procedures",
+  "source": {
+    "repository": "gagaauto/gaggle-assets-02",
+    "path": "manuals/research_20261023/ja65_service.pdf",
+    "sha256": "20cb156bc2e86d51fadc5db647586fc55e9e0f1a3259dee00ae6bd87ff377e07",
+    "type": "Honda actual service procedure illustrations",
+    "edition": "CT125A-P / S base manual and supplement"
+  },
+  "items": [
+    {
+      "g": "F-44",
+      "n": 10,
+      "sku": "81140-K2E-J10ZC",
+      "name": "左主車架管側蓋組",
+      "page": 89,
+      "crop": [
+        120,
+        345,
+        455,
+        670
+      ],
+      "steps": [
+        "拆卸：依圖取下固定螺絲、螺栓與扣件，再鬆開接合卡榫，取下左主車架管側蓋組。",
+        "回裝：對準卡榫與固定孔，使本體就位，再裝回各固定件。"
+      ]
+    },
+    {
+      "g": "F-23-10",
+      "n": 2,
+      "sku": "80160-K2E-T00ZB",
+      "name": "後中央蓋",
+      "page": 91,
+      "crop": [
+        165,
+        425,
+        410,
+        690
+      ],
+      "steps": [
+        "前置：先拆下後貨架。",
+        "拆卸：依圖取下螺栓、螺絲與兩個扣件，鬆開接合處後，取下後中央蓋。",
+        "回裝：對準本體與固定孔，裝回各固定件，再復原後貨架。"
+      ]
+    },
+    {
+      "g": "F-23-10",
+      "n": 4,
+      "sku": "83600-K2E-T00ZC",
+      "name": "右車身側蓋組",
+      "page": 90,
+      "crop": [
+        135,
+        75,
+        515,
+        330
+      ],
+      "steps": [
+        "拆卸：依圖取下固定螺絲與扣件，鬆開與車身接合的卡榫，取下右車身側蓋組。",
+        "回裝：使卡榫與固定孔對準原位，裝回本體、螺絲及扣件。"
+      ]
+    },
+    {
+      "g": "F-23-10",
+      "n": 5,
+      "sku": "83650-K2E-T00ZC",
+      "name": "空氣濾清器飾蓋組",
+      "page": 88,
+      "crop": [
+        170,
+        330,
+        515,
+        655
+      ],
+      "steps": [
+        "前置：先拆下電瓶蓋。",
+        "拆卸：取下圖示螺絲及扣件，釋放圖中［A］卡扣，再取下空氣濾清器飾蓋組。",
+        "回裝：對準各卡榫與固定位置，使［A］卡扣確實就位，再裝回螺絲、扣件與電瓶蓋。"
+      ]
+    }
+  ],
+  "defects": [
+    "F44 #10 first image title omitted exact index name and generic continuation set included right and lower covers",
+    "F23-10 #4 generic continuation set included left/rear/battery/under-cover pages",
+    "Existing combined page headings and omitted assembly suffix did not consistently use exact index names; targeted component pages now have exact titles"
+  ],
+  "checks": {
+    "widths": [
+      390,
+      1366
+    ],
+    "realMenuAndReader": "PASS 8 cases",
+    "zoomAndRestore": "PASS 8 cases",
+    "pdfFileAcquisition": "PASS all four PDFs byte-for-byte over HTTP, parsed and text checked",
+    "browserNamedSave": "UNVERIFIED existing automation cancellation; not claimed PASS",
+    "torqueIndex": "unchanged",
+    "wholeVehicle": "incomplete"
+  },
+  "remaining": [
+    "F44 #3/#4/#5 actual removal details",
+    "F23-10 #1 inset localization and exact-name review",
+    "F37 #4 independent inner cover procedure review",
+    "F23 #20 latch cover procedure",
+    "F48 #3 lid removal/installation, not just operation",
+    "Fleet continuation after JA65 closure"
+  ]
+}
