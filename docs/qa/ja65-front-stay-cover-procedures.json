@@ -473,5 +473,23 @@
       "sku": "83504-K2E-T00"
     }
   ],
-  "torque": "No changes to indexed torque"
+  "torque": "No changes to indexed torque",
+  "production": {
+    "status": "PASS for listed content and entry checks only",
+    "pagesCommit": "b62b00708a6aa3048a819bc48efe7ea2396713a0",
+    "deploymentRun": 53135406686,
+    "deployment": "completed success",
+    "widths": [
+      360,
+      390,
+      1366
+    ],
+    "menuPageCases": 15,
+    "readerCases": 15,
+    "pendingGuardCases": 6,
+    "httpAssets": 4,
+    "pdfBytes": "exact match against preview; shared 3-page procedure PDF parsed",
+    "browserNamedSave": "UNVERIFIED",
+    "qaLogSha256": "36d44049641825746d05496ce42c26bc9e5c380249dc5c3f63331d80573ee793"
+  }
 }
