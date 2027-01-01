@@ -94,5 +94,20 @@
     "F23 seat latch cover",
     "F48 toolbox lid operation",
     "remaining fleet body covers"
-  ]
+  ],
+  "production": {
+    "status": "PASS for listed content and entry checks only",
+    "pagesCommit": "0d41a62a00d546d1d601d69368eba161f1fa8652",
+    "deploymentRun": 53102301314,
+    "deployment": "completed success",
+    "widths": [
+      390,
+      1366
+    ],
+    "menuReaderCases": 8,
+    "httpAssets": 8,
+    "pdfBytes": "exact match against preview; all 4 PDFs parsed",
+    "browserNamedSave": "UNVERIFIED",
+    "qaLogSha256": "aacd220bcdc9553cb08b5ec4d46e6ac5a606657acf280bf45524400be9a811d7"
+  }
 }
