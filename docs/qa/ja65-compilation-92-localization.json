@@ -1,0 +1,101 @@
+{
+  "scope": "JA65 compilation original page 92 physical page 58 only",
+  "status": "PASS listed checks only",
+  "widths": [
+    360,
+    390,
+    1366
+  ],
+  "runtime": [
+    {
+      "stage": "reader",
+      "width": 360,
+      "page": 92,
+      "image": "assets/source-evidence/fleet-shared/ja65-cover-92.cf21ae9aa991.webp",
+      "pdf": "manuals/fleet-shared/ja65-service-cover-corrected.f5a93865bcbf.pdf",
+      "physical": 58
+    },
+    {
+      "stage": "zoom",
+      "width": 360,
+      "zoom": 1.25,
+      "natural": 1001
+    },
+    {
+      "stage": "workspace",
+      "width": 360,
+      "page": 92,
+      "image": "assets/source-evidence/fleet-shared/ja65-cover-92.cf21ae9aa991.webp",
+      "pdf": "manuals/fleet-shared/ja65-service-cover-corrected.f5a93865bcbf.pdf#page=58",
+      "overflow": false
+    },
+    {
+      "stage": "reader",
+      "width": 390,
+      "page": 92,
+      "image": "assets/source-evidence/fleet-shared/ja65-cover-92.cf21ae9aa991.webp",
+      "pdf": "manuals/fleet-shared/ja65-service-cover-corrected.f5a93865bcbf.pdf",
+      "physical": 58
+    },
+    {
+      "stage": "zoom",
+      "width": 390,
+      "zoom": 1.25,
+      "natural": 1001
+    },
+    {
+      "stage": "workspace",
+      "width": 390,
+      "page": 92,
+      "image": "assets/source-evidence/fleet-shared/ja65-cover-92.cf21ae9aa991.webp",
+      "pdf": "manuals/fleet-shared/ja65-service-cover-corrected.f5a93865bcbf.pdf#page=58",
+      "overflow": false
+    },
+    {
+      "stage": "reader",
+      "width": 1366,
+      "page": 92,
+      "image": "assets/source-evidence/fleet-shared/ja65-cover-92.cf21ae9aa991.webp",
+      "pdf": "manuals/fleet-shared/ja65-service-cover-corrected.f5a93865bcbf.pdf",
+      "physical": 58
+    },
+    {
+      "stage": "zoom",
+      "width": 1366,
+      "zoom": 1.25,
+      "natural": 1001
+    },
+    {
+      "stage": "workspace",
+      "width": 1366,
+      "page": 92,
+      "image": "assets/source-evidence/fleet-shared/ja65-cover-92.cf21ae9aa991.webp",
+      "pdf": "manuals/fleet-shared/ja65-service-cover-corrected.f5a93865bcbf.pdf#page=58",
+      "overflow": false
+    }
+  ],
+  "http": [
+    {
+      "path": "manuals/fleet-shared/ja65-service-cover-corrected.f5a93865bcbf.pdf",
+      "bytes": 97699749,
+      "sha256": "f5a93865bcbf0bd49e2739b23505222f03b5ca3b5c1e4d9142ca7f592abe22e1"
+    },
+    {
+      "path": "assets/source-evidence/fleet-shared/ja65-cover-92.cf21ae9aa991.webp",
+      "bytes": 387774,
+      "sha256": "cf21ae9aa991e5e968bcb6b5af9a41d0ec82592229e581fb0ce6c12966236e16"
+    }
+  ],
+  "pdfRegression": {
+    "pages": 100,
+    "changedPhysicalPages": [
+      58
+    ],
+    "unchangedRenderPages": 99,
+    "scale": 0.5
+  },
+  "visual": "Source figure and mobile 390 reader reviewed; original structures retained; no catalog artwork",
+  "browserNamedSave": "UNVERIFIED existing cancellation; HTTP full bytes verified",
+  "remaining": "five pending cover procedures; entire fleet not complete",
+  "torque": "existing 9 N·m preserved; no torque audit"
+}
