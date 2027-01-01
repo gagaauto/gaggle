@@ -1,0 +1,477 @@
+{
+  "scope": "JA65 F44 #3/#4/#5 only",
+  "status": "PASS listed preview checks; production pending",
+  "sources": [
+    {
+      "path": "cover-ja65-followup\\zeta-ja65-ZE55-034J.pdf",
+      "page": 2,
+      "figures": [
+        2,
+        3
+      ],
+      "sha256": "204acd3e298c888faadd2c4cce186fc4ee76005d36ae60009d4ff0c4fa0ea5bd",
+      "scope": "Original stock pipe removal and stock cover separation only; aftermarket installation excluded"
+    },
+    {
+      "path": "cover-ja65-followup\\ja65-original.pdf",
+      "page": 92,
+      "crop": [
+        115,
+        110,
+        510,
+        350
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "g": "F-44",
+      "n": 3,
+      "sku": "64214-K2E-J10",
+      "name": "前支架下護蓋",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "g": "F-44",
+      "n": 4,
+      "sku": "64215-K2E-J10",
+      "name": "右前固定座護蓋",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "g": "F-44",
+      "n": 5,
+      "sku": "64216-K2E-J10",
+      "name": "左前固定座護蓋",
+      "pages": [
+        2,
+        3
+      ]
+    }
+  ],
+  "widths": [
+    360,
+    390,
+    1366
+  ],
+  "runtime": [
+    {
+      "stage": "workspace",
+      "width": 360,
+      "n": 3,
+      "sku": "64214-K2E-J10",
+      "name": "前支架下護蓋",
+      "page": 1,
+      "pdf": "manuals/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5.pdf#page=1",
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/001.webp",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "stage": "reader",
+      "width": 360,
+      "n": 3,
+      "page": 1,
+      "zoom": 1.25,
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/001.webp"
+    },
+    {
+      "stage": "workspace",
+      "width": 360,
+      "n": 4,
+      "sku": "64215-K2E-J10",
+      "name": "右前固定座護蓋",
+      "page": 2,
+      "pdf": "manuals/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5.pdf#page=2",
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/002.webp",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "stage": "reader",
+      "width": 360,
+      "n": 4,
+      "page": 2,
+      "zoom": 1.25,
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/002.webp"
+    },
+    {
+      "stage": "workspace",
+      "width": 360,
+      "n": 4,
+      "sku": "64215-K2E-J10",
+      "name": "右前固定座護蓋",
+      "page": 3,
+      "pdf": "manuals/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5.pdf#page=3",
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/003.webp",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "stage": "reader",
+      "width": 360,
+      "n": 4,
+      "page": 3,
+      "zoom": 1.25,
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/003.webp"
+    },
+    {
+      "stage": "workspace",
+      "width": 360,
+      "n": 5,
+      "sku": "64216-K2E-J10",
+      "name": "左前固定座護蓋",
+      "page": 2,
+      "pdf": "manuals/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5.pdf#page=2",
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/002.webp",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "stage": "reader",
+      "width": 360,
+      "n": 5,
+      "page": 2,
+      "zoom": 1.25,
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/002.webp"
+    },
+    {
+      "stage": "workspace",
+      "width": 360,
+      "n": 5,
+      "sku": "64216-K2E-J10",
+      "name": "左前固定座護蓋",
+      "page": 3,
+      "pdf": "manuals/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5.pdf#page=3",
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/003.webp",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "stage": "reader",
+      "width": 360,
+      "n": 5,
+      "page": 3,
+      "zoom": 1.25,
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/003.webp"
+    },
+    {
+      "stage": "pending",
+      "width": 360,
+      "g": "F-23",
+      "n": 20,
+      "page": 0,
+      "disabled": true
+    },
+    {
+      "stage": "pending",
+      "width": 360,
+      "g": "F-48",
+      "n": 3,
+      "page": 0,
+      "disabled": true
+    },
+    {
+      "stage": "workspace",
+      "width": 390,
+      "n": 3,
+      "sku": "64214-K2E-J10",
+      "name": "前支架下護蓋",
+      "page": 1,
+      "pdf": "manuals/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5.pdf#page=1",
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/001.webp",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "stage": "reader",
+      "width": 390,
+      "n": 3,
+      "page": 1,
+      "zoom": 1.25,
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/001.webp"
+    },
+    {
+      "stage": "workspace",
+      "width": 390,
+      "n": 4,
+      "sku": "64215-K2E-J10",
+      "name": "右前固定座護蓋",
+      "page": 2,
+      "pdf": "manuals/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5.pdf#page=2",
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/002.webp",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "stage": "reader",
+      "width": 390,
+      "n": 4,
+      "page": 2,
+      "zoom": 1.25,
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/002.webp"
+    },
+    {
+      "stage": "workspace",
+      "width": 390,
+      "n": 4,
+      "sku": "64215-K2E-J10",
+      "name": "右前固定座護蓋",
+      "page": 3,
+      "pdf": "manuals/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5.pdf#page=3",
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/003.webp",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "stage": "reader",
+      "width": 390,
+      "n": 4,
+      "page": 3,
+      "zoom": 1.25,
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/003.webp"
+    },
+    {
+      "stage": "workspace",
+      "width": 390,
+      "n": 5,
+      "sku": "64216-K2E-J10",
+      "name": "左前固定座護蓋",
+      "page": 2,
+      "pdf": "manuals/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5.pdf#page=2",
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/002.webp",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "stage": "reader",
+      "width": 390,
+      "n": 5,
+      "page": 2,
+      "zoom": 1.25,
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/002.webp"
+    },
+    {
+      "stage": "workspace",
+      "width": 390,
+      "n": 5,
+      "sku": "64216-K2E-J10",
+      "name": "左前固定座護蓋",
+      "page": 3,
+      "pdf": "manuals/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5.pdf#page=3",
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/003.webp",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "stage": "reader",
+      "width": 390,
+      "n": 5,
+      "page": 3,
+      "zoom": 1.25,
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/003.webp"
+    },
+    {
+      "stage": "pending",
+      "width": 390,
+      "g": "F-23",
+      "n": 20,
+      "page": 0,
+      "disabled": true
+    },
+    {
+      "stage": "pending",
+      "width": 390,
+      "g": "F-48",
+      "n": 3,
+      "page": 0,
+      "disabled": true
+    },
+    {
+      "stage": "workspace",
+      "width": 1366,
+      "n": 3,
+      "sku": "64214-K2E-J10",
+      "name": "前支架下護蓋",
+      "page": 1,
+      "pdf": "manuals/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5.pdf#page=1",
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/001.webp",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "stage": "reader",
+      "width": 1366,
+      "n": 3,
+      "page": 1,
+      "zoom": 1.25,
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/001.webp"
+    },
+    {
+      "stage": "workspace",
+      "width": 1366,
+      "n": 4,
+      "sku": "64215-K2E-J10",
+      "name": "右前固定座護蓋",
+      "page": 2,
+      "pdf": "manuals/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5.pdf#page=2",
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/002.webp",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "stage": "reader",
+      "width": 1366,
+      "n": 4,
+      "page": 2,
+      "zoom": 1.25,
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/002.webp"
+    },
+    {
+      "stage": "workspace",
+      "width": 1366,
+      "n": 4,
+      "sku": "64215-K2E-J10",
+      "name": "右前固定座護蓋",
+      "page": 3,
+      "pdf": "manuals/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5.pdf#page=3",
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/003.webp",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "stage": "reader",
+      "width": 1366,
+      "n": 4,
+      "page": 3,
+      "zoom": 1.25,
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/003.webp"
+    },
+    {
+      "stage": "workspace",
+      "width": 1366,
+      "n": 5,
+      "sku": "64216-K2E-J10",
+      "name": "左前固定座護蓋",
+      "page": 2,
+      "pdf": "manuals/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5.pdf#page=2",
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/002.webp",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "stage": "reader",
+      "width": 1366,
+      "n": 5,
+      "page": 2,
+      "zoom": 1.25,
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/002.webp"
+    },
+    {
+      "stage": "workspace",
+      "width": 1366,
+      "n": 5,
+      "sku": "64216-K2E-J10",
+      "name": "左前固定座護蓋",
+      "page": 3,
+      "pdf": "manuals/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5.pdf#page=3",
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/003.webp",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "stage": "reader",
+      "width": 1366,
+      "n": 5,
+      "page": 3,
+      "zoom": 1.25,
+      "image": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/003.webp"
+    },
+    {
+      "stage": "pending",
+      "width": 1366,
+      "g": "F-23",
+      "n": 20,
+      "page": 0,
+      "disabled": true
+    },
+    {
+      "stage": "pending",
+      "width": 1366,
+      "g": "F-48",
+      "n": 3,
+      "page": 0,
+      "disabled": true
+    }
+  ],
+  "http": [
+    {
+      "path": "manuals/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5.pdf",
+      "bytes": 1033768,
+      "sha256": "a86ad50aa9f54ccea27dcecc80b72cef44f77d2f881ec0afae2701e05c5b005c"
+    },
+    {
+      "path": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/001.webp",
+      "bytes": 156122,
+      "sha256": "8f95ce173647eeda0b6aaaa60aa55b1356cdc66aa4bcaaf02ae6cb68e6d4035f"
+    },
+    {
+      "path": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/002.webp",
+      "bytes": 179718,
+      "sha256": "a7bb3bd306ff8c0db19c6aee461d78aef229608bd422437fe9e6ce32db01a193"
+    },
+    {
+      "path": "assets/source-evidence/fleet-shared/ja65-front-stay-covers.a86ad50aa9f5/003.webp",
+      "bytes": 162990,
+      "sha256": "a78caea440f6d304749f6aa2844a71b61b0ee3c7dd61755c97438ce5568de097"
+    }
+  ],
+  "visual": "Original source and three composed PDF pages individually compared; source operation arrows retained; not catalog artwork",
+  "rejectedDraft": "First crop had cut label/callout and mask crossed outer contour; rejected before publication. Corrected native PDF typography preserves outer contour and all callouts.",
+  "browserNamedSave": "UNVERIFIED existing browser cancellation; full HTTP file acquisition verified",
+  "remaining": [
+    {
+      "g": "F-23",
+      "n": 20,
+      "sku": "77244-K2E-T00"
+    },
+    {
+      "g": "F-48",
+      "n": 3,
+      "sku": "83504-K2E-T00"
+    }
+  ],
+  "torque": "No changes to indexed torque"
+}
