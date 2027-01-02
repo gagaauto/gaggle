@@ -250,10 +250,50 @@
         73
       ],
       "finding": "Body panel map and seat hinge procedure show no specific seatcatch cover removal action. Do not claim absence throughout manual or use hinge figure as cover procedure."
+    },
+    "newActualLatchEvidence": {
+      "listing": "https://www.ebay.com/itm/206799434054",
+      "part": "77220-K2E-T00",
+      "sources": [
+        {
+          "path": "cover-ja65-seatcatch-art\\ebay-latch-1.webp",
+          "url": "https://i.ebayimg.com/images/g/teEAAeSwh8ZrNFL8/s-l1600.webp",
+          "sha256": "5a9f92bd3a77615fce7c9ec902882ef8b48193ee0cf103c2c4907786df01b4e9"
+        },
+        {
+          "path": "cover-ja65-seatcatch-art\\ebay-latch-2.webp",
+          "url": "https://i.ebayimg.com/images/g/s7sAAeSwshJrNFL9/s-l1600.webp",
+          "sha256": "b6e352d2c5705a335b9ac00dd7512c650b71cd78203b8bec511272eabb54f41e"
+        },
+        {
+          "path": "cover-ja65-seatcatch-art\\ebay-latch-3.webp",
+          "url": "https://i.ebayimg.com/images/g/XwYAAeSwWYRrNFL-/s-l1600.webp",
+          "sha256": "d861788d4121a04c49b9256aebae347f46a50f64ab8213cab29d5df613dddf37"
+        },
+        {
+          "path": "cover-ja65-seatcatch-art\\ebay-latch-4.webp",
+          "url": "https://i.ebayimg.com/images/g/YcoAAeSw40drNFL-/s-l1600.webp",
+          "sha256": "bc46ae2a1fa55aa1a5bd7dfa377804fedef8b25a66759663eab4314cf09d9d96"
+        }
+      ],
+      "observed": "Actual metal latch has two rivet heads, a narrow lock slot, long extension spring and molded cable-end fitting. Prior v1 wrongly depicted broad plate, wrong spring and cable joint. Actual cover is absent from these photos; cover installed mating/access still unverified. Do not publish these isolated identification views as full cap procedure."
+    },
+    "imageToolLatest": {
+      "status": "NO OUTPUT usage_limit_reached HTTP429",
+      "rule": "No equivalent retries or provider bypass. Prefer original/shared/actual imagery per latest user instruction."
+    },
+    "additionalWorkshopPages": {
+      "JA65": [
+        1,
+        3,
+        41,
+        46
+      ],
+      "observed": "Original manual identification and fuel/engine contents inspected. Page46 fuel tank removal figure does not explicitly demonstrate seatcatch-cover removal. Retain current uncertainty; do not claim whole manual lacks procedure."
     }
   },
   "fleetStatus": "INCOMPLETE; goal remains active. Initial discovered art subset only; no fleet or vehicle completion claim.",
-  "updatedUTC": "2027-01-02T05:28:48.300477+00:00",
+  "updatedUTC": "2027-01-02T11:14:07.663701+00:00",
   "additionalVisualComparison": {
     "airStay": {
       "generated": [
@@ -310,5 +350,48 @@
     "loadedExistingProcedureEntries": 14,
     "pendingCoverEntries": 2,
     "scope": "Actual dropdown selections and service clicks on production; binding inventory only, not new semantic or visual acceptance."
-  }
+  },
+  "catalogProcedureLeakJa55": {
+    "model": "ja55",
+    "group": "F-23",
+    "parts": [
+      {
+        "n": 19,
+        "sku": "90302-KWW-A00",
+        "name": "彈簧螺帽 4 mm"
+      },
+      {
+        "n": 20,
+        "sku": "93903-24310",
+        "name": "自攻螺絲 4×12"
+      }
+    ],
+    "rejectedPDF": "manuals/fleet-shared/ja55-seat-catch-cover-screws.16517f587cba.pdf",
+    "sha256": "16517f587cba37475b41bdd8cab892bad088eaa6a130f45a7804f490031fdc70",
+    "reason": "Confirmed catalog explosion exposed in maintenance view through two adjacent fastener entries.",
+    "fix": "Exact model/group/number/SKU guards and removal of catalog-only procedureDocument. Preserve index names, diagrams, quantities and torque.",
+    "status": "PASS containment only; actual cover repair remains incomplete",
+    "productionReport": "docs/qa/ja55-catalog-procedure-leak.json",
+    "pagesCommit": "b154540723e6bb7493aac9498a1ef0ea98bcdd0d"
+  },
+  "sourcePriority": {
+    "authority": "Latest direct user instruction: 自行繪製是優先度最低的",
+    "order": [
+      "Applicable original workshop procedure",
+      "Existing qualified shared procedure for verified same or compatible actual object",
+      "Actual installation photographs and clean video frames from YouTube or social/community sources",
+      "Drawing only as final option after source search and compatibility checks"
+    ],
+    "invariants": [
+      "No catalog explosion as maintenance art",
+      "No unknown construction or action inferred",
+      "Same SKU alone does not validate entire surroundings",
+      "No claim all sources exhausted from limited queries"
+    ]
+  },
+  "nextSourceChecks": [
+    "JA55 F23#17 cover currently points to80/73, requires exact installed procedure review rather than credit from seat/side-cover pages.",
+    "Compare JA55/JA65 toolbox exact lid83504-K2E-T00 and hinge83506-K2E-T00. Existing source owner opening/closing and whole-box workshop removal do not prove hinge-pin withdrawal.",
+    "YouTube actual site searches observed; do not treat general box contents, knob modification, wheel oil-seal short or aftermarket luggage box as stock lid replacement."
+  ]
 }

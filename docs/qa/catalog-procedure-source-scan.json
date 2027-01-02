@@ -1,0 +1,275 @@
+{
+  "base": "b154540723e6bb7493aac9498a1ef0ea98bcdd0d",
+  "scope": "29-edition previously observed public navigation baseline, resolved through current runtime config. Metadata scan only; neither full current public denominator nor visual acceptance. Runtime overrides must be checked.",
+  "scanned": [
+    {
+      "vehicle": "honda-ct125",
+      "model": "ja55",
+      "edition": "",
+      "catalog": "assets/catalogs/release/ja55.bab15987eda8.js"
+    },
+    {
+      "vehicle": "honda-ct125",
+      "model": "ja65",
+      "edition": "",
+      "catalog": "assets/catalogs/release/ja65.9f2ad6477bb5.js"
+    },
+    {
+      "vehicle": "honda-c125",
+      "model": "ja48",
+      "edition": "",
+      "catalog": "assets/catalogs/release/ja48.c7d31f0fbb5e.js"
+    },
+    {
+      "vehicle": "honda-c125",
+      "model": "ja58",
+      "edition": "",
+      "catalog": "assets/catalogs/release/ja58.710cf3f3f5e7.js"
+    },
+    {
+      "vehicle": "honda-supercub110",
+      "model": "ja44",
+      "edition": "j",
+      "catalog": "assets/catalogs/release/ja44-j.fd16e087ae59.js"
+    },
+    {
+      "vehicle": "honda-supercub110",
+      "model": "ja44",
+      "edition": "k",
+      "catalog": "assets/catalogs/release/ja44-k.fbb95249bb0d.js"
+    },
+    {
+      "vehicle": "honda-supercub110",
+      "model": "ja44",
+      "edition": "l",
+      "catalog": "assets/catalogs/release/ja44-l.418351d9c094.js"
+    },
+    {
+      "vehicle": "honda-supercub110",
+      "model": "ja59",
+      "edition": "n",
+      "catalog": "assets/catalogs/release/ja59-n.fc81dc42b68f.js"
+    },
+    {
+      "vehicle": "honda-supercub110",
+      "model": "ja59",
+      "edition": "s",
+      "catalog": "assets/catalogs/release/ja59-s.05127509dc2f.js"
+    },
+    {
+      "vehicle": "honda-supercub110",
+      "model": "ja59",
+      "edition": "3j",
+      "catalog": "assets/catalogs/ja59-120-draft/catalog.f725896ecdb6.js"
+    },
+    {
+      "vehicle": "honda-monkey125",
+      "model": "jb02",
+      "edition": "",
+      "catalog": "assets/catalogs/release/jb02.dad35dd981b7.js"
+    },
+    {
+      "vehicle": "honda-monkey125",
+      "model": "jb03",
+      "edition": "",
+      "catalog": "assets/catalogs/release/jb03.e2859a81eb6f.js"
+    },
+    {
+      "vehicle": "honda-monkey125",
+      "model": "jb05",
+      "edition": "",
+      "catalog": "assets/catalogs/release/jb05.fcefff97ffcf.js"
+    },
+    {
+      "vehicle": "honda-msx",
+      "model": "jc61",
+      "edition": "d",
+      "catalog": "assets/catalogs/release/jc61-d.f7634ceda669.js"
+    },
+    {
+      "vehicle": "honda-msx",
+      "model": "jc61",
+      "edition": "e",
+      "catalog": "assets/catalogs/release/jc61-e.d5135be93697.js"
+    },
+    {
+      "vehicle": "honda-msx",
+      "model": "jc61",
+      "edition": "f",
+      "catalog": "assets/catalogs/release/jc61-f.4c6059ef1492.js"
+    },
+    {
+      "vehicle": "honda-msx",
+      "model": "jc75",
+      "edition": "h",
+      "catalog": "assets/catalogs/release/jc75-h.447d178c3c5c.js"
+    },
+    {
+      "vehicle": "honda-msx",
+      "model": "jc75",
+      "edition": "j",
+      "catalog": "assets/catalogs/release/jc75-j.f0bddfe2e7f8.js"
+    },
+    {
+      "vehicle": "honda-msx",
+      "model": "jc75",
+      "edition": "l",
+      "catalog": "assets/catalogs/release/jc75-l.ca870329ad83.js"
+    },
+    {
+      "vehicle": "honda-msx",
+      "model": "jc92",
+      "edition": "",
+      "catalog": "assets/catalogs/release/jc92.acb2ac85d4eb.js"
+    },
+    {
+      "vehicle": "honda-dax125",
+      "model": "jb04",
+      "edition": "",
+      "catalog": "assets/catalogs/release/jb04-p.f3cbbeff702c.js"
+    },
+    {
+      "vehicle": "honda-crosscub110",
+      "model": "ja45",
+      "edition": "j",
+      "catalog": "assets/catalogs/release/ja45-j.ed7c1ae35db2.js"
+    },
+    {
+      "vehicle": "honda-crosscub110",
+      "model": "ja45",
+      "edition": "l",
+      "catalog": "assets/catalogs/release/ja45-l.6b40df74b210.js"
+    },
+    {
+      "vehicle": "honda-crosscub110",
+      "model": "ja45",
+      "edition": "m",
+      "catalog": "assets/catalogs/release/ja45-m.8b4e5f8c8328.js"
+    },
+    {
+      "vehicle": "honda-crosscub110",
+      "model": "ja60",
+      "edition": "n-0",
+      "catalog": "assets/catalogs/release/ja60-n-0.dbd2f9561ab4.js"
+    },
+    {
+      "vehicle": "honda-crosscub110",
+      "model": "ja60",
+      "edition": "n-1",
+      "catalog": "assets/catalogs/release/ja60-n-1.074b4aff74b9.js"
+    },
+    {
+      "vehicle": "honda-supercub110pro",
+      "model": "ja42",
+      "edition": "j",
+      "catalog": "assets/catalogs/release/ja42-j.c87eb0310bc1.js"
+    },
+    {
+      "vehicle": "honda-supercub110pro",
+      "model": "ja42",
+      "edition": "l",
+      "catalog": "assets/catalogs/release/ja42-l.fb40cb27032b.js"
+    },
+    {
+      "vehicle": "honda-supercub110pro",
+      "model": "ja61",
+      "edition": "n",
+      "catalog": "assets/catalogs/release/ja61-n.dfc055c24c30.js"
+    }
+  ],
+  "findings": [
+    {
+      "vehicle": "honda-ct125",
+      "model": "ja55",
+      "edition": "",
+      "group": "F-23",
+      "n": 19,
+      "sku": "90302-KWW-A00",
+      "name": "彈簧螺帽 4 mm",
+      "document": {
+        "path": "manuals/fleet-shared/ja55-seat-catch-cover-screws.16517f587cba.pdf",
+        "imageDir": "assets/source-evidence/fleet-shared/ja55-seat-catch-cover-screws.16517f587cba",
+        "pages": 1,
+        "title": "座墊扣外蓋兩支固定螺絲",
+        "pageLabels": {
+          "1": "座墊扣外蓋兩支固定螺絲"
+        },
+        "external": false,
+        "referenceOnly": true,
+        "sourceSha256": "16517f587cba37475b41bdd8cab892bad088eaa6a130f45a7804f490031fdc70",
+        "sourceUrl": "https://2rom-prd-data.hondamotopub.com/pc/HMJ/CT125%E3%83%BB%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%AB%E3%83%96/2020/11K2EL01_motopub.pdf"
+      },
+      "status": "STATIC CANDIDATE ONLY; runtime overrides and content need inspection"
+    },
+    {
+      "vehicle": "honda-ct125",
+      "model": "ja55",
+      "edition": "",
+      "group": "F-23",
+      "n": 20,
+      "sku": "93903-24310",
+      "name": "自攻螺絲 4×12",
+      "document": {
+        "path": "manuals/fleet-shared/ja55-seat-catch-cover-screws.16517f587cba.pdf",
+        "imageDir": "assets/source-evidence/fleet-shared/ja55-seat-catch-cover-screws.16517f587cba",
+        "pages": 1,
+        "title": "座墊扣外蓋兩支固定螺絲",
+        "pageLabels": {
+          "1": "座墊扣外蓋兩支固定螺絲"
+        },
+        "external": false,
+        "referenceOnly": true,
+        "sourceSha256": "16517f587cba37475b41bdd8cab892bad088eaa6a130f45a7804f490031fdc70",
+        "sourceUrl": "https://2rom-prd-data.hondamotopub.com/pc/HMJ/CT125%E3%83%BB%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%AB%E3%83%96/2020/11K2EL01_motopub.pdf"
+      },
+      "status": "STATIC CANDIDATE ONLY; runtime overrides and content need inspection"
+    },
+    {
+      "vehicle": "honda-ct125",
+      "model": "ja65",
+      "edition": "",
+      "group": "F-23",
+      "n": 22,
+      "sku": "90302-KWW-A00",
+      "name": "彈簧螺帽 4 mm",
+      "document": {
+        "path": "manuals/fleet-shared/ja65-seat-catch-cover-screws.f7586ee0de95.pdf",
+        "imageDir": "assets/source-evidence/fleet-shared/ja65-seat-catch-cover-screws.f7586ee0de95",
+        "pages": 1,
+        "title": "座墊扣外蓋兩支固定螺絲",
+        "pageLabels": {
+          "1": "座墊扣外蓋兩支固定螺絲"
+        },
+        "external": false,
+        "referenceOnly": true,
+        "sourceSha256": "f7586ee0de95ed51c907ab6190399fb9bc97cc728c62b2bba159816613071499",
+        "sourceUrl": "https://2rom-prd-data.hondamotopub.com/pc/HMJ/CT125/2025/11K2EP02_motopub.pdf"
+      },
+      "status": "STATIC CANDIDATE ONLY; runtime overrides and content need inspection"
+    },
+    {
+      "vehicle": "honda-ct125",
+      "model": "ja65",
+      "edition": "",
+      "group": "F-23",
+      "n": 24,
+      "sku": "93903-24310",
+      "name": "自攻螺絲 4×12",
+      "document": {
+        "path": "manuals/fleet-shared/ja65-seat-catch-cover-screws.f7586ee0de95.pdf",
+        "imageDir": "assets/source-evidence/fleet-shared/ja65-seat-catch-cover-screws.f7586ee0de95",
+        "pages": 1,
+        "title": "座墊扣外蓋兩支固定螺絲",
+        "pageLabels": {
+          "1": "座墊扣外蓋兩支固定螺絲"
+        },
+        "external": false,
+        "referenceOnly": true,
+        "sourceSha256": "f7586ee0de95ed51c907ab6190399fb9bc97cc728c62b2bba159816613071499",
+        "sourceUrl": "https://2rom-prd-data.hondamotopub.com/pc/HMJ/CT125/2025/11K2EP02_motopub.pdf"
+      },
+      "status": "STATIC CANDIDATE ONLY; runtime overrides and content need inspection"
+    }
+  ],
+  "updatedUTC": "2027-01-02T11:14:07.176462+00:00"
+}

@@ -453,5 +453,193 @@
       }
     ]
   },
-  "excludedAttempt": "First preview JA55 boot error resolve is not a function. Stack diagnostic added to local preview only; subsequent fresh server preview2 passed. Root cause not established; production boot must be tested."
+  "excludedAttempt": "First preview JA55 boot error resolve is not a function. Stack diagnostic added to local preview only; subsequent fresh server preview2 passed. Root cause not established; production boot must be tested.",
+  "production": {
+    "status": "PASS exact listed checks only; no replacement procedure completion claim",
+    "pagesCommit": "b154540723e6bb7493aac9498a1ef0ea98bcdd0d",
+    "deploymentRun": 53254835349,
+    "deployment": "completed success",
+    "events": [
+      {
+        "stage": "guard",
+        "width": 360,
+        "g": "F-23",
+        "n": 19,
+        "sku": "90302-KWW-A00",
+        "name": "彈簧螺帽 4 mm",
+        "page": 0,
+        "src": "",
+        "disabled": true,
+        "customDoc": null,
+        "qty": "1",
+        "torque": null,
+        "torqueStatus": "not-applicable"
+      },
+      {
+        "stage": "parts",
+        "width": 360,
+        "g": "F-23",
+        "n": 19,
+        "name": "彈簧螺帽 4 mm",
+        "src": "assets/pages/068.webp",
+        "indexName": null,
+        "imageWidth": 1516
+      },
+      {
+        "stage": "guard",
+        "width": 360,
+        "g": "F-23",
+        "n": 20,
+        "sku": "93903-24310",
+        "name": "自攻螺絲 4×12",
+        "page": 0,
+        "src": "",
+        "disabled": true,
+        "customDoc": null,
+        "qty": "2",
+        "torque": null,
+        "torqueStatus": "procedure"
+      },
+      {
+        "stage": "parts",
+        "width": 360,
+        "g": "F-23",
+        "n": 20,
+        "name": "自攻螺絲 4×12",
+        "src": "assets/pages/068.webp",
+        "indexName": null,
+        "imageWidth": 1516
+      },
+      {
+        "stage": "regression",
+        "width": 360,
+        "n": 2,
+        "name": "下護蓋總成",
+        "doc": "manuals/fleet-shared/ja55-under-cover.76b6763537d3.pdf",
+        "imageWidth": 1000
+      },
+      {
+        "stage": "guard",
+        "width": 390,
+        "g": "F-23",
+        "n": 19,
+        "sku": "90302-KWW-A00",
+        "name": "彈簧螺帽 4 mm",
+        "page": 0,
+        "src": "",
+        "disabled": true,
+        "customDoc": null,
+        "qty": "1",
+        "torque": null,
+        "torqueStatus": "not-applicable"
+      },
+      {
+        "stage": "parts",
+        "width": 390,
+        "g": "F-23",
+        "n": 19,
+        "name": "彈簧螺帽 4 mm",
+        "src": "assets/pages/068.webp",
+        "indexName": null,
+        "imageWidth": 1516
+      },
+      {
+        "stage": "guard",
+        "width": 390,
+        "g": "F-23",
+        "n": 20,
+        "sku": "93903-24310",
+        "name": "自攻螺絲 4×12",
+        "page": 0,
+        "src": "",
+        "disabled": true,
+        "customDoc": null,
+        "qty": "2",
+        "torque": null,
+        "torqueStatus": "procedure"
+      },
+      {
+        "stage": "parts",
+        "width": 390,
+        "g": "F-23",
+        "n": 20,
+        "name": "自攻螺絲 4×12",
+        "src": "assets/pages/068.webp",
+        "indexName": null,
+        "imageWidth": 1516
+      },
+      {
+        "stage": "regression",
+        "width": 390,
+        "n": 2,
+        "name": "下護蓋總成",
+        "doc": "manuals/fleet-shared/ja55-under-cover.76b6763537d3.pdf",
+        "imageWidth": 1000
+      },
+      {
+        "stage": "guard",
+        "width": 1366,
+        "g": "F-23",
+        "n": 19,
+        "sku": "90302-KWW-A00",
+        "name": "彈簧螺帽 4 mm",
+        "page": 0,
+        "src": "",
+        "disabled": true,
+        "customDoc": null,
+        "qty": "1",
+        "torque": null,
+        "torqueStatus": "not-applicable"
+      },
+      {
+        "stage": "parts",
+        "width": 1366,
+        "g": "F-23",
+        "n": 19,
+        "name": "彈簧螺帽 4 mm",
+        "src": "assets/pages/068.webp",
+        "indexName": null,
+        "imageWidth": 1516
+      },
+      {
+        "stage": "guard",
+        "width": 1366,
+        "g": "F-23",
+        "n": 20,
+        "sku": "93903-24310",
+        "name": "自攻螺絲 4×12",
+        "page": 0,
+        "src": "",
+        "disabled": true,
+        "customDoc": null,
+        "qty": "2",
+        "torque": null,
+        "torqueStatus": "procedure"
+      },
+      {
+        "stage": "parts",
+        "width": 1366,
+        "g": "F-23",
+        "n": 20,
+        "name": "自攻螺絲 4×12",
+        "src": "assets/pages/068.webp",
+        "indexName": null,
+        "imageWidth": 1516
+      },
+      {
+        "stage": "regression",
+        "width": 1366,
+        "n": 2,
+        "name": "下護蓋總成",
+        "doc": "manuals/fleet-shared/ja55-under-cover.76b6763537d3.pdf",
+        "imageWidth": 1000
+      }
+    ],
+    "visualReview": [
+      "production-360-pending.png",
+      "production-1366-pending.png"
+    ],
+    "qaLogSHA256": "cb405d9a21890398c37d06344aad1f7d9d24ece0a81764f3caaef497a51d23ae",
+    "browserNamedSave": "UNVERIFIED; no new PDF released"
+  }
 }
