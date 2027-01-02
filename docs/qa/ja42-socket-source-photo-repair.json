@@ -1,0 +1,73 @@
+{
+  "status": "PASS listed checks only",
+  "scope": "JA42 J/L F-2 #10 rubber socket joint only",
+  "runtimeCases": 12,
+  "readerCases": 12,
+  "widths": [
+    360,
+    390,
+    1366
+  ],
+  "http": [
+    {
+      "path": "manuals/fleet-shared/ja42-meter-socket-source-photo.9ff2e4ea1ef7.pdf",
+      "bytes": 321195,
+      "sha256": "9ff2e4ea1ef7e039f486f9bb20d7bee9a703bd7dc0cba6a0d774c01d81fee42f"
+    },
+    {
+      "path": "assets/source-evidence/fleet-shared/ja42-meter-socket-source-photo.9ff2e4ea1ef7/001.webp",
+      "bytes": 185828,
+      "sha256": "4e8b85a8bbbab5698f1a06f8fc3cff8acd04f87d59cc6e26d0e48b518df45b13"
+    },
+    {
+      "path": "assets/source-evidence/fleet-shared/ja42-meter-socket-source-photo.9ff2e4ea1ef7/002.webp",
+      "bytes": 202440,
+      "sha256": "463314678d490959ca4e92f4d0a97646fbf2e0b10b2d253a43773339d3b2655d"
+    }
+  ],
+  "visual": "Both composed pages use actual ku6 disassembly photograph. Detached socket and seated rubber joint checked; no generated ribs or openings. Close crop excessive pixelation rejected before final wider contextual photo.",
+  "sources": [
+    {
+      "url": "https://kuuta5656.blog.fc2.com/blog-entry-1706.html",
+      "scope": "Local case joint and actual removal photographs only; own wiring record required"
+    }
+  ],
+  "photos": [
+    {
+      "crop": [
+        505,
+        150,
+        1000,
+        405
+      ],
+      "caption": "實拆照片：退出後的燈座與接合孔",
+      "steps": [
+        "關閉電門並斷開電瓶負極。依儀表外殼工序露出背面，托穩儀表，避免重量拉扯線束。",
+        "先拍下本車每個燈座與孔位，逐顆標記。握住橡膠燈座本體，沿孔軸退出；勿抓電線拉出，也不要撬孔緣。",
+        "僅處理燈座與殼體接合時，不拆燃油表端子，不扳動指針。檢查橡膠唇緣有無裂痕、硬化或變形。"
+      ]
+    },
+    {
+      "crop": [
+        220,
+        0,
+        695,
+        395
+      ],
+      "caption": "實裝接合位置：燈座與殼體孔緣",
+      "steps": [
+        "依本車拆前記錄逐顆對回原孔。托住下部殼體總成，握住橡膠燈座本體，對正孔軸壓回。",
+        "沿橡膠唇緣檢查整圈貼合，不能有翻邊或夾線。線束按原路收回，保持原有餘量；不要依其他車的線色換孔。",
+        "外殼與拉索依原工序復位，接回電瓶負極，開電門逐項確認照明與指示燈。左右轉動把手，確認線束不拉緊。"
+      ]
+    }
+  ],
+  "rejected": [
+    "Old generated socket/case geometry",
+    "Over-enlarged photo crop"
+  ],
+  "browserNamedSave": "UNVERIFIED; full HTTP bytes verified separately",
+  "torque": "No changes",
+  "remaining": "Fleet inspection ongoing; no fleet completion claim; toolbox v1-v4 rejected and unpublished",
+  "previewNotes": "Initial click covered by sticky header; scroll to visible button before clicking. Static preview top-level dependencies preloaded from pinned production commit after missing configuration; failed runs excluded."
+}
