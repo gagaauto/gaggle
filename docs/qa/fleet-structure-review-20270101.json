@@ -1,0 +1,235 @@
+{
+  "scope": "Initial discovered subset only; not entire fleet denominator",
+  "assets": [
+    {
+      "sourceManifest": "stock75-release/sources.json",
+      "key": "peg",
+      "metadata": {
+        "asset": "imagegen/exec-cc6e615e-19ba-4e18-8858-7b3d07952749.png",
+        "reference": "https://letsgrom.blog.fc2.com/blog-entry-127.html",
+        "original": "6dbda88a7ae984dfba99658f4a71f66952b8c5b48fd429aea394756a5bd9285b",
+        "model": "jc75",
+        "source": "Workshop illustration, Honda JC61 7-7/7-8, JC75 E-2 and F-25 stock joints checked by edition",
+        "part": 11,
+        "group": "E-2",
+        "sha256": "b5c0cac8eb9ed730f8de916e8306a14023d2503300711e203e230acc23eb9a06"
+      },
+      "status": "UNVERIFIED construction check pending; not presumed wrong solely due to generation"
+    },
+    {
+      "sourceManifest": "stock75-release/sources.json",
+      "key": "mount",
+      "metadata": {
+        "asset": "imagegen/exec-146b57aa-990d-41dc-afab-a7f37c5c1611.png",
+        "reference": "https://letsgrom.blog.fc2.com/blog-entry-126.html",
+        "original": "d37b77e1084efb465e4af6d6dcbb03bb487586a21f99dfc5906af1c609ecb931",
+        "model": "jc75",
+        "source": "Workshop illustration, Honda JC61 7-7/7-8, JC75 E-2 and F-25 stock joints checked by edition",
+        "part": 11,
+        "group": "E-2",
+        "sha256": "2b946266b6d163aad512441a43a9c3a09af8ad04f4e0117c0f971b65ac595fc7"
+      },
+      "status": "UNVERIFIED construction check pending; not presumed wrong solely due to generation"
+    },
+    {
+      "sourceManifest": "duct75-release/sources.json",
+      "key": "ductout",
+      "metadata": {
+        "asset": "imagegen/exec-3de6f458-18b9-4611-8d7d-24bd3a4de11f.png",
+        "reference": "https://k-oshiro.com/2020/11/28/takegawa-airduct/",
+        "original": [
+          "1d5ae994f620ffdf56e89d5add4b9b7c618aa88c62f0eed3be1380cc3d19502c",
+          "440f8a169d95966f7974c449a2b245868b56bdf1798a67321489930464decbe6"
+        ],
+        "model": "jc75",
+        "source": "Stock small inlet, right photo in the comparison and stock original fitted position. Takegawa 03-01-0002 operation 5 removal only, no enlargement or drilling. OEM Honda GROM 11K26G03 p71 F-25 case and duct; H/J/L independently checked.",
+        "part": 18,
+        "group": "F-25",
+        "sha256": "f945db62f85765369da39d9d968144bef8d372e5e909d294cffb90630522894b"
+      },
+      "status": "UNVERIFIED construction check pending; not presumed wrong solely due to generation"
+    },
+    {
+      "sourceManifest": "duct75-release/sources.json",
+      "key": "ductin",
+      "metadata": {
+        "asset": "imagegen/exec-436b6ff8-1568-42ce-a626-9a8d9a96d0fd.png",
+        "reference": "https://k-oshiro.com/2020/11/28/takegawa-airduct/",
+        "original": [
+          "1d5ae994f620ffdf56e89d5add4b9b7c618aa88c62f0eed3be1380cc3d19502c",
+          "440f8a169d95966f7974c449a2b245868b56bdf1798a67321489930464decbe6"
+        ],
+        "model": "jc75",
+        "source": "Stock small inlet, right photo in the comparison and stock original fitted position. Takegawa 03-01-0002 operation 5 removal only, no enlargement or drilling. OEM Honda GROM 11K26G03 p71 F-25 case and duct; H/J/L independently checked.",
+        "part": 18,
+        "group": "F-25",
+        "sha256": "5b201e9ce026b21f5d07647b01aca5a7016e8714bf21f8d721a7a0bd69791359"
+      },
+      "status": "UNVERIFIED construction check pending; not presumed wrong solely due to generation"
+    },
+    {
+      "sourceManifest": "pro42-shell-release/sources.json",
+      "key": "projoblift",
+      "metadata": {
+        "asset": "imagegen/exec-c4119b87-7f18-4ffc-8457-fb6bd3f96479.png",
+        "model": "ja42",
+        "group": "F-2",
+        "part": 9,
+        "source": "JA42 J/L joint action illustration",
+        "references": {
+          "action42/ku7.jpg": "5846cfad7a789bf64653fffa0b604af66339e44e25c307e2a125e16f8c464e32",
+          "stock75/cub4.jpg": "356bc80dbc3522aced44a4063160c17e8957c2575c0b70d483de4cad11cc59b4"
+        },
+        "sha256": "d9291827dabe45a823abf9b56418dead3bfc877bdaafec66f14b4fbdefe892f1"
+      },
+      "status": "FAIL original geometry; replaced by actual joint photographs; production verified"
+    },
+    {
+      "sourceManifest": "pro42-shell-release/sources.json",
+      "key": "projobside",
+      "metadata": {
+        "asset": "imagegen/exec-f2cc0c78-06c8-4437-84a9-52222a9e2417.png",
+        "model": "ja42",
+        "group": "F-2",
+        "part": 9,
+        "source": "JA42 J/L joint action illustration",
+        "references": {
+          "action42/ku8.jpg": "5ff15401872ad735c7c429ae92400802a1705054ba91796641389ba156717db8",
+          "action42/m421.jpg": "c71ba700a4270c015f9d42529a33a92fc4f40b0766bc9cbdda0a611be8013994"
+        },
+        "sha256": "9469ccda3cbf6d7747d8fe76552db90e622b5482f043fbd8d982b87eb62750dc"
+      },
+      "status": "FAIL original geometry; replaced by actual joint photographs; production verified"
+    },
+    {
+      "sourceManifest": "pro42-shell-release/sources.json",
+      "key": "projobclip",
+      "metadata": {
+        "asset": "imagegen/exec-6b5471c1-ae9f-4b97-8130-595679e0ae6a.png",
+        "model": "ja42",
+        "group": "F-2",
+        "part": 9,
+        "source": "JA42 J/L joint action illustration",
+        "references": {
+          "action42/ku6.jpg": "1fd6d4b72aaef133a8cb81664fa2d491fa94c3dc60dfa098c6d15447818b34e4",
+          "stock75/cub4.jpg": "356bc80dbc3522aced44a4063160c17e8957c2575c0b70d483de4cad11cc59b4"
+        },
+        "sha256": "86b3974cf4c8f79c0a9e5b75999323f6b4a670596d0b94dfd79086bd75ebfc17"
+      },
+      "status": "FAIL original geometry; replaced by actual joint photographs; production verified"
+    },
+    {
+      "sourceManifest": "pro42-shell-release/sources.json",
+      "key": "projobdrive",
+      "metadata": {
+        "asset": "imagegen/exec-32d9e423-be2a-49d5-8cf9-7b368251fef8.png",
+        "model": "ja42",
+        "group": "F-2",
+        "part": 9,
+        "source": "JA42 J/L joint action illustration",
+        "references": {
+          "action42/ku7.jpg": "5846cfad7a789bf64653fffa0b604af66339e44e25c307e2a125e16f8c464e32",
+          "stock75/ccback.jpg": "d642ee6e55d95ef16eb864940d4d507d39b8120ac22412e635c69c41fc9baeb3"
+        },
+        "sha256": "35629e4bcf7b9806f1b2883f5094cfa77594670417904ce5bb41086bca0e873b"
+      },
+      "status": "FAIL original geometry; replaced by actual joint photographs; production verified"
+    },
+    {
+      "sourceManifest": "pro42-shell-release/sources.json",
+      "key": "projobseat",
+      "metadata": {
+        "asset": "imagegen/exec-da365dd5-2112-436d-8717-1a880f84f493.png",
+        "model": "ja42",
+        "group": "F-2",
+        "part": 9,
+        "source": "JA42 J/L joint action illustration",
+        "references": {
+          "action42/ku7.jpg": "5846cfad7a789bf64653fffa0b604af66339e44e25c307e2a125e16f8c464e32",
+          "stock75/cub4.jpg": "356bc80dbc3522aced44a4063160c17e8957c2575c0b70d483de4cad11cc59b4"
+        },
+        "sha256": "193665c19a0ba982a32ec5864835128d01583957a6f4dddf6b9e4090e11841b7"
+      },
+      "status": "FAIL original geometry; replaced by actual joint photographs; production verified"
+    }
+  ],
+  "legacy": [
+    "entry41/sock1.webp",
+    "entry41/sock2.webp"
+  ],
+  "legacyStatus": "Both old sketch pages removed from current JA42 F2#9 and independent F2#10 joint document. Old3-page guide has no JA42F2 component route in observed runtime; not used as completion evidence.",
+  "toolbox": {
+    "status": "All v1-v4 rejected; never released",
+    "defects": [
+      "Incorrect body profile",
+      "Hinge and knob orientation differ from genuine part",
+      "Pin/clip action not source-proven"
+    ],
+    "actualPhotos": [
+      "cover-ja65-toolbox-art/original-physical-minimoto-7831.jpg",
+      "cover-ja65-toolbox-art/original-physical-minimoto-7831-main.jpg"
+    ],
+    "newDrafts": {
+      "v5": "FAIL pin end and arrow direction",
+      "v6": "UNVERIFIED exact hinge-end representation; not published",
+      "v7": "FAIL noncoaxial pin and duplicate near-end shaft"
+    },
+    "imageTool": "Orthographic local-joint request and one same-task plain-language clarification both moderation-blocked violence; no output and no further equivalent retry.",
+    "video": "R8uiFhbxLKw observed in authorized existing Chrome. Frames83/166/207.5/249s show original/H2C box and knob modification, not confirmed hinge-pin withdrawal. Not adopted as procedure art; no control bars published."
+  },
+  "rejectedCandidate": {
+    "pdf": "ja42-meter-case-source-photos.68bdcc16e894.pdf",
+    "reason": "e-farm RIGHT case is Thai variant; rejected and corrected to LEFT original case before publication"
+  },
+  "rule": "Every image must match actual body, holes, fastening joints and action. Catalog explosions are not procedure art. Clear rendering or successful scripts cannot establish construction correctness.",
+  "released": [
+    {
+      "model": "ja42",
+      "editions": [
+        "j",
+        "l"
+      ],
+      "group": "F-2",
+      "n": 9,
+      "pages": 8,
+      "mainRecord": "51da5585c0d9baecb0348c372aeb2b9c0cb5fcff",
+      "pagesCommit": "93013e2e3f5864ea658c79eda379cf53200c4bb1",
+      "run": 53138860269,
+      "status": "PASS listed production checks"
+    },
+    {
+      "model": "ja42",
+      "editions": [
+        "j",
+        "l"
+      ],
+      "group": "F-2",
+      "n": 10,
+      "pages": 2,
+      "mainRecord": "3225eba34344706550aa344666911fe8b997cb94",
+      "pagesCommit": "250902792d1dcbb6e458e4a7f7ffc6cd01db0a0e",
+      "run": 53249916551,
+      "status": "PASS listed production checks"
+    }
+  ],
+  "seatcatch": {
+    "sku": "77244-K2E-T00",
+    "indexName": "座墊扣外蓋",
+    "status": "UNVERIFIED pending; no drawing published",
+    "v1": "FAIL invented internal spring/latch details",
+    "v2v3": "Local fastening action candidates only; full structure and installed joint acceptance pending",
+    "actualProductListing": "Partzilla77244 photograph shows package label only, not actual cover geometry; not accepted as physical source",
+    "partsSource": {
+      "path": "cover-ja65-followup/ja65-parts-original-2023.pdf",
+      "sha256": "7ce5bf35dd355cc21be702b319f10b1e04fee7f0a4e1b4e96d4e6ed9a8c0d4e2",
+      "observedEdition": "2024.12.01 printed issue at 2023 official URL",
+      "physicalPages": [
+        73,
+        74
+      ],
+      "scope": "OEM structure and two93903-24310 screws; internal reference only, never procedure artwork"
+    }
+  },
+  "fleetStatus": "INCOMPLETE; goal remains active. Initial discovered art subset only; no fleet or vehicle completion claim.",
+  "updatedUTC": "2027-01-02T05:09:57.392041+00:00"
+}
