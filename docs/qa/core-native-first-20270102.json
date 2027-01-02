@@ -1,0 +1,7 @@
+{
+  "skill": "C:\\Users\\gh944\\.codex\\skills\\gaggle-batch-completion\\SKILL.md",
+  "beforeSHA256": "40d7924f338bfb86f8c422b6230283d0c53e93456551404e815451fd75c429de",
+  "afterSHA256": "b1116094fdf78df83c724da7405af5d6acd2ab18394a34930d55c8be6b479ffd",
+  "reference": "C:\\Users\\gh944\\.codex\\skills\\gaggle-batch-completion\\references\\native-manual-first.md",
+  "scope": "GAGGLE all models, all parts; current direct user instruction. No cross-project skill or memory registry changed."
+}

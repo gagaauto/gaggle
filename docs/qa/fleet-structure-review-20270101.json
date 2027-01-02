@@ -293,7 +293,7 @@
     }
   },
   "fleetStatus": "INCOMPLETE; goal remains active. Initial discovered art subset only; no fleet or vehicle completion claim.",
-  "updatedUTC": "2027-01-02T11:14:07.663701+00:00",
+  "updatedUTC": "2027-01-02T11:19:54.395828+00:00",
   "additionalVisualComparison": {
     "airStay": {
       "generated": [
@@ -375,7 +375,7 @@
     "pagesCommit": "b154540723e6bb7493aac9498a1ef0ea98bcdd0d"
   },
   "sourcePriority": {
-    "authority": "Latest direct user instruction: 自行繪製是優先度最低的",
+    "authority": "Latest user instructions: 用維修手冊的不就好; 所有車型都比照這邏輯放入核心; 自行繪製是優先度最低的",
     "order": [
       "Applicable original workshop procedure",
       "Existing qualified shared procedure for verified same or compatible actual object",
@@ -387,7 +387,10 @@
       "No unknown construction or action inferred",
       "Same SKU alone does not validate entire surroundings",
       "No claim all sources exhausted from limited queries"
-    ]
+    ],
+    "projectCore": "docs/project-core/native-manual-first.md",
+    "noInventedExpansion": "Use applicable original workshop procedure and qualified same-object shared content. Original assembly-only procedure remains assembly-only; do not invent independent internal disassembly or count it as a missing original procedure.",
+    "skillConflictResolution": "Updated installed GAGGLE skill current rules; removed conflicting immediate-drawing instructions and marked historical drawing-first directives superseded. Old skill preserved in local change evidence."
   },
   "nextSourceChecks": [
     "JA55 F23#17 cover currently points to80/73, requires exact installed procedure review rather than credit from seat/side-cover pages.",
