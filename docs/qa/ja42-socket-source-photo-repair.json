@@ -69,5 +69,22 @@
   "browserNamedSave": "UNVERIFIED; full HTTP bytes verified separately",
   "torque": "No changes",
   "remaining": "Fleet inspection ongoing; no fleet completion claim; toolbox v1-v4 rejected and unpublished",
-  "previewNotes": "Initial click covered by sticky header; scroll to visible button before clicking. Static preview top-level dependencies preloaded from pinned production commit after missing configuration; failed runs excluded."
+  "previewNotes": "Initial click covered by sticky header; scroll to visible button before clicking. Static preview top-level dependencies preloaded from pinned production commit after missing configuration; failed runs excluded.",
+  "production": {
+    "status": "PASS for listed content and entry checks only",
+    "pagesCommit": "250902792d1dcbb6e458e4a7f7ffc6cd01db0a0e",
+    "deploymentRun": 53249916551,
+    "deployment": "completed success",
+    "widths": [
+      360,
+      390,
+      1366
+    ],
+    "menuPageCases": 12,
+    "readerCases": 12,
+    "httpAssets": 3,
+    "pdfBytes": "exact match against preview; 2-page actual-photo socket-joint PDF parsed",
+    "browserNamedSave": "UNVERIFIED",
+    "qaLogSha256": "00997365e0e5e1d293aaf673d661b953056331d78357ba94b7e00b78c43529fc"
+  }
 }
