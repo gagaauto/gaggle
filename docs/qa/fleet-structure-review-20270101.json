@@ -228,8 +228,49 @@
         74
       ],
       "scope": "OEM structure and two93903-24310 screws; internal reference only, never procedure artwork"
+    },
+    "installedContextReview": {
+      "pages": [
+        {
+          "path": "cover-ja65-followup/original-context-91.png",
+          "sha256": "fe306ed2993e67b289bf3a96f997ee1a23d0631243756e289c722e6a5a021373"
+        },
+        {
+          "path": "cover-ja65-followup/original-context-92.png",
+          "sha256": "a517199919bc1246a8bd653f8adb7a793043e81dc78624fba1879b170fb0b527"
+        }
+      ],
+      "observed": "91 rear-center cover and tank-cover removal; 92 left side cover/seat-lock cylinder and lower pipe. Neither figure explicitly demonstrates cover77244 two-screw removal. Do not infer hidden access or adopt unrelated page as cap procedure.",
+      "status": "UNVERIFIED exact cover access and installed mating geometry; candidates remain unpublished"
     }
   },
   "fleetStatus": "INCOMPLETE; goal remains active. Initial discovered art subset only; no fleet or vehicle completion claim.",
-  "updatedUTC": "2027-01-02T05:09:57.392041+00:00"
+  "updatedUTC": "2027-01-02T05:17:46.820783+00:00",
+  "additionalVisualComparison": {
+    "airStay": {
+      "generated": [
+        "entry41/mount.png",
+        "entry41/peg.png"
+      ],
+      "original": [
+        "stock75/inst10.jpg",
+        "stock75/ret2.jpg"
+      ],
+      "observed": "Mounting stay shares the inlet-flange two bolts in actual source. This is not a confirmed incorrect mount. Case peg and grommet joint visible in actual lower-left panel; unseen bore/peg details cannot be certified from macro illustration.",
+      "status": "UNVERIFIED remaining exact target geometry; no blanket FAIL or completion credit"
+    },
+    "inlet": {
+      "generated": [
+        "entry41/ductout.png",
+        "entry41/ductin.png"
+      ],
+      "original": [
+        "stock75/ori1.jpg",
+        "stock75/ori2.jpg"
+      ],
+      "source": "https://k-oshiro.com/2020/11/28/takegawa-airduct/",
+      "observed": "Live source explicitly identifies LEFT enlarged aftermarket duct and RIGHT stock duct. Later installed photograph appears in aftermarket installation section; cannot treat that installed case/duct image as proof of stock installation without further evidence. Generated stock mouth/ribs comparison alone is not full installed-geometry acceptance.",
+      "status": "UNVERIFIED installed target context; no new image accepted"
+    }
+  }
 }
