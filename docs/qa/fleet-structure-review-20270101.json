@@ -242,10 +242,18 @@
       ],
       "observed": "91 rear-center cover and tank-cover removal; 92 left side cover/seat-lock cylinder and lower pipe. Neither figure explicitly demonstrates cover77244 two-screw removal. Do not infer hidden access or adopt unrelated page as cap procedure.",
       "status": "UNVERIFIED exact cover access and installed mating geometry; candidates remain unpublished"
+    },
+    "ja55SourceReview": {
+      "path": "cover-ja65-quarantine/ja55-original.pdf",
+      "physicalPagesViewed": [
+        72,
+        73
+      ],
+      "finding": "Body panel map and seat hinge procedure show no specific seatcatch cover removal action. Do not claim absence throughout manual or use hinge figure as cover procedure."
     }
   },
   "fleetStatus": "INCOMPLETE; goal remains active. Initial discovered art subset only; no fleet or vehicle completion claim.",
-  "updatedUTC": "2027-01-02T05:17:46.820783+00:00",
+  "updatedUTC": "2027-01-02T05:28:48.300477+00:00",
   "additionalVisualComparison": {
     "airStay": {
       "generated": [
@@ -272,5 +280,35 @@
       "observed": "Live source explicitly identifies LEFT enlarged aftermarket duct and RIGHT stock duct. Later installed photograph appears in aftermarket installation section; cannot treat that installed case/duct image as proof of stock installation without further evidence. Generated stock mouth/ribs comparison alone is not full installed-geometry acceptance.",
       "status": "UNVERIFIED installed target context; no new image accepted"
     }
+  },
+  "catalogProcedureLeak": {
+    "model": "ja65",
+    "group": "F-23",
+    "parts": [
+      {
+        "n": 22,
+        "sku": "90302-KWW-A00",
+        "name": "彈簧螺帽 4 mm"
+      },
+      {
+        "n": 24,
+        "sku": "93903-24310",
+        "name": "自攻螺絲 4×12"
+      }
+    ],
+    "rejectedPDF": "manuals/fleet-shared/ja65-seat-catch-cover-screws.f7586ee0de95.pdf",
+    "sha256": "f7586ee0de95ed51c907ab6190399fb9bc97cc728c62b2bba159816613071499",
+    "reason": "Parts catalog explosion exposed in maintenance view through adjacent fastener entries after cap entry itself was guarded. Catalog-only art is prohibited as procedure.",
+    "fix": "Exact model/group/number/SKU guards and removal of catalog-only procedureDocument. Index, names, diagrams, quantities, torque and cart retained. Actual cap repair still pending.",
+    "productionReport": "docs/qa/ja65-catalog-procedure-leak.json",
+    "status": "PASS invalid binding containment only; incomplete actual replacement",
+    "pagesCommit": "52b6b38898b525124e43ba7358f91d61b5527b6a"
+  },
+  "ja65CoverLiveInventory": {
+    "path": "docs/qa/ja65-live-cover-inventory.json",
+    "entryCount": 16,
+    "loadedExistingProcedureEntries": 14,
+    "pendingCoverEntries": 2,
+    "scope": "Actual dropdown selections and service clicks on production; binding inventory only, not new semantic or visual acceptance."
   }
 }
